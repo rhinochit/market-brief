@@ -2,7 +2,7 @@
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>{{ lesson.title }}: Market Brief</title><meta name="theme-color" content="#0e1217"><style>{{ scripts['desk.css'] }}</style></head><body>
 <header><p class="mut">Unit: {{ unit }} · Lesson {{ number }} of {{ course|length }}</p></header>
-<nav aria-label="Sections"><a href="../index.html">Today</a><a href="../index.html#india">India</a><a href="../index.html#world">World</a><a href="index.html">Learn</a></nav>
+<nav aria-label="Sections"><a href="../index.html">Today</a><a href="../index.html#india">India</a><a href="../index.html#headlines">Headlines</a><a href="../index.html#world">World</a><a href="index.html">Learn</a></nav>
 <main class="read lesson"><h1>{{ lesson.title }}</h1>
 <article data-terms>{{ body }}</article>
 {% if example %}<section data-terms><h2>In the news, {{ example.day }}</h2><p>{{ example.text }}</p><p class="mut">Written by AI from that day's headlines, so it can be wrong.</p></section>{% endif %}

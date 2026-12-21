@@ -44,3 +44,6 @@ th,td{border-bottom:1px solid var(--line);padding:6px 10px;text-align:right;font
 .turn{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;margin:18px 0}
 .read>#progress{margin-bottom:18px}nav [aria-current]{border-bottom:2px solid var(--net)}
 @media(max-width:700px){.lesson math[display=block]{font-size:1em}.lesson svg text{font-size:20px}.lesson svg{overflow:visible}}
+.level{--c:var(--mut);border-left:4px solid var(--c);padding-left:14px;margin-top:16px}.major-level{--c:var(--down)}.watch-level{--c:var(--amber)}.market-level{--c:#7cc4e4}
+.tag{display:inline-block;background:var(--c);color:#10151b;font-weight:700;font-size:.86rem;padding:1px 9px;margin-right:4px}.level ul{list-style:none;padding:0}.level li{padding:7px 0;border-top:1px solid var(--line)}.level a{text-decoration:none}.level a:hover{text-decoration:underline}.major-level a,.watch-level a{color:var(--c);font-weight:600}
+@media(min-width:1100px){.market-level ul,.other-level ul{columns:2;column-gap:32px}.level li{break-inside:avoid}}

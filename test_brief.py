@@ -43,19 +43,21 @@ with mock.patch.object(b, "get_prices", fake_prices):
     trouble = []
     assert list(b.fetch_all({"A": "good", "B": "down", "C": "short"}, trouble)) == ["A"] and len(trouble) == 2
 
-def event(id, impact, affected, links=(), sources=(0,), lat=0):
-    return {"id": id, "impact": impact, "affected": affected, "sectors": ["IT", "Moon", "IT"], "lat": lat, "lon": 0, "sources": list(sources),
-            "links": [{"to": t, "reason": "r"} for t in links]}
-out = b.prepare_events([
-    event(7, 2, ["US"], links=[9, 7, 55, 3]),         # links to itself, a missing event and a dropped one
-    event(8, 4, ["US"]),
-    event(9, 9, ["US", "India", "Mars"], links=[7]),  # impact capped, unknown market removed
-    event(3, 5, ["US"], sources=[99]),                # cites nothing real
-    event(4, 5, ["US"], lat=200),                     # impossible place
-], items)
-assert [e["id"] for e in out] == [9, 8, 7]
-assert out[0]["sectors"] == ["IT"] and out[0]["impact"] == 5 and out[0]["affected"] == ["US", "India"] and out[0]["sources"] == items
-assert [l["to"] for l in out[0]["links"]] == [2] and [l["to"] for l in out[2]["links"]] == [0]
+picked = b.pick_events([{"headlines": [0, 0, 7], "topic": "economy"}, {"headlines": [0], "topic": "economy"},
+                        {"headlines": [99], "topic": "economy"}], items)
+assert picked == [{"sources": items, "topic": "economy"}]  # real headlines only, each used once
+def event(name, impact, affected=("US",), severity="none"):
+    return {"headline": name, "impact": impact, "affected": list(affected), "sectors": ["IT", "IT"], "severity": severity, "place": "India"}
+out = b.rank_events([event("small", 2, severity="major"), event("wide", 5, ["US", "India", "US"]), event("big", 5, severity="major")])
+assert [e["headline"] for e in out] == ["wide", "big", "small"] and out[0]["affected"] == ["US", "India"] and out[0]["sectors"] == ["IT"]
+assert [e["severity"] for e in out] == ["none", "major", "watch"]  # a small event cannot be major
+assert (out[0]["region"], out[0]["lon"], out[0]["lat"]) == ("India", 78, 22)
+b.link_events(out, [{"first": f, "second": s, "reason": "r"} for f, s in ((1, 2), (2, 1), (3, 3), (0, 1), (1, 9))])
+assert [e["links"] for e in out] == [[{"to": 1, "reason": "r"}], [], []]
+assert set(b.PLACES) == set(b.MARKETS) and all(abs(lon) <= 180 and abs(lat) <= 90 for lon, lat in b.WHERE.values())
+move = {"change": -0.65, "normal": 0.9, "day": "2026-12-21", "level": 25562.6}
+assert b.in_words("Nifty 50", move) == "Nifty 50 fell 0.65% on Monday, an ordinary move."
+assert "rupee weakened 2.00%" in b.in_words("USD/INR", {**move, "change": 2}) and "unusually large" in b.in_words("X", {**move, "change": 2})
 
 assert [b.strength(r) for r in (0.6, 0.4, 0.2, 0.19, -0.4)] == [
     "usually move the same way", "often move the same way", "sometimes move the same way",
@@ -93,28 +95,38 @@ words = [w.lower() for n, t in json.loads((folder / "glossary.json").read_text("
 assert len(set(words)) == len(words)
 
 class Reply:
-    def __init__(self, code, text=""):
-        self.status_code, self.ok, self.text = code, code == 200, text
+    def __init__(self, text):
+        self.text = text
+    def raise_for_status(self):
+        pass
     def json(self):
-        return {"candidates": [{"content": {"parts": [{"text": '{"a": 1}'}]}}]}
-def ask(*replies):
-    """Runs ask_gemini against canned replies; returns the result and the models tried."""
-    tried, queue = [], list(replies)
-    def post(url, **_):
-        tried.append(url.split("/")[-1].split(":")[0])
-        reply = queue.pop(0)
-        if isinstance(reply, Exception):
-            raise reply
-        return reply
-    with mock.patch.object(b.requests, "post", post), mock.patch.object(b.time, "sleep"):
-        try:
-            return b.ask_gemini("k", "p"), tried
-        except RuntimeError as e:
-            return str(e), tried
-assert ask(Reply(503), Reply(200)) == ({"a": 1}, list(b.MODELS[:2]))
-assert ask(b.requests.ReadTimeout(), Reply(200))[0] == {"a": 1}
-assert ask(Reply(400, "bad key")) == ("HTTP 400: bad key", [b.MODELS[0]])
-assert ask(*[Reply(503)] * 6)[1] == list(b.MODELS) * 2
+        return {"message": {"content": self.text}}
+def talk(replies, job):
+    """Runs job with the model's answers replaced by canned ones."""
+    queue = [r if isinstance(r, str) else json.dumps(r) for r in replies]
+    with mock.patch.object(b.requests, "post", lambda *a, **k: Reply(queue.pop(0))):
+        return job()
+assert talk(['{"a": "cut o', {"a": 1}], lambda: b.ask("t", {})) == {"a": 1}  # asks again after a cut-off answer
+try:
+    talk(["{", "{"], lambda: b.ask("t", {}))
+    assert False
+except ValueError:
+    pass
+story = {**event("H", 3), "summary": "S [0].", "why_it_matters": "", "how_it_spreads": "", "india_effect": "", "is_new": True}
+heads = [{"title": t, "link": t, "source": "S"} for t in ("bees", "rates", "war", "deal", "storm")]
+levels = talk([{"major": [2], "watch": [4, 2], "market": [1, 4]}], lambda: b.sort_headlines(heads))
+assert levels == {"war": "major", "storm": "watch", "rates": "market"}  # the more urgent list wins
+groups = b.group_headlines(heads, {"levels": levels, "events": [{"severity": "watch", "sources": [heads[3]]}]})
+assert [(g[0], [n["title"] for n in g[2]]) for g in groups] == [
+    ("major", ["war"]), ("watch", ["deal", "storm"]), ("market", ["rates"]), ("other", ["bees"])]
+assert [g[0] for g in b.group_headlines([{"title": "Tariffs rise", "link": "x"}, heads[0]], None)] == ["watch", "other"]
+summary = {"overview": "O", "whats_new": "invented", "india": {"summary": "", "watch": []}, "interactions": "",
+           "links": [{"first": 1, "second": 5, "reason": "r"}], "lesson_example": "E"}
+made = talk([{"events": [{"what": "w", "headlines": [0], "topic": "economy"}]}, story, summary,
+             {"major": [], "watch": [], "market": [0]}],
+            lambda: b.write_brief(items, "", [], "", [], [], ""))
+assert made["events"][0]["summary"] == "S." and made["events"][0]["sources"] == items
+assert made["whats_new"] == "" and "links" not in made  # nothing earlier today, so nothing can be new
 
 assert b.tidy({"a": ["Fell [12], then rose [3, 4]."], "sources": [12]}) == {"a": ["Fell, then rose."], "sources": [12]}
 
@@ -124,7 +136,7 @@ def run_daily(*results):
             mock.patch.object(b, "notify", lambda title, body: sent.append(body)):
         b.daily()
     return m.call_count, sent
-assert run_daily(None, {"events": [{"headline": "H"}]}) == (2, ["Top story: H"])
+assert run_daily({"events": [{"headline": "H"}]}) == (1, ["Top story: H"])
 assert run_daily({"events": []}) == (1, ["No big market news today."])
-assert run_daily(None, None, None, None) == (4, ["Prices and headlines only: Gemini was unavailable."])
+assert "AI summary is missing" in run_daily(None)[1][0]
 print("ok")

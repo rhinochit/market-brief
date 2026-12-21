@@ -19,7 +19,7 @@
 {% for n, m in group.items() %}<tr><th scope="row">{{ n }}{% if m.change|abs >= 2 * m.normal %} <span class="watch">⚠ Unusual</span>{% endif %}</th><td>{{ move(m) }}</td><td class="mut">±{{ '%.1f'|format(m.normal) }}%</td></tr>{% endfor %}</table></div>{% endmacro %}
 
 <header id="today"><h1>Market Brief</h1><p class="mut">{{ {'morning': 'Morning', 'midday': 'Midday', 'close': 'After the close'}[part] }} update, {{ now.strftime('%A %d %B %Y, %H:%M') }} India time</p></header>
-<nav aria-label="Sections"><a href="#today">Today</a><a href="#india">India</a><a href="#world">World</a><a href="learn/index.html">Learn</a></nav>
+<nav aria-label="Sections"><a href="#today">Today</a><a href="#india">India</a><a href="#headlines">Headlines</a><a href="#world">World</a><a href="learn/index.html">Learn</a></nav>
 <div class="strip" role="group" aria-label="Prices">
 {{ market('India') }}{% for n, m in india.items() %}{{ tile(n, m, n != 'Bank Nifty') }}{% endfor %}
 {% for n in names if n != 'India' %}{{ market(n) }}{% endfor %}{% if vix %}{{ tile('US VIX', vix, true) }}{% endif %}</div>
@@ -67,8 +67,10 @@
 <div class="scroll"><table><tr>{% for n in lead %}<th scope="col">US → {{ n }}</th>{% endfor %}</tr><tr>{% for v in lead.values() %}<td>{{ '–' if v is none else '%.2f'|format(v) }}</td>{% endfor %}</tr></table></div>{% endif %}
 </details></section></div></main>
 
-<section><h2>All headlines</h2><details {{ 'open' if not brief }}><summary>{{ news|length }} from the last 36 hours</summary><ul>
-{% for n in news %}<li><a href="{{ n.link }}" rel="noreferrer">{{ n.title }}</a> <span class="mut">{{ n.source }}</span></li>{% endfor %}</ul></details>
+<section id="headlines"><h2>All {{ news|length }} headlines, most important first</h2>
+<p class="mut">From the last 36 hours. {% if brief %}Sorted by AI from the titles, so some will be in the wrong group.{% else %}The AI sorting is missing in this update, so "Watch" only means that the title contains a risk word.{% endif %}</p>
+{% for level, label, group in headlines %}<details class="level {{ level }}-level"{% if level != 'other' or headlines|length == 1 %} open{% endif %}><summary><span class="tag">{{ label }}</span> {{ {'major': 'A danger that is hitting markets now', 'watch': 'Trouble that could reach markets', 'market': 'Can move prices, not a danger sign', 'other': 'Little effect on markets'}[level] }} ({{ group|length }})</summary><ul>
+{% for n in group %}<li><a href="{{ n.link }}" target="_blank" rel="noreferrer">{{ n.title }}</a> <span class="mut">{{ n.source }}</span></li>{% endfor %}</ul></details>{% endfor %}
 {% if archive %}<h3>Earlier days</h3><p>{% for d in archive %}<a href="{{ d }}.html">{{ d }}</a> {% endfor %}</p>{% endif %}</section>
 <p class="mut">For learning, not investment advice. AI summaries can be wrong; check the linked source. A higher USD/INR means a weaker rupee.</p>
 <script>{{ scripts['d3-array.min.js'] }}</script><script>{{ scripts['d3-geo.min.js'] }}</script><script>{{ scripts['dots.js'] }}</script>

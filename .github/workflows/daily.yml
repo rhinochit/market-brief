@@ -1,7 +1,7 @@
 name: Daily brief
 on:
   schedule:
-    - cron: "17 2 * * *"  # 7:47 in India; GitHub often starts late, and off-the-hour slots are quieter
+    - cron: "47 1 * * *"  # 7:17 in India, to be ready by 8; GitHub often starts late, and off-the-hour slots are quieter
     - cron: "47 6 * * 1-5"  # 12:17 in India
     - cron: "37 10 * * 1-5"  # 16:07 in India; futures and options trade until 15:45
   workflow_dispatch:
@@ -13,8 +13,11 @@ concurrency: brief
 jobs:
   brief:
     runs-on: ubuntu-latest
-    timeout-minutes: 120
+    timeout-minutes: 75
     environment: github-pages
+    env:
+      OLLAMA_MODEL: "gemma4:e4b"
+      OLLAMA_MODELS: /home/runner/ollama-models
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-python@v7
@@ -22,11 +25,23 @@ jobs:
           python-version: "3.13"
       - run: pip install -r requirements.txt
       - run: python test_brief.py
-      - run: python brief.py ${{ github.event.schedule == '17 2 * * *' && '--daily' || '' }}
+      - name: Keep the AI model between runs
+        uses: actions/cache@v6
+        with:
+          path: ${{ env.OLLAMA_MODELS }}
+          key: ollama-${{ env.OLLAMA_MODEL }}
+      - name: Start Ollama
+        continue-on-error: true  # without it the page still gets prices, headlines and the lesson
+        run: |
+          curl -fsSL https://ollama.com/install.sh | sh > /dev/null 2>&1
+          sudo systemctl stop ollama 2>/dev/null || true
+          nohup ollama serve > /tmp/ollama.log 2>&1 &
+          timeout 60 sh -c 'until curl -sf http://127.0.0.1:11434/api/version; do sleep 1; done'
+          ollama pull "$OLLAMA_MODEL" > /dev/null 2>&1
+      - run: python brief.py ${{ github.event.schedule == '47 1 * * *' && '--daily' || '' }}
         env:
           TZ: Asia/Kolkata
           SITE_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/
-          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
       - name: Save the archive and lesson history
         run: |
@@ -34,6 +49,7 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add site data/state.json
           git diff --cached --quiet || git commit -m "Brief for $(TZ=Asia/Kolkata date +%F)"
+          git pull --rebase  # in case the code changed during this run
           git push
       - uses: actions/upload-pages-artifact@v5
         with:
