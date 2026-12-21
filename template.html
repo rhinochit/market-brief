@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Market Brief {{ today }}</title>
-<meta name="theme-color" content="#0e1217">
+<meta name="theme-color" content="#f5f5f7">
 <style>{{ scripts['desk.css'] }}</style></head><body>
 {% macro num(v) %}{{ '{:,.2f}'.format(v) if v < 1000 else '{:,.0f}'.format(v) }}{% endmacro %}
 {% macro move(m, plain=false) %}<span{% if not plain %} class="{{ 'up' if m.change >= 0 else 'down' }}"{% endif %}>{{ '▲' if m.change >= 0 else '▼' }} {{ '%+.2f'|format(m.change) }}%</span>{% endmacro %}
@@ -9,7 +9,7 @@
 {% macro market(n) %}{% if n in markets %}<button data-market="{{ n }}">{{ names[n][0] }}<b>{{ num(markets[n].level) }}</b>{{ move(markets[n]) }}</button>{% endif %}{% endmacro %}
 {% macro story(e, i) %}<details class="story" id="story-{{ i + 1 }}"><summary><span class="num">{{ i + 1 }}</span><div><strong>{{ e.headline }}</strong>
 <p>{{ e.summary }}</p>
-<p class="mut">{% if e.severity != 'none' %}<span class="{{ e.severity }}">⚠ {{ 'Major' if e.severity == 'major' else 'Watch' }}</span> · {% endif %}Impact {{ e.impact }} out of 5{% if e.affected %} · Affects {{ e.affected|join(', ') }}{% endif %}</p><p class="more"></p></div></summary>
+<p class="mut">{% if e.severity != 'none' %}<span class="tag {{ e.severity }}-level">⚠ {{ 'Major' if e.severity == 'major' else 'Watch' }}</span>{% endif %}Impact {{ e.impact }} out of 5{% if e.affected %} · Affects {{ e.affected|join(', ') }}{% endif %}</p><p class="more"></p></div></summary>
 <div class="body"><h4>What it could mean for India</h4><p>{{ e.india_effect }}</p>{% if e.sectors %}<p class="mut">Sectors: {{ e.sectors|join(', ') }}</p>{% endif %}
 <h4>Why it matters</h4><p>{{ e.why_it_matters }}</p><h4>How it spreads</h4><p>{{ e.how_it_spreads }}</p>
 {% if e.links %}<h4>Linked stories</h4><ul>{% for l in e.links %}<li><a href="#story-{{ l.to + 1 }}">{{ l.to + 1 }}. {{ brief.events[l.to].headline }}</a>: {{ l.reason }}</li>{% endfor %}</ul>{% endif %}
@@ -18,20 +18,21 @@
 {% macro moves(title, group) %}<div><h3>{{ title }}</h3><table><thead><tr><th scope="col"><span class="mut">Name</span></th><th scope="col">Move</th><th scope="col">Normal day</th></tr></thead>
 {% for n, m in group.items() %}<tr><th scope="row">{{ n }}{% if m.change|abs >= 2 * m.normal %} <span class="watch">⚠ Unusual</span>{% endif %}</th><td>{{ move(m) }}</td><td class="mut">±{{ '%.1f'|format(m.normal) }}%</td></tr>{% endfor %}</table></div>{% endmacro %}
 
-<header id="today"><h1>Market Brief</h1><p class="mut">{{ {'morning': 'Morning', 'midday': 'Midday', 'close': 'After the close'}[part] }} update, {{ now.strftime('%A %d %B %Y, %H:%M') }} India time</p></header>
-<nav aria-label="Sections"><a href="#today">Today</a><a href="#india">India</a><a href="#headlines">Headlines</a><a href="#world">World</a><a href="learn/index.html">Learn</a></nav>
-<div class="strip" role="group" aria-label="Prices">
-{{ market('India') }}{% for n, m in india.items() %}{{ tile(n, m, n != 'Bank Nifty') }}{% endfor %}
+<nav aria-label="Sections"><a class="brand" href="#today">Market Brief</a><a href="#today">Today</a><a href="#india">India</a><a href="#headlines">Headlines</a><a href="#world">World</a><a href="learn/index.html">Learn</a></nav>
+<header id="today"><h1>{{ now.strftime('%A') }}, {{ now.day }} {{ now.strftime('%B') }}</h1><p class="mut">{{ {'morning': 'Morning', 'midday': 'Midday', 'close': 'After the close'}[part] }} update, {{ now.strftime('%H:%M') }} India time</p></header>
+<div class="strip" role="group" aria-label="Indian prices">
+{{ market('India') }}{% for n, m in india.items() %}{{ tile(n, m, n != 'Bank Nifty') }}{% endfor %}</div>
+<div class="strip" role="group" aria-label="World prices">
 {% for n in names if n != 'India' %}{{ market(n) }}{% endfor %}{% if vix %}{{ tile('US VIX', vix, true) }}{% endif %}</div>
 {% if problems %}<div class="problems">{% for p in problems %}<p class="mut">⚠ {{ p }}</p>{% endfor %}</div>{% endif %}
 {% for s in shocks %}<div class="alert"><strong>Unusual move</strong><p>{{ s.text }}</p></div>{% endfor %}
 
-<main class="desk"><div>
+<main>
 {% if brief %}
 {% if brief.whats_new %}<section data-terms><h2>What changed since the last update</h2><p class="lead">{{ brief.whats_new }}</p></section>{% endif %}
 <section data-terms><h2>The world in one minute</h2><p class="lead">{{ brief.overview }}</p></section>
 <section id="india" data-terms><h2>India today</h2>{% if india_closed %}<p class="watch">The Indian market is closed today.</p>{% endif %}
-<p>{{ brief.india.summary }}</p><h4>Watch next</h4><ul>{% for w in brief.india.watch %}<li>{{ w }}</li>{% endfor %}</ul></section>
+<p>{{ brief.india.summary }}</p><h4>Watch next</h4><ul class="next">{% for w in brief.india.watch %}<li>{{ w }}</li>{% endfor %}</ul></section>
 <section data-terms><h2>Top stories</h2>{% for e in brief.events[:3] %}{{ story(e, loop.index0) }}{% else %}<p>No market-moving news found in this update.</p>{% endfor %}</section>
 {% endif %}
 {% if not brief %}<section id="india"><h2>Headlines to check</h2><p>The AI brief is not available in this update. {% if possible %}These headlines contain risk words and have not been assessed:</p>
@@ -41,17 +42,14 @@
 <p><a class="go" href="learn/{{ lesson.slug }}.html">Read the lesson</a></p><p class="mut" id="progress" data-base="learn/"></p></section>
 {% if brief and brief.events|length > 3 %}<section data-terms><h2>More stories</h2>
 {% for t in topics %}{% for e in brief.events if e.topic == t and brief.events.index(e) >= 3 %}{% if loop.first %}<h3>{{ t|capitalize }}</h3>{% endif %}{{ story(e, brief.events.index(e)) }}{% endfor %}{% endfor %}</section>{% endif %}
-</div>
-
-<div class="right">
 <section><h2>Indian sectors and companies</h2><div class="two">{{ moves('Sectors', sectors) }}{{ moves('Companies', companies) }}</div>
 <p class="mut">Normal day is the typical daily move over about three months. Unusual means at least twice that.</p></section>
 
 <section id="world"><h2>World</h2>
-<canvas id="globe" tabindex="0" role="img" aria-label="Network globe of the six markets and top stories. Everything on it can also be opened from the lists on this page. Arrow keys turn it; plus and minus zoom."></canvas>
-<div class="controls"><button id="out" aria-label="Zoom out">−</button><button id="reset">Reset</button><button id="in" aria-label="Zoom in">+</button></div>
-<div id="panel" role="region" aria-label="Details"><p class="mut">Click a market{% if brief %}, story or caution sign{% endif %} for details. Drag to turn the globe. Click it once, then scroll to zoom.</p></div>
-<p class="mut">Large dots are markets: green is up, red is down. Grey lines join markets that often move the same way.{% if brief %} Small dots are stories, joined when they are linked. <span class="major">⚠ Red</span> is a major event and <span class="watch">⚠ amber</span> is one to watch; dashed lines show which markets it may hit.{% endif %}</p>
+<div class="atlas"><div><canvas id="globe" tabindex="0" role="img" aria-label="Network globe of the six markets and top stories. Everything on it can also be opened from the lists on this page. Arrow keys turn it; plus and minus zoom."></canvas>
+<div class="controls"><button id="out" aria-label="Zoom out">−</button><button id="reset">Reset</button><button id="in" aria-label="Zoom in">+</button></div></div>
+<div><div id="panel" role="region" aria-label="Details"><p class="mut">Click a market{% if brief %}, story or caution sign{% endif %} for details. Drag to turn the globe. Click it once, then scroll to zoom.</p></div>
+<p class="mut">Large dots are markets: green is up, red is down. Grey lines join markets that often move the same way.{% if brief %} Small dots are stories, joined when they are linked. <span class="major">⚠ Red</span> is a major event and <span class="watch">⚠ amber</span> is one to watch; dashed lines show which markets it may hit.{% endif %}</p></div></div>
 <h3>How they interact</h3>
 {% if brief %}<p>{{ brief.interactions }}</p>{% endif %}
 <ul><li>Markets open one after another: Japan first, then China and Hong Kong, India, Europe and finally the US. Each one reacts to what happened while it was closed.</li>
@@ -65,14 +63,14 @@
 {% if lead %}<h4>Does the US session carry into their next one?</h4>
 <p class="mut">Asia closes before the US opens, so the same-day table understates the US effect there. This compares each US day with the next session elsewhere.</p>
 <div class="scroll"><table><tr>{% for n in lead %}<th scope="col">US → {{ n }}</th>{% endfor %}</tr><tr>{% for v in lead.values() %}<td>{{ '–' if v is none else '%.2f'|format(v) }}</td>{% endfor %}</tr></table></div>{% endif %}
-</details></section></div></main>
+</details></section></main>
 
 <section id="headlines"><h2>All {{ news|length }} headlines, most important first</h2>
 <p class="mut">From the last 36 hours. {% if brief %}Sorted by AI from the titles, so some will be in the wrong group.{% else %}The AI sorting is missing in this update, so "Watch" only means that the title contains a risk word.{% endif %}</p>
 {% for level, label, group in headlines %}<details class="level {{ level }}-level"{% if level != 'other' or headlines|length == 1 %} open{% endif %}><summary><span class="tag">{{ label }}</span> {{ {'major': 'A danger that is hitting markets now', 'watch': 'Trouble that could reach markets', 'market': 'Can move prices, not a danger sign', 'other': 'Little effect on markets'}[level] }} ({{ group|length }})</summary><ul>
 {% for n in group %}<li><a href="{{ n.link }}" target="_blank" rel="noreferrer">{{ n.title }}</a> <span class="mut">{{ n.source }}</span></li>{% endfor %}</ul></details>{% endfor %}
 {% if archive %}<h3>Earlier days</h3><p>{% for d in archive %}<a href="{{ d }}.html">{{ d }}</a> {% endfor %}</p>{% endif %}</section>
-<p class="mut">For learning, not investment advice. AI summaries can be wrong; check the linked source. A higher USD/INR means a weaker rupee.</p>
+<p class="mut foot">For learning, not investment advice. AI summaries can be wrong; check the linked source. A higher USD/INR means a weaker rupee.</p>
 <script>{{ scripts['d3-array.min.js'] }}</script><script>{{ scripts['d3-geo.min.js'] }}</script><script>{{ scripts['dots.js'] }}</script>
 <script>const data = {{ globe|tojson }};</script><script>{{ scripts['globe.js'] }}</script>
 <script>document.querySelectorAll('a[href^="#story-"]').forEach(a => a.addEventListener('click', () => { document.querySelector(a.hash).open = true; }));</script>

@@ -32,12 +32,12 @@ function draw() {
   if (canvas.width !== px) canvas.width = canvas.height = px;
   ctx.setTransform(dpr, 0, 0, dpr, 0, 0); ctx.clearRect(0, 0, size, size);
   proj.translate([size / 2, size / 2]).scale((size / 2 - 6) * zoom);
-  const c = {fg: css('--fg'), bg: css('--bg'), mut: css('--mut'), net: css('--net'), up: css('--up'),
+  const c = {fg: css('--fg'), bg: css('--card'), mut: css('--mut'), net: css('--mesh'), up: css('--up'),
              down: css('--down'), amber: css('--amber')};
   const cautionColor = e => e.severity === 'major' ? c.down : c.amber;
 
   const points = DOTS.map(p => seen(p) ? proj(p) : null);
-  ctx.strokeStyle = ctx.fillStyle = c.net; ctx.lineWidth = .6; ctx.globalAlpha = .45; ctx.beginPath();
+  ctx.strokeStyle = ctx.fillStyle = c.net; ctx.lineWidth = .7; ctx.globalAlpha = .6; ctx.beginPath();
   for (const [a, b] of EDGES) if (points[a] && points[b]) { ctx.moveTo(...points[a]); ctx.lineTo(...points[b]); }
   ctx.stroke(); ctx.globalAlpha = 1; ctx.beginPath();
   const dot = Math.min(2.6, 1.1 * Math.sqrt(zoom));
@@ -59,10 +59,10 @@ function draw() {
     const caution = n.kind === 'event' && n.severity !== 'none';
     const r = n.kind === 'market' ? 8 : caution ? (n.severity === 'major' ? 13 : 10) : 5;
     const fill = n.kind === 'market' ? (n.change >= 0 ? c.up : c.down) : caution ? cautionColor(n) : c.fg;
-    ctx.fillStyle = fill; ctx.shadowColor = fill; ctx.shadowBlur = 10; ctx.beginPath();
+    ctx.fillStyle = fill; ctx.strokeStyle = c.bg; ctx.lineWidth = 4; ctx.beginPath();
     if (caution) { ctx.moveTo(x, y - r); ctx.lineTo(x + r, y + r * .8); ctx.lineTo(x - r, y + r * .8); ctx.closePath(); }
     else ctx.arc(x, y, r, 0, 7);
-    ctx.fill(); ctx.shadowBlur = 0;
+    ctx.stroke(); ctx.fill();
     if (caution) { ctx.fillStyle = c.bg; ctx.font = `700 ${r * 1.2}px system-ui, sans-serif`; ctx.textAlign = 'center'; ctx.fillText('!', x, y + r * .62); }
     if (n === selected) { ctx.strokeStyle = c.fg; ctx.lineWidth = 2; ctx.beginPath(); ctx.arc(x, y, r + 6, 0, 7); ctx.stroke(); }
     hits.push({n, x, y, r});
@@ -71,7 +71,7 @@ function draw() {
   // Labels: most important first, skipping any that would overlap.
   const weight = n => n === selected ? 0 : n.kind === 'market' ? 2 : n.severity === 'major' ? 1 : 2 + n.rank;
   const boxes = hits.map(h => [h.x - h.r, h.y - h.r, h.x + h.r, h.y + h.r]);
-  ctx.font = '600 14px system-ui, sans-serif'; ctx.textAlign = 'left';
+  ctx.font = '600 14px -apple-system, "Segoe UI", Roboto, sans-serif'; ctx.textAlign = 'left';
   for (const {n, x, y, r} of [...hits].sort((a, b) => weight(a.n) - weight(b.n))) {
     if (n.kind === 'event' && n.severity !== 'major' && n !== selected && zoom < (n.severity === 'watch' ? 1.5 : 2)) continue;
     const full = n.kind === 'market' ? `${n.name} ${sign(n)}` : `${n.rank}. ${n.headline}`;
