@@ -1,0 +1,6 @@
+.env
+data/*
+!data/state.json
+__pycache__/
+serve.py
+schedule.ps1

@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Market Brief {{ today }}</title>
+<style>
+:root{color-scheme:light dark;--bg:#fbfaf7;--fg:#1d1d1b;--mut:#63625d;--line:#d9d6cd;--up:#14713d;--down:#b3261e;--warn:#fdeceb;--net:#3f7f9f;--amber:#9a5b00}
+@media(prefers-color-scheme:dark){:root{--bg:#171716;--fg:#ecebe6;--mut:#a5a39b;--line:#3a3935;--up:#5fc98c;--down:#ff8a80;--warn:#3a1f1d;--net:#4fa3c7;--amber:#ffc04d}}
+body{background:var(--bg);color:var(--fg);font:17px/1.6 Georgia,serif;max-width:1100px;margin:auto;padding:24px 18px}
+h1{margin:0;font-size:2.1rem}h2{margin:2.2rem 0 .6rem;border-top:2px solid var(--fg);padding-top:.5rem}h3{margin:1.2rem 0 .2rem}
+p{margin:.4rem 0}a{color:inherit}.mut{color:var(--mut);font-size:.88rem}.up{color:var(--up)}.down{color:var(--down)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+.card{border:1px solid var(--line);padding:12px}.card b{font-size:1.4rem}
+.alert{background:var(--warn);border-left:5px solid var(--down);padding:10px 14px;margin:10px 0}.risk{border-left:5px solid var(--mut);padding:10px 14px;margin:10px 0}
+button{font:inherit;color:inherit;background:none;border:1px solid var(--line);cursor:pointer;min-height:40px;padding:4px 14px}button:hover{border-color:var(--fg)}
+:focus-visible{outline:3px solid var(--net);outline-offset:2px}.link{border:0;padding:0;min-height:0;text-decoration:underline;text-align:left}
+#world{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:18px;margin-top:14px}
+#panel{border:1px solid var(--line);padding:14px 18px;max-height:640px;overflow-y:auto;overflow-wrap:anywhere}#panel h3{margin-top:.6rem}#panel h3:focus{outline:none}#panel h4{margin:1rem 0 .2rem}#panel ul{margin:0;padding-left:1.2rem}.close{float:right}
+.controls{display:flex;gap:8px;justify-content:center;margin-top:8px}.card{text-align:left}
+.ranked{list-style:none;padding:0}.ranked li{border-bottom:1px solid var(--line);padding:12px 0 12px 48px;position:relative}.num{position:absolute;left:0;font-size:1.7rem;line-height:1.2}
+.ranked .link{font-size:1.15rem;font-weight:700;text-decoration:none}.ranked .link:hover{text-decoration:underline}.major{color:var(--down);font-weight:700}.watch{color:var(--amber);font-weight:700}
+summary{cursor:pointer;padding:8px 0}
+.scroll{overflow-x:auto}table{border-collapse:collapse;font-size:.92rem;font-variant-numeric:tabular-nums}
+th,td{border:1px solid var(--line);padding:6px 10px;text-align:right}th{text-align:left}
+#globe{display:block;width:100%;aspect-ratio:1;cursor:grab;touch-action:pan-y}
+@media(max-width:760px){ #world{grid-template-columns:minmax(0,1fr)}#panel{max-height:none}}
+</style></head><body>
+<h1>Market Brief</h1><p class="mut">Updated {{ now.strftime('%d %B %Y, %H:%M') }}</p>
+{% for p in problems %}<p class="mut">⚠ {{ p }}</p>{% endfor %}
+
+<div id="world"><div>
+<canvas id="globe" tabindex="0" role="img" aria-label="Network globe of the six markets and top headlines. Everything on it can also be opened from the lists below. Arrow keys turn it; plus and minus zoom."></canvas>
+<div class="controls"><button id="out" aria-label="Zoom out">−</button><button id="reset">Reset</button><button id="in" aria-label="Zoom in">+</button></div></div>
+<aside id="panel" aria-label="Details"><p class="mut">Click a market{% if brief %}, headline or caution sign{% endif %} for details. Drag to turn the globe. Click it once, then scroll to zoom.</p></aside></div>
+<p class="mut">Large dots are markets: green is up, red is down. Grey lines join markets that often move the same way.{% if brief %} Small dots are headlines, joined when they are linked. <span class="major">⚠ Red</span> is a major event and <span class="watch">⚠ amber</span> is one to watch; dashed lines show which markets it may hit.{% endif %}</p>
+
+<h2>What matters most today</h2>
+{% for s in shocks %}<div class="alert"><strong>Unusual move</strong><p>{{ s.text }}</p></div>{% endfor %}
+{% if brief %}<ol class="ranked">{% for e in brief.events %}<li><span class="num" aria-hidden="true">{{ loop.index }}</span>
+<button class="link" data-event="{{ loop.index0 }}">{{ e.headline }}</button>
+<p>{{ e.summary }}</p>
+<p class="mut">{% if e.severity != 'none' %}<span class="{{ e.severity }}">⚠ {{ 'Major' if e.severity == 'major' else 'Watch' }}</span> · {% endif %}Impact {{ e.impact }} out of 5{% if e.affected %} · Affects {{ e.affected|join(', ') }}{% endif %}</p>
+{% for l in e.links %}<p class="mut">↳ Linked to #{{ l.to + 1 }}, {{ brief.events[l.to].headline }}: {{ l.reason }}</p>{% endfor %}</li>{% else %}<li>No market-moving news found in this update.</li>{% endfor %}</ol>
+{% elif possible %}<p>The ranked list needs Gemini. Until it is connected, these are headlines containing risk words, not yet assessed:</p>
+{% for n in possible %}<div class="risk"><a href="{{ n.link }}" rel="noreferrer">{{ n.title }}</a> <span class="mut">{{ n.source }}</span></div>{% endfor %}
+{% else %}<p>The ranked list needs Gemini. No headlines contain risk words right now.</p>{% endif %}
+
+<h2>The six markets</h2>
+{% if brief %}<p>{{ brief.overview }}</p>{% endif %}
+<div class="grid">{% for n, m in markets.items() %}<button class="card" data-market="{{ n }}"><div>{{ n }} · {{ names[n][0] }}</div><b>{{ '{:,.0f}'.format(m.level) }}</b>
+<div class="{{ 'up' if m.change >= 0 else 'down' }}">{{ '▲' if m.change >= 0 else '▼' }} {{ '%+.2f'|format(m.change) }}%</div>
+<div class="mut">{{ m.day }}, {{ 'open now' if m.open else 'closed' }}. Typical day: ±{{ m.normal }}%</div></button>{% endfor %}</div>
+{% if vix %}<p class="mut">VIX, the US "fear gauge": {{ '%.1f'|format(vix.level) }} ({{ '%+.1f'|format(vix.change) }}%). Under 20 is usually calm; over 30 is stress.</p>{% endif %}
+
+<h2>How they interact</h2>
+{% if brief %}<p>{{ brief.interactions }}</p>{% endif %}
+<ul><li>Markets open one after another: Japan first, then China and Hong Kong, India, Europe and finally the US. Each one reacts to what happened while it was closed.</li>
+{% for line in simple %}<li>{{ line }}</li>{% endfor %}</ul>
+<p class="mut">Based on the past year. These are habits, not rules, and moving together does not prove one causes the other.</p>
+<details><summary>Show the numbers</summary>
+<h3>Do they move together on the same day?</h3>
+<p class="mut">Past year of daily moves. 1 means in step, 0 means unrelated, negative means opposite. Bold is 0.5 or higher.</p>
+<div class="scroll"><table><tr><th></th>{% for b in matrix %}<th scope="col">{{ b }}</th>{% endfor %}</tr>
+{% for a, row in matrix.items() %}<tr><th scope="row">{{ a }}</th>{% for v in row.values() %}<td>{% if v is none %}–{% elif v >= 0.5 %}<strong>{{ '%.2f'|format(v) }}</strong>{% else %}{{ '%.2f'|format(v) }}{% endif %}</td>{% endfor %}</tr>{% endfor %}</table></div>
+{% if lead %}<h3>Does the US session carry into their next one?</h3>
+<p class="mut">Asia closes before the US opens, so the same-day table understates the US effect there. This compares each US day with the next session elsewhere.</p>
+<div class="scroll"><table><tr>{% for n in lead %}<th scope="col">US → {{ n }}</th>{% endfor %}</tr><tr>{% for v in lead.values() %}<td>{{ '–' if v is none else '%.2f'|format(v) }}</td>{% endfor %}</tr></table></div>{% endif %}
+</details>
+
+{% if brief %}<h2>Today's lesson: {{ brief.lesson.title }}</h2><p>{{ brief.lesson.explanation }}</p><p><strong>Today's example:</strong> {{ brief.lesson.todays_example }}</p>{% endif %}
+
+<h2>All headlines</h2><details {{ 'open' if not brief }}><summary>{{ news|length }} from the last 36 hours</summary><ul>
+{% for n in news %}<li><a href="{{ n.link }}" rel="noreferrer">{{ n.title }}</a> <span class="mut">{{ n.source }}</span></li>{% endfor %}</ul></details>
+{% if archive %}<h2>Archive</h2><p>{% for d in archive %}<a href="{{ d }}.html">{{ d }}</a> {% endfor %}</p>{% endif %}
+<p class="mut">For learning, not investment advice. AI summaries can be wrong; check the linked source.</p>
+<script>{{ scripts['d3-array.min.js'] }}</script><script>{{ scripts['d3-geo.min.js'] }}</script><script>{{ scripts['dots.js'] }}</script>
+<script>const data = {{ globe|tojson }};</script><script>{{ scripts['globe.js'] }}</script>
+</body></html>

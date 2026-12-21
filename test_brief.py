@@ -1,0 +1,98 @@
+"""Run: python test_brief.py"""
+from datetime import date, datetime, timedelta, timezone
+from pathlib import Path
+import random
+import tempfile
+from unittest import mock
+import brief as b
+
+random.seed(1)
+days = [(date(2026, 1, 1) + timedelta(i)).isoformat() for i in range(80)]
+moves = [random.gauss(0, 1) for _ in days]
+def build(ms):
+    level, out = 100, {}
+    for d, m in zip(days, ms):
+        level *= 1 + m / 100
+        out[d] = level
+    return out
+us, lagged = build(moves), build([0] + moves[:-1])
+assert b.same_day(us, us) == 1
+assert b.us_then_next(us, lagged) == 1          # follows the US one day later
+assert abs(b.same_day(us, lagged)) < 0.4
+assert b.same_day({}, us) is None
+assert list(b.finished({"closes": {"2026-01-01": 1, "2026-01-02": 2}, "open": True})) == ["2026-01-01"]
+assert not b.snapshot({"closes": build([0.5, -0.5] * 40), "open": False})["shock"]
+assert b.snapshot({"closes": build([0.5, -0.5] * 39 + [0.5, -4]), "open": False})["shock"]
+
+feed = b"""<rss xmlns:atom="http://www.w3.org/2005/Atom"><channel>
+<item><title>Fresh &amp;amp; new</title><link>https://x.test/a</link><atom:link href="https://x.test/a"/><description>&lt;b&gt;Hi&lt;/b&gt;</description><pubDate>Thu, 17 Dec 2026 08:00:00 GMT</pubDate></item>
+<item><title>Old</title><link>https://x.test/b</link><pubDate>Thu, 10 Dec 2026 08:00:00 GMT</pubDate></item>
+<item><title>Bad</title><link>javascript:alert(1)</link></item></channel></rss>"""
+items = b.parse_feed(feed, "X", datetime(2026, 12, 16, tzinfo=timezone.utc))
+assert [(i["title"], i["blurb"]) for i in items] == [("Fresh & new", "Hi")]
+def event(id, impact, affected, links=(), sources=(0,), lat=0):
+    return {"id": id, "impact": impact, "affected": affected, "lat": lat, "lon": 0, "sources": list(sources),
+            "links": [{"to": t, "reason": "r"} for t in links]}
+out = b.prepare_events([
+    event(7, 2, ["US"], links=[9, 7, 55, 3]),         # links to itself, a missing event and a dropped one
+    event(8, 4, ["US"]),
+    event(9, 9, ["US", "India", "Mars"], links=[7]),  # impact capped, unknown market removed
+    event(3, 5, ["US"], sources=[99]),                # cites nothing real
+    event(4, 5, ["US"], lat=200),                     # impossible place
+], items)
+assert [e["id"] for e in out] == [9, 8, 7]
+assert out[0]["impact"] == 5 and out[0]["affected"] == ["US", "India"] and out[0]["sources"] == items
+assert [l["to"] for l in out[0]["links"]] == [2] and [l["to"] for l in out[2]["links"]] == [0]
+
+assert [b.strength(r) for r in (0.6, 0.4, 0.2, 0.19, -0.4)] == [
+    "usually move the same way", "often move the same way", "sometimes move the same way",
+    "mostly go their own way", "often move in opposite directions"]
+text = " ".join(b.explain_links({"US": {"US": None, "Japan": 0.1}, "Japan": {"US": 0.1, "Japan": None}},
+                                {"Japan": 0.5, "India": 0.2, "China": 0.1, "Europe": 0.9}))
+assert "Japan often rises" in text and "next day in India" in text and "little about the next day in China" in text
+assert "Europe" not in text and "pairs" not in text
+assert b.explain_links({}, {}) == []
+
+with tempfile.TemporaryDirectory() as d:
+    b.STATE = Path(d) / "state.json"
+    b.STATE.write_bytes(bytes(54))
+    state = b.load_state()
+    assert state["alerted"] == [] and (Path(d) / "state.damaged").exists()
+    state["alerted"].append("x")
+    b.save_state(state)
+    assert b.load_state() == state
+
+class Reply:
+    def __init__(self, code, text=""):
+        self.status_code, self.ok, self.text = code, code == 200, text
+    def json(self):
+        return {"candidates": [{"content": {"parts": [{"text": '{"a": 1}'}]}}]}
+def ask(*replies):
+    """Runs ask_gemini against canned replies; returns the result and the models tried."""
+    tried, queue = [], list(replies)
+    def post(url, **_):
+        tried.append(url.split("/")[-1].split(":")[0])
+        reply = queue.pop(0)
+        if isinstance(reply, Exception):
+            raise reply
+        return reply
+    with mock.patch.object(b.requests, "post", post), mock.patch.object(b.time, "sleep"):
+        try:
+            return b.ask_gemini("k", "p"), tried
+        except RuntimeError as e:
+            return str(e), tried
+assert ask(Reply(503), Reply(200)) == ({"a": 1}, list(b.MODELS))
+assert ask(b.requests.ReadTimeout(), Reply(200))[0] == {"a": 1}
+assert ask(Reply(400, "bad key")) == ("HTTP 400: bad key", [b.MODELS[0]])
+assert len(ask(*[Reply(503)] * 6)[1]) == 6
+
+def run_daily(*results):
+    sent = []
+    with mock.patch.object(b, "main", side_effect=results) as m, mock.patch.object(b.time, "sleep"), \
+            mock.patch.object(b, "notify", lambda title, body: sent.append(body)):
+        b.daily()
+    return m.call_count, sent
+assert run_daily(None, {"events": [{"headline": "H"}]}) == (2, ["Top story: H"])
+assert run_daily({"events": []}) == (1, ["No big market news today."])
+assert run_daily(None, None, None, None) == (4, ["Prices and headlines only: Gemini was unavailable."])
+print("ok")

@@ -1,0 +1,39 @@
+name: Daily brief
+on:
+  schedule:
+    - cron: "17 2 * * *"  # 7:47 in India; GitHub often starts late, and off-the-hour slots are quieter
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+concurrency: brief
+jobs:
+  brief:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    environment: github-pages
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+      - run: pip install -r requirements.txt
+      - run: python test_brief.py
+      - run: python brief.py ${{ github.event_name == 'schedule' && '--daily' || '' }}
+        env:
+          TZ: Asia/Kolkata
+          SITE_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+      - name: Save the archive and lesson history
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add site data/state.json
+          git diff --cached --quiet || git commit -m "Brief for $(TZ=Asia/Kolkata date +%F)"
+          git push
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: site
+      - uses: actions/deploy-pages@v5
