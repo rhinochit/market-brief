@@ -81,10 +81,10 @@ def ask(*replies):
             return b.ask_gemini("k", "p"), tried
         except RuntimeError as e:
             return str(e), tried
-assert ask(Reply(503), Reply(200)) == ({"a": 1}, list(b.MODELS))
+assert ask(Reply(503), Reply(200)) == ({"a": 1}, list(b.MODELS[:2]))
 assert ask(b.requests.ReadTimeout(), Reply(200))[0] == {"a": 1}
 assert ask(Reply(400, "bad key")) == ("HTTP 400: bad key", [b.MODELS[0]])
-assert len(ask(*[Reply(503)] * 6)[1]) == 6
+assert ask(*[Reply(503)] * 6)[1] == list(b.MODELS) * 2
 
 def run_daily(*results):
     sent = []

@@ -19,7 +19,8 @@ from markupsafe import Markup
 
 ROOT = Path(__file__).parent
 SITE, STATE = ROOT / "site", ROOT / "data" / "state.json"
-MODELS = ("gemini-3.8-flash", "gemini-3.6-flash")  # the second is used when the first is overloaded
+# Tried in order; the later ones cover for the first when Google is overloaded.
+MODELS = ("gemini-4-hydrogen", "gemini-3.8-flash", "gemini-3.1-flash-lite-preview")
 HEADERS = {"User-Agent": "Mozilla/5.0"}
 
 MARKETS = {
@@ -253,12 +254,12 @@ HEADLINES:
 
 def ask_gemini(key, prompt):
     error = None
-    for attempt in range(6):
-        if attempt and attempt % 2 == 0:
+    for attempt in range(2 * len(MODELS)):
+        if attempt == len(MODELS):
             time.sleep(20)
         try:
             r = requests.post(
-                f"https://generativelanguage.googleapis.com/v1beta/models/{MODELS[attempt % 2]}:generateContent",
+                f"https://generativelanguage.googleapis.com/v1beta/models/{MODELS[attempt % len(MODELS)]}:generateContent",
                 headers={"x-goog-api-key": key}, timeout=90,
                 json={"contents": [{"parts": [{"text": prompt}]}],
                       "generationConfig": {"responseMimeType": "application/json", "responseJsonSchema": SCHEMA}})
