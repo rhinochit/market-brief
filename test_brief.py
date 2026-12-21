@@ -4,6 +4,7 @@ from pathlib import Path
 import html
 import json
 import random
+import re
 import tempfile
 import xml.etree.ElementTree as ET
 from unittest import mock
@@ -33,6 +34,11 @@ feed = b"""<rss xmlns:atom="http://www.w3.org/2005/Atom"><channel>
 <item><title>Bad</title><link>javascript:alert(1)</link></item></channel></rss>"""
 items = b.parse_feed(feed, "X", datetime(2026, 12, 16, tzinfo=timezone.utc))
 assert [(i["title"], i["blurb"]) for i in items] == [("Fresh & new", "Hi")]
+assert items[0]["when"] == "2026-12-17T13:30+05:30"  # stored in India time
+timed = [{"title": str(h), "link": str(h), "when": f"2026-12-22T{h:02}:00+05:30"} for h in (3, 9, 6)] + [{"title": "x", "link": "x", "when": ""}]
+seen = b.latest_news(timed, [("major", "", [timed[1]])], datetime(2026, 12, 22, 10, tzinfo=b.IST), k=2)
+assert [(n["title"], n["level"], n["at"]) for n in seen] == [("9", "major", "09:00"), ("6", "other", "06:00")]
+assert b.latest_news(timed[:1], [], datetime(2026, 12, 23, tzinfo=b.IST))[0]["at"] == "Tue 03:00"
 for clock, part in (("00:05", "morning"), ("10:59", "morning"), ("11:00", "midday"), ("15:44", "midday"), ("15:45", "close")):
     assert b.session(datetime.fromisoformat(f"2026-12-22T{clock}")) == part
 def fake_prices(symbol):
@@ -139,4 +145,17 @@ def run_daily(*results):
 assert run_daily({"events": [{"headline": "H"}]}) == (1, ["Top story: H"])
 assert run_daily({"events": []}) == (1, ["No big market news today."])
 assert "AI summary is missing" in run_daily(None)[1][0]
+s = b.spark([1, 3, 2], 100, 20)
+assert s["line"] == "0.0,17.0 50.0,3.0 100.0,10.0" and s["up"] and round(s["change"]) == 100
+assert b.spark([5, 5, 5], 10, 20)["line"] == "0.0,10.0 5.0,10.0 10.0,10.0" and b.spark([5], 10, 20) is None
+assert not b.spark([3, 1], 10, 20)["up"]
+def ratio(style):
+    bg, fg = (tuple(map(int, re.findall(r"\d+", part))) for part in style.split(";"))
+    x, y = sorted((b.lum(bg), b.lum(fg)))
+    return (y + 0.05) / (x + 0.05)
+assert all(ratio(b.shade(c, k / 20)) >= 4.5 for c in ((21, 128, 61), (220, 38, 38), (37, 99, 235), (194, 65, 12)) for k in range(21))
+assert b.heat({"change": -9, "normal": 1}) == b.shade((220, 38, 38), 1) and "255" not in b.heat({"change": 3, "normal": 1}).split(";")[0]
+ist = lambda s: datetime.fromisoformat(s).replace(tzinfo=b.IST)
+assert [b.last_session(ist(s)) for s in ("2026-12-22T07:17", "2026-12-22T16:07", "2026-12-21T09:00", "2026-12-20T10:00")] == [
+    "2026-12-21", "2026-12-22", "2026-12-18", "2026-12-18"]  # Tue morning, Tue close, Mon morning, Sunday
 print("ok")

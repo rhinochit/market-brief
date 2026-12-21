@@ -1,14 +1,17 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>{{ lesson.title }}: Market Brief</title><meta name="theme-color" content="#f5f5f7"><style>{{ scripts['desk.css'] }}</style></head><body>
-<nav aria-label="Sections"><a class="brand" href="../index.html">Market Brief</a><a href="../index.html">Today</a><a href="../index.html#india">India</a><a href="../index.html#headlines">Headlines</a><a href="../index.html#world">World</a><a href="index.html">Learn</a></nav>
-<header><p class="mut">Unit: {{ unit }} · Lesson {{ number }} of {{ course|length }}</p></header>
-<main class="read lesson"><h1>{{ lesson.title }}</h1>
+<title>{{ lesson.title }}: Market Brief</title><meta name="theme-color" content="#f4f5f7"><link rel="preload" href="../assets/inter.woff2" as="font" type="font/woff2" crossorigin>
+<style>@font-face{font-family:Inter;src:url(../assets/inter.woff2) format("woff2");font-weight:100 900;font-display:swap}</style>
+<style>{{ scripts['desk.css'] }}</style></head><body>
+{% from 'ui.html' import rail %}{{ rail('../', 'learn') }}
+<div class="app">
+<main class="page read lesson"><header><p class="mut">Unit: {{ unit }} · Lesson {{ number }} of {{ course|length }}</p><h1>{{ lesson.title }}</h1></header>
 <article data-terms>{{ body }}</article>
 {% if example %}<section data-terms><h2>In the news, {{ example.day }}</h2><p>{{ example.text }}</p><p class="mut">Written by AI from that day's headlines, so it can be wrong.</p></section>{% endif %}
 <p><button id="done" data-slug="{{ lesson.slug }}" aria-pressed="false">Mark as done</button></p>
 <p class="turn">{% if before %}<a href="{{ before.slug }}.html">← {{ before.title }}</a>{% endif %}{% if after %}<a href="{{ after.slug }}.html">{{ after.title }} →</a>{% endif %}</p>
 <p class="mut">For learning, not investment advice.</p>
 </main>
+</div>
 <script>const LESSONS = {{ course|tojson }}, TERMS = {{ glossary|tojson }};</script><script>{{ scripts['learn.js'] }}</script><script>{{ scripts['terms.js'] }}</script>
 </body></html>

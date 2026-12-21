@@ -112,6 +112,14 @@ def session(now):
     return "morning" if clock < "11:00" else "midday" if clock < "15:45" else "close"
 
 
+def last_session(now):
+    """The most recent weekday whose Indian session should be finished (holidays aside)."""
+    day = now.date() if now.strftime("%H:%M") >= "15:45" else now.date() - timedelta(days=1)
+    while day.weekday() >= 5:
+        day -= timedelta(days=1)
+    return day.isoformat()
+
+
 def returns(closes):
     """[(previous day, day, % change)] in date order."""
     days = sorted(closes)
@@ -153,8 +161,40 @@ def snapshot(prices):
     _, day, change = rets[-1]
     normal = statistics.stdev(r[2] for r in rets[-61:-1])
     return {"level": prices["closes"][day], "day": day, "change": round(change, 2),
-            "normal": round(normal, 2), "open": prices["open"],
+            "normal": round(normal, 2), "open": prices["open"], "trend": [prices["closes"][d] for d in sorted(prices["closes"])[-66:]], "since": sorted(prices["closes"])[-66:][0],
             "shock": abs(change) >= 3 or (abs(change) >= 1.5 and abs(change) >= 2.5 * normal)}
+
+
+def spark(values, w, h, pad=3):
+    """Points for a small line chart, or None if there is too little to draw."""
+    if len(values) < 2:
+        return None
+    lo, hi = min(values), max(values)
+    y = (lambda v: pad + (hi - v) / (hi - lo) * (h - 2 * pad)) if hi > lo else (lambda v: h / 2)
+    line = " ".join(f"{i * w / (len(values) - 1):.1f},{y(v):.1f}" for i, v in enumerate(values))
+    return {"line": line, "area": f"M0,{h} L{line} L{w},{h} Z", "up": values[-1] >= values[0],
+            "change": (values[-1] / values[0] - 1) * 100, "lo": lo, "hi": hi}
+
+
+def lum(rgb):
+    c = [v / 255 for v in rgb]
+    c = [v / 12.92 if v <= 0.03928 else ((v + 0.055) / 1.055) ** 2.4 for v in c]
+    return 0.2126 * c[0] + 0.7152 * c[1] + 0.0722 * c[2]
+
+
+def shade(rgb, t):
+    """Inline style for a tile tinted from white (t=0) to rgb (t=1), with whichever text colour reads better."""
+    t = max(0.0, min(1.0, t))
+    bg = tuple(round(255 + (c - 255) * (0.1 + 0.9 * t)) for c in rgb)
+    dark, light = (0, 0, 0), (255, 255, 255)  # pure black: then one of the two always reaches 4.58:1
+    ratio = lambda a, b: (max(lum(a), lum(b)) + 0.05) / (min(lum(a), lum(b)) + 0.05)
+    text = dark if ratio(bg, dark) >= ratio(bg, light) else light
+    return Markup(f"background:rgb{bg};color:rgb{text}")
+
+
+def heat(m):
+    """Tile colour for a day's move: strength is the move against a normal day, full at three times normal."""
+    return shade((21, 128, 61) if m["change"] >= 0 else (220, 38, 38), abs(m["change"]) / m["normal"] / 3 if m["normal"] else 1)
 
 
 def strength(r):
@@ -207,7 +247,7 @@ def parse_feed(xml, source, cutoff):
         link, title = f.get("link", ""), unescape(f.get("title", ""))
         if not title or not link.startswith(("https://", "http://")):
             continue
-        raw = f.get("pubdate") or f.get("date")
+        raw, when = f.get("pubdate") or f.get("date"), None
         if raw:
             try:
                 when = parsedate_to_datetime(raw)
@@ -223,7 +263,7 @@ def parse_feed(xml, source, cutoff):
                     continue
         blurb = unescape(re.sub(r"<[^>]+>", " ", unescape(f.get("description", ""))))
         items.append({"source": source, "title": title, "link": link,
-                      "blurb": " ".join(blurb.split())[:300]})
+                      "blurb": " ".join(blurb.split())[:300], "when": when.astimezone(IST).isoformat(timespec="minutes") if when else ""})
     return items[:15]
 
 
@@ -421,6 +461,16 @@ def sort_headlines(news):
     return levels
 
 
+def latest_news(news, groups, now, k=8):
+    """The k newest timed headlines, each with its caution level and a short time such as "07:05" or "Mon 21:40"."""
+    level = {n["link"]: g[0] for g in groups for n in g[2]}
+    out = []
+    for n in sorted((n for n in news if n.get("when")), key=lambda n: n["when"], reverse=True)[:k]:
+        at = datetime.fromisoformat(n["when"])
+        out.append({**n, "level": level.get(n["link"], "other"), "at": at.strftime("%H:%M" if at.date() == now.date() else "%a %H:%M")})
+    return out
+
+
 def group_headlines(news, brief):
     """[(level, label, headlines)] with the most urgent first. A story's own headlines take its caution level and lead."""
     levels, first = dict(brief.get("levels", {})) if brief else {}, {}
@@ -589,6 +639,8 @@ def main():
     vix = markets.pop("VIX", None)
     extra = {n: snapshot(p) for n, p in fetch_all({**INDIA, **SECTORS, **COMPANIES}, problems).items()}
     india, sectors, companies = ({n: extra[n] for n in group if n in extra} for group in (INDIA, SECTORS, COMPANIES))
+    if "India" in markets and markets["India"]["day"] < last_session(now):
+        problems.append(f"Indian prices stop at {markets['India']['day']}: Yahoo has not sent a newer day yet, or it was a market holiday")
     india_closed = part != "morning" and "India" in markets and markets["India"]["day"] != today
     done = {n: finished(prices[n]) for n in markets}
     matrix = {a: {b: None if a == b else same_day(done[a], done[b]) for b in done} for a in done}
@@ -643,7 +695,11 @@ def main():
                   for b, r in row.items() if a < b and r is not None and r >= 0.4],
         "events": brief["events"] if brief else []}
 
+    groups = group_headlines(news, brief)
     env = Environment(loader=FileSystemLoader(ROOT), autoescape=True)
+    env.globals.update(spark=spark, heat=heat, shade=shade)
+    (SITE / "assets").mkdir(exist_ok=True)
+    (SITE / "assets" / "inter.woff2").write_bytes((ROOT / "assets" / "inter.woff2").read_bytes())
     shared = {  # Scripts and styles are inlined so each page is one file that also opens on a phone.
         "scripts": {n: Markup((ROOT / "assets" / n).read_text("utf-8")) for n in
                     ("desk.css", "d3-array.min.js", "d3-geo.min.js", "dots.js", "globe.js", "learn.js", "terms.js")},
@@ -653,7 +709,7 @@ def main():
     page = env.get_template("template.html").render(
         **shared, lesson=lesson, example=state["examples"].get(lesson["slug"]), now=now, today=today, part=part, india_closed=india_closed, topics=TOPICS,
         names=MARKETS, markets=markets, vix=vix, india=india, sectors=sectors, companies=companies, matrix=matrix, lead=lead, shocks=shocks, globe=globe,
-        simple=explain_links(matrix, lead), headlines=group_headlines(news, brief),
+        simple=explain_links(matrix, lead), headlines=groups, latest=latest_news(news, groups, now),
         brief=brief, possible=possible, news=news, problems=problems,
         archive=sorted({p.stem for p in SITE.glob("20*.html")} - {today}, reverse=True)[:30])
     (SITE / f"{today}.html").write_text(page, "utf-8")

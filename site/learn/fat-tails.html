@@ -1,60 +1,195 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Fat tails: Market Brief</title><meta name="theme-color" content="#f5f5f7"><style>:root{color-scheme:light;--bg:#f5f5f7;--card:#fff;--fg:#1d1d1f;--mut:#66666b;--line:#e3e3e8;--up:#1a7a35;--down:#d70015;--net:#0066cc;--mesh:#8db9e6;--amber:#b25000;--soft:#f5f5f7;--side:max(20px,calc((100vw - 1024px)/2))}
-*{box-sizing:border-box}
-html{scroll-padding-top:72px;-webkit-text-size-adjust:100%}
-body{margin:0;padding:0 var(--side) 64px;background:var(--bg);color:var(--fg);font:17px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI Variable Text","Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;-webkit-font-smoothing:antialiased}
-h1,h2,h3,h4,p,ul,ol{margin:0}h1,h2,h3{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI Variable Display","Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;text-wrap:balance}
-h1{font-size:clamp(2.1rem,5vw,3rem);line-height:1.1;letter-spacing:-.022em;font-weight:700}h2{font-size:1.75rem;line-height:1.2;letter-spacing:-.015em;font-weight:700;margin-bottom:14px}h3{font-size:1.2rem;line-height:1.3;margin-top:24px}h4{font-size:.94rem;font-weight:600;color:var(--mut);margin-top:20px}
-p+p,p+ul,ul+p{margin-top:10px}h3+p,h4+p,h4+ul{margin-top:6px}ul,ol{padding-left:1.2rem}li+li{margin-top:6px}a{color:var(--net);text-decoration:none}a:hover{text-decoration:underline}.mut{color:var(--mut);font-size:.88rem}
-.up{color:var(--up)}.down{color:var(--down)}.major{color:var(--down);font-weight:600}.watch{color:var(--amber);font-weight:600}
-button{font:inherit;color:var(--net);background:var(--soft);border:0;border-radius:99px;cursor:pointer;min-height:44px;padding:6px 20px}button:hover{background:#e8e8ed}
-:focus-visible{outline:3px solid var(--net);outline-offset:2px}.link{background:none!important;border-radius:0;padding:0;min-height:0;text-align:left}.link:hover{text-decoration:underline}
-nav{position:sticky;top:0;z-index:5;display:flex;align-items:center;margin:0 calc(-1*var(--side));padding:0 var(--side);background:rgba(245,245,247,.86);-webkit-backdrop-filter:saturate(180%) blur(20px);backdrop-filter:saturate(180%) blur(20px);border-bottom:1px solid var(--line)}
-nav a{color:var(--fg);font-size:.88rem;padding:15px 14px}nav .brand{font-size:1.2rem;font-weight:600;letter-spacing:-.01em;margin-right:auto;padding:10px 0}nav [aria-current]{color:var(--net);font-weight:600}
-header{padding:52px 0 26px}header .mut{font-size:1.15rem;margin-top:8px}body:has(.read) header{max-width:760px;margin:auto}body:has(.lesson) header{padding-bottom:8px}
-.strip{display:flex;overflow-x:auto;background:var(--card);border-radius:22px;padding:8px 0;margin-bottom:12px}
-.strip>div{display:flex;flex:0 0 auto;min-width:100%}.strip:not(.moving)>[aria-hidden]{display:none}.moving{overflow:hidden}.moving>div{animation:glide 32s linear infinite}@keyframes glide{to{transform:translateX(-100%)}}.moving:focus-within>div{animation-play-state:paused}@media(hover:hover){.moving:hover>div{animation-play-state:paused}}
-#today{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 16px}#today h1{flex-basis:100%}#today .mut{flex:1}#still{background:var(--card);font-size:.88rem}#still[hidden]{display:none}
-.strip>div>*{flex:1 0 auto;min-width:116px;color:var(--fg);background:none;border-radius:16px;padding:10px 12px;text-align:left;font-size:.84rem;line-height:1.35;font-variant-numeric:tabular-nums}
-.strip b{display:block;font-size:1.25rem;font-weight:600;letter-spacing:-.01em;margin:2px 0 6px}.strip span{display:inline-block;background:var(--mut);color:#fff;font-weight:600;font-size:.8rem;border-radius:7px;padding:2px 8px}.strip .up{background:var(--up)}.strip .down{background:var(--down)}
-section{background:var(--card);border-radius:28px;padding:36px 40px;margin-top:20px;overflow-wrap:anywhere}
-.lead{font-size:1.4rem;line-height:1.45;letter-spacing:-.008em}.alert{background:#ffeced;border-radius:22px;padding:18px 24px;margin-top:20px}.problems{margin:16px 4px}
-.next{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin-top:10px}.next li{background:var(--soft);border-radius:18px;padding:18px 20px;margin:0;font-size:.97rem}
-.story{border-top:1px solid var(--line)}h2+.story,h3+.story{border-top:0}.story summary{display:grid;grid-template-columns:44px 1fr;padding:22px 0;list-style:none}.story summary::-webkit-details-marker{display:none}
-.story strong{font-size:1.25rem;line-height:1.3;letter-spacing:-.01em;font-weight:600}.story summary:hover strong{color:var(--net)}.num{font-size:1.25rem;line-height:1.3;font-weight:600;color:var(--mut)}.story summary p{margin-top:8px}
-.more::after{content:"Read more ›"}[open] .more::after{content:"Show less"}.more{color:var(--net)}
-.body{padding:0 0 28px 44px}.body h4:first-child{margin-top:0}.body button{margin-top:20px}summary{cursor:pointer;padding:10px 0}
-.scroll{overflow-x:auto}table{border-collapse:collapse;font-size:.94rem;font-variant-numeric:tabular-nums}
-th,td{border-bottom:1px solid var(--line);padding:10px;text-align:right;font-weight:400;white-space:nowrap}tbody th{white-space:normal}th:first-child{text-align:left;padding-left:0}td:last-child{padding-right:0}thead th{color:var(--mut);font-size:.88rem}
-.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:0 48px;margin-bottom:16px}.two h3{margin-top:4px}.two table{width:100%}
-#globe{display:block;width:100%;max-width:560px;margin:auto;aspect-ratio:1;cursor:grab;touch-action:pan-y}
-.controls{display:flex;gap:8px;justify-content:center;margin:12px 0 18px}
-#panel{background:var(--soft);border-radius:20px;padding:22px 24px;margin-bottom:14px;overflow-wrap:anywhere}#panel h3{margin-top:0}#panel h3:focus{outline:none}#panel .close{float:right;background:var(--card);margin:-6px -8px 6px 12px;padding:6px 14px;font-size:.88rem}
-@media(min-width:900px){.atlas{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:0 32px;align-items:start}#panel{max-height:540px;overflow-y:auto}}
-.go{display:inline-block;margin-top:14px;padding:11px 22px;border-radius:99px;background:var(--net);color:#fff}.go:hover{background:#0058b0;text-decoration:none}
-#progress{margin-top:18px}progress{display:block;width:100%;height:8px;margin:8px 0;accent-color:var(--net)}
-.term{background:none!important;color:inherit;border-radius:0;border-bottom:1.5px dotted var(--net);padding:0;min-height:0}.term:hover{color:var(--net)}
-#tip{position:fixed;margin:0;inset:auto;max-width:min(340px,calc(100vw - 24px));background:var(--card);color:var(--fg);border:0;border-radius:18px;box-shadow:0 8px 40px rgba(0,0,0,.2);padding:16px 20px;font-size:.97rem}#tip strong{display:block}
-.tag{display:inline-block;background:var(--c);color:#fff;font-weight:600;font-size:.82rem;border-radius:99px;padding:2px 11px;margin-right:6px}
-.major-level{--c:var(--down);--tint:#ffeced}.watch-level{--c:var(--amber);--tint:#fff3e2}.market-level{--c:var(--net);--tint:#eaf3fd}.other-level{--c:var(--mut);--tint:var(--soft)}
-.level{background:var(--tint);border-radius:20px;padding:10px 24px;margin-top:14px}.level summary{font-weight:600}.level ul{list-style:none;padding:0 0 8px}.level li{padding:11px 0;margin:0;border-top:1px solid rgba(0,0,0,.08);line-height:1.4}.level a{color:var(--fg)}.level .mut{white-space:nowrap}.major-level a,.watch-level a{font-weight:600}
-@media(min-width:900px){.market-level ul,.other-level ul{columns:2;column-gap:36px}.level li{break-inside:avoid}}
-.read{max-width:760px;margin:auto}.read>#progress{margin:0 4px 24px}.lessons{padding-left:1.5rem}.lessons li{margin-top:18px}.lessons a{font-weight:600;font-size:1.1rem}.finished>a::after{content:" ✓ Done";color:var(--up);font-weight:400;font-size:.88rem}#done{background:var(--net);color:#fff}#done[aria-pressed=true]{background:#e3f3e7;color:var(--up)}
-.foot{margin-top:28px}.lesson{font-size:1.1rem;line-height:1.62}.lesson h1{margin-bottom:24px}.lesson article{background:var(--card);border-radius:28px;padding:36px 44px}.lesson h2{font-size:1.4rem;margin:38px 0 10px}.lesson section{background:var(--soft);border-radius:20px;padding:26px 30px}.lesson>section{background:var(--card);border-radius:28px;padding:32px 44px}.lesson section h2{margin-top:0}.lesson p,.lesson ul,.lesson ol,.lesson table{margin-top:14px}.lesson article>:first-child{margin-top:0}
-.lesson li{margin-top:8px}math{font-size:1.1em}math[display=block]{margin:18px 0;overflow-x:auto;overflow-y:hidden;padding:4px 0}.lesson svg{display:block;width:100%;height:auto;margin-top:18px}.lesson svg text{fill:var(--mut);font-size:13px}.lesson td,.lesson th{white-space:normal}
-.turn{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;margin:24px 0}
-@media(max-width:700px){
-  body{--side:16px;padding-bottom:104px}html{scroll-padding:12px 0 84px}header{padding:28px 4px 18px}h2{font-size:1.5rem}section,.lesson article{padding:24px 20px;border-radius:24px;margin-top:14px}.lead{font-size:1.2rem}
-  nav{position:fixed;top:auto;bottom:0;left:0;right:0;margin:0;padding:0 4px env(safe-area-inset-bottom);border-top:1px solid var(--line);border-bottom:0}nav .brand{display:none}
-  nav a{flex:1;text-align:center;font-size:.86rem;padding:17px 2px}.strip{margin-left:-16px;margin-right:-16px;border-radius:0;padding:6px 0}.strip>div>*{min-width:104px}
-  .story summary{grid-template-columns:30px 1fr}.body{padding-left:0}.lesson section,.lesson>section{padding:20px;border-radius:20px}.level{padding:8px 16px;margin-left:-8px;margin-right:-8px}#panel{padding:18px}
-  .lesson{font-size:1.06rem}.lesson math[display=block]{font-size:1em}.lesson svg text{font-size:20px}.lesson svg{overflow:visible}
+<title>Fat tails: Market Brief</title><meta name="theme-color" content="#f4f5f7"><link rel="preload" href="../assets/inter.woff2" as="font" type="font/woff2" crossorigin>
+<style>@font-face{font-family:Inter;src:url(../assets/inter.woff2) format("woff2");font-weight:100 900;font-display:swap}</style>
+<style>/* Light take on an operations dashboard: icon rail on the left, chip row, cards with coloured alert edges. */
+:root{color-scheme:light;--bg:#f4f5f7;--card:#fff;--fg:#111827;--mut:#5b6270;--line:#e6e8ec;--soft:#f7f8fa;--up:#15803d;--down:#dc2626;--net:#2563eb;--mesh:#93b4ee;--amber:#b45309;--violet:#6d5dfc;--lime:#d9f99d;
+  --font:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;--shadow:0 1px 2px rgba(16,24,40,.04),0 2px 6px rgba(16,24,40,.05)}
+*{box-sizing:border-box}[hidden]{display:none!important}
+html{scroll-padding-top:16px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);font:15.5px/1.55 var(--font);font-feature-settings:"cv11","ss01";-webkit-font-smoothing:antialiased}
+h1,h2,h3,h4,p,ul,ol{margin:0}
+h1{font-size:1.9rem;line-height:1.15;letter-spacing:-.025em;font-weight:700}
+h2{display:flex;align-items:center;gap:9px;font-size:1rem;line-height:1.3;letter-spacing:-.01em;font-weight:650;margin-bottom:14px}h2 .icon{color:var(--mut)}
+h3{font-size:1rem;line-height:1.35;font-weight:650;margin:18px 0 8px}h4{font-size:.84rem;font-weight:650;color:var(--mut);margin-top:16px}
+p+p,p+ul,ul+p{margin-top:10px}h3+p,h4+p,h4+ul{margin-top:4px}ul,ol{padding-left:1.15rem}li+li{margin-top:5px}
+a{color:var(--net);text-decoration:none}a:hover{text-decoration:underline}.mut{color:var(--mut);font-size:.86rem}
+b,td,.big,.pill,.tick,.heat b,.bars b,time{font-variant-numeric:tabular-nums}
+.up{color:var(--up)}.down{color:var(--down)}
+.icon{width:1.1em;height:1.1em;flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;vertical-align:-.17em}
+button{font:inherit;font-weight:550;color:var(--fg);background:var(--card);border:1px solid var(--line);border-radius:10px;cursor:pointer;min-height:40px;padding:6px 16px;box-shadow:var(--shadow)}button:hover{background:var(--soft);border-color:#d1d5db}
+:focus-visible{outline:3px solid var(--net);outline-offset:2px}
+.link{background:none;border:0;box-shadow:none;border-radius:0;padding:0;min-height:0;color:var(--net);text-align:left}.link:hover{background:none;text-decoration:underline}
+
+/* left rail; a bottom bar on phones */
+.rail{position:fixed;z-index:6;left:12px;top:12px;bottom:12px;width:76px;display:flex;flex-direction:column;align-items:center;gap:14px;padding:14px 0;background:var(--card);border:1px solid var(--line);border-radius:22px;box-shadow:var(--shadow)}
+.logo{display:grid;place-items:center;width:44px;height:44px;border-radius:14px;background:var(--lime);color:#1a2e05}.logo .icon{width:22px;height:22px;stroke-width:2.6}
+.rail nav{display:flex;flex-direction:column;gap:4px;width:100%}
+.rail nav a{display:flex;flex-direction:column;align-items:center;gap:3px;padding:6px 0;color:var(--mut);font-size:.68rem;font-weight:600;letter-spacing:.01em}.rail nav a:hover{color:var(--fg);text-decoration:none}
+.rail nav .icon{box-sizing:content-box;width:19px;height:19px;padding:9px;border-radius:50%;transition:background .15s}.rail nav a:hover .icon{background:var(--soft)}
+.rail nav [aria-current] {color:var(--fg)}.rail nav [aria-current] .icon{background:var(--fg);color:#fff}
+.app{margin-left:100px;max-width:1520px}
+
+/* price chips, moving like a news ticker */
+.strip{display:flex;overflow-x:auto;margin:14px 24px 0;-webkit-mask-image:linear-gradient(90deg,transparent,#000 28px,#000 calc(100% - 28px),transparent);mask-image:linear-gradient(90deg,transparent,#000 28px,#000 calc(100% - 28px),transparent)}
+.strip>div{display:flex;flex:0 0 auto;min-width:100%;padding:2px 0}.strip:not(.moving)>[aria-hidden]{display:none}.moving{overflow:hidden}.moving>div{animation:glide var(--loop,40s) linear infinite}@keyframes glide{to{transform:translateX(-100%)}}.moving:focus-within>div{animation-play-state:paused}@media(hover:hover){.moving:hover>div{animation-play-state:paused}}
+.tick{flex:none;display:inline-flex;align-items:center;gap:8px;margin-right:8px;padding:5px 8px 5px 14px;min-height:38px;border:1px solid var(--line);border-radius:999px;background:var(--card);box-shadow:none;color:var(--fg);font-weight:400;font-size:.86rem;white-space:nowrap}
+button.tick:hover{background:var(--soft)}.tick span{color:var(--mut);font-weight:550}.tick b{font-weight:650}
+
+/* title, notes, quick actions */
+.title{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:12px;padding:22px 24px 0}.title .mut{margin-top:4px;font-size:.9rem}
+.status{display:flex;align-items:center;gap:8px}.live{display:inline-flex;align-items:center;gap:7px;padding:7px 14px;border:1px solid var(--line);border-radius:999px;background:var(--card);font-size:.84rem;font-weight:550}.live i{width:8px;height:8px;border-radius:50%;background:#22c55e;box-shadow:0 0 0 3px #dcfce7}
+#still{min-height:36px;padding:4px 14px;font-size:.84rem;border-radius:999px}
+.notes{padding:14px 24px 0}.notes>*+*{margin-top:8px}.shock{display:flex;gap:10px;align-items:flex-start;background:#fef2f2;border:1px solid #fecaca;color:#7f1d1d;border-radius:12px;padding:12px 16px}.shock .icon{color:var(--down);margin-top:3px}
+.small summary{cursor:pointer;font-size:.84rem;color:var(--mut);width:max-content;max-width:100%}.small ul{font-size:.84rem;color:var(--mut);margin-top:6px}
+.actions{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;padding:16px 24px 0}
+.actions a{display:flex;align-items:center;gap:12px;padding:12px 14px;background:var(--card);border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow);color:var(--fg)}.actions a:hover{text-decoration:none;border-color:#cfd4dc}
+.actions .icon{box-sizing:content-box;width:18px;height:18px;padding:9px;border-radius:10px;background:var(--soft);border:1px solid var(--line)}.actions b{display:block;font-weight:650;font-size:.93rem}.actions small{display:block;color:var(--mut);font-size:.8rem;line-height:1.35}
+
+/* grid */
+.dash{display:grid;gap:16px;padding:16px 24px 32px;grid-template-columns:minmax(0,1fr);grid-template-areas:"brief" "nifty" "stories" "sectors" "watch" "activity" "lesson" "fno" "globe" "heads" "links"}
+.brief{grid-area:brief}.nifty{grid-area:nifty}.stories{grid-area:stories}.sectors{grid-area:sectors}.watch{grid-area:watch}.activity{grid-area:activity}.lesson-card{grid-area:lesson}.fno{grid-area:fno}.globe-card{grid-area:globe}.heads{grid-area:heads}.links{grid-area:links}
+@media(min-width:760px){.dash{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-areas:"brief brief" "nifty watch" "stories stories" "sectors activity" "lesson fno" "globe globe" "heads heads" "links links"}}
+@media(min-width:1180px){.dash{grid-template-columns:repeat(12,minmax(0,1fr));grid-template-areas:
+  "brief brief brief brief brief brief brief nifty nifty nifty nifty nifty"
+  "stories stories stories stories stories stories stories watch watch watch watch watch"
+  "stories stories stories stories stories stories stories sectors sectors sectors sectors sectors"
+  "activity activity activity activity activity activity activity lesson lesson lesson lesson lesson"
+  "activity activity activity activity activity activity activity fno fno fno fno fno"
+  "globe globe globe globe globe globe globe globe globe globe globe globe"
+  "heads heads heads heads heads heads heads heads heads heads heads heads"
+  "links links links links links links links links links links links links"}}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow);padding:20px 22px;min-width:0;overflow-wrap:break-word}
+.row{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 12px;margin-bottom:14px}.row h2{margin:0}
+.count,.see{font-size:.8rem;font-weight:600;color:var(--mut);border:1px solid var(--line);border-radius:999px;padding:3px 11px}.see:hover{text-decoration:none;color:var(--fg)}
+
+/* brief */
+.new{background:#eff6ff;border:1px solid #dbeafe;border-radius:12px;padding:12px 16px;margin-bottom:16px}.new b{color:#1d4ed8}
+.lead{font-size:1.16rem;line-height:1.55;letter-spacing:-.006em}
+.next{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px}.next li{margin:0;background:var(--soft);border:1px solid var(--line);border-radius:12px;padding:12px 14px;font-size:.92rem}
+
+/* Nifty */
+.big{display:flex;align-items:center;gap:10px;font-size:2.2rem;font-weight:700;letter-spacing:-.025em;line-height:1.15;margin-top:-4px}.big .pill{font-size:.9rem;padding:3px 9px}
+.plot{position:relative;padding-left:56px;margin-top:16px}.axis{position:absolute;left:0;top:0;width:50px;height:200px}.axis span{position:absolute;right:4px;transform:translateY(-50%);font-size:.72rem;color:var(--mut)}
+.area-chart{display:block;width:100%;height:200px;overflow:visible}.area-chart line{stroke:#eceef2;stroke-width:1}.area-chart path{fill:url(#gv)}.area-chart polyline{fill:none;stroke:var(--violet);stroke-width:2;stroke-linejoin:round}
+.dates{display:flex;justify-content:space-between;gap:8px;margin-top:6px;font-size:.76rem;color:var(--mut)}.dates .up,.dates .down{font-weight:650}.dates span{white-space:nowrap}
+.mini{list-style:none;padding:0;margin-top:14px;border-top:1px solid var(--line)}.mini li{display:grid;grid-template-columns:1fr auto auto 72px;align-items:center;gap:10px;margin:0;padding:9px 0;border-bottom:1px solid var(--line);font-size:.9rem}.mini b{font-weight:600}.mini .spark{width:72px;height:24px}.nifty>.mut:last-child{margin-top:10px}
+
+/* numbers and sparklines */
+.pill{display:inline-flex;align-items:center;gap:3px;font-size:.78rem;font-weight:650;border-radius:6px;padding:1px 7px;white-space:nowrap}.pill.up{background:#dcfce7;color:#166534}.pill.down{background:#fee2e2;color:#b91c1c}.pill.flat{background:#f1f3f6;color:#374151}
+.spark{display:block;overflow:visible}.spark polyline{fill:none;stroke-width:1.6;stroke-linejoin:round;stroke-linecap:round}.spark.rise polyline{stroke:var(--up)}.spark.fall polyline{stroke:var(--down)}.spark.rise .area{fill:url(#gu)}.spark.fall .area{fill:url(#gd)}
+@media(prefers-reduced-motion:no-preference){.spark polyline{stroke-dasharray:1;stroke-dashoffset:1;animation:draw 1.1s ease-out .15s forwards}@keyframes draw{to{stroke-dashoffset:0}}}
+
+/* caution colours, shared by stories, activity and headlines */
+.major-level,.major-card{--c:var(--down);--tint:#fef2f2;--edge:#fecaca;--chip:#fee2e2;--ink:#b91c1c}
+.watch-level,.watch-card{--c:#f59e0b;--tint:#fffbeb;--edge:#fde68a;--chip:#fef3c7;--ink:#92400e}
+.market-level{--c:var(--net);--tint:#eff6ff;--edge:#dbeafe;--chip:#dbeafe;--ink:#1e40af}
+.other-level,.none-card{--c:#c9ced6;--tint:var(--soft);--edge:var(--line);--chip:#eef0f3;--ink:#374151}
+.tag{display:inline-flex;align-items:center;gap:4px;background:var(--chip);color:var(--ink);font-weight:650;font-size:.74rem;border-radius:6px;padding:1px 7px;white-space:nowrap}.tag .icon{width:12px;height:12px}
+.dot{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:6px;background:var(--c,#9ca3af)}.dot.major{--c:var(--down)}.dot.watch{--c:#f59e0b}.dot.market{--c:var(--net)}.dot.up{--c:#22c55e}.dot.down{--c:var(--down)}
+.tri{display:inline-block;width:0;height:0;margin-right:6px;border:6px solid transparent;border-top:0;border-bottom:10px solid var(--c)}.tri.major{--c:var(--down)}.tri.watch{--c:var(--amber)}
+
+/* alert queue */
+.story{border:1px solid var(--edge);border-left:4px solid var(--c);border-radius:12px;background:var(--tint)}.story+.story{margin-top:10px}.none-card{background:var(--card)}
+.story summary{display:grid;grid-template-columns:34px minmax(0,1fr) 20px;gap:12px;align-items:start;padding:12px 14px;list-style:none;cursor:pointer}.story summary::-webkit-details-marker{display:none}
+.topic{display:grid;place-items:center;width:34px;height:34px;border-radius:10px;background:var(--card);border:1px solid var(--line);color:#374151}.topic .icon{width:17px;height:17px}
+.line{display:flex;flex-wrap:wrap;align-items:center;gap:4px 8px}.story strong{font-size:.98rem;line-height:1.4;font-weight:650}.story[data-top] strong{font-size:1.04rem}.story summary:hover strong{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+.sum{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;margin-top:3px;color:#374151;font-size:.9rem;line-height:1.45}.story[open] .sum{display:block}
+.meta{display:flex;flex-wrap:wrap;align-items:center;gap:4px 10px;margin-top:7px;font-size:.78rem;color:var(--mut)}.num{font-weight:700}
+.impact{display:inline-flex;gap:2px}.impact i{width:5px;height:11px;border-radius:2px;background:#d6dae1}.impact .on{background:var(--violet)}
+.open-icon{color:var(--mut);margin-top:6px;transition:transform .2s}.story[open] .open-icon{transform:rotate(180deg)}
+.body{padding:0 16px 16px 60px;font-size:.94rem}.body button{display:inline-flex;align-items:center;gap:6px;margin-top:16px}
+
+/* recent activity */
+.feed{list-style:none;padding:0}.feed li{display:grid;grid-template-columns:36px minmax(0,1fr);gap:12px;margin:0;padding:11px 12px;border:1px solid var(--line);border-left:4px solid var(--c);border-radius:12px}.feed li+li{margin-top:8px}
+.src{display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:var(--soft);border:1px solid var(--line);font-size:.72rem;font-weight:700;color:var(--mut);text-transform:uppercase}
+.feed a{color:var(--fg);font-weight:550;font-size:.93rem;line-height:1.4}.chips{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin-top:6px;font-size:.76rem;color:var(--mut)}.chip{border:1px solid var(--line);background:var(--soft);border-radius:6px;padding:0 7px;color:#374151}
+
+/* lesson and F&O */
+.lesson-card h3{margin-top:0;font-size:1.12rem}.example{background:var(--soft);border-left:3px solid var(--net);border-radius:0 10px 10px 0;padding:10px 14px;margin-top:12px}.example h4{margin-top:0}
+.go{display:inline-flex;margin-top:14px;padding:9px 18px;border-radius:10px;background:var(--fg);color:#fff;font-weight:600}.go:hover{background:#374151;text-decoration:none}
+#progress{margin-top:14px}progress{display:block;width:100%;height:6px;margin:8px 0;accent-color:var(--violet)}
+
+/* tables */
+.scroll{overflow-x:auto}table{border-collapse:collapse;font-size:.9rem;width:100%}
+th,td{border-bottom:1px solid var(--line);padding:9px 8px;text-align:right;font-weight:400;white-space:nowrap}th:first-child{text-align:left;padding-left:0}td:last-child{padding-right:0}thead th{color:var(--mut);font-size:.74rem;font-weight:600;letter-spacing:.04em;text-transform:uppercase}
+.list tbody tr:hover{background:var(--soft)}.list th small{display:block;color:var(--mut);font-size:.74rem}.list .link{font-weight:600}.list .spark{width:96px;height:28px;margin-left:auto}
+
+/* sectors */
+.bars{list-style:none;padding:0}.bars li{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(70px,1fr) 62px;gap:10px;align-items:center;margin:0;padding:6px 0;font-size:.88rem}.bars li+li{border-top:1px solid #f0f1f4}
+.bars em{font-style:normal;font-size:.72rem;font-weight:650;color:var(--amber);white-space:nowrap}
+.track{position:relative;height:10px;border-radius:99px;background:#f0f2f5}.track::before{content:"";position:absolute;left:50%;top:-3px;bottom:-3px;width:1px;background:#c9ced6}
+.track i{position:absolute;top:0;bottom:0;min-width:2px}.track i.up{left:50%;border-radius:0 99px 99px 0;background:#22c55e}.track i.down{right:50%;border-radius:99px 0 0 99px;background:#ef4444}
+.bars b{text-align:right;font-weight:650}
+.heat{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(118px,1fr));gap:6px}.heat li{margin:0;border-radius:10px;padding:9px 11px;min-height:64px;display:flex;flex-direction:column;justify-content:space-between}
+.heat span{font-size:.82rem;font-weight:600;line-height:1.25}.heat b{font-size:1.02rem;font-weight:700}.sectors>.mut{margin-top:12px}
+
+/* globe */
+.legend{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:.8rem;color:var(--mut);margin:0}.legend span{display:inline-flex;align-items:center}
+.map{position:relative;display:grid;gap:14px;grid-template-areas:"globe" "controls" "panel";background:radial-gradient(circle at 60% 45%,#fff,#eef2f8 70%);border:1px solid var(--line);border-radius:14px;padding:14px}
+#globe{grid-area:globe;display:block;width:100%;max-width:560px;margin:auto;aspect-ratio:1;cursor:grab;touch-action:pan-y}
+.controls{grid-area:controls;display:flex;gap:8px;justify-content:center}.controls button{display:grid;place-items:center;width:40px;height:40px;padding:0;border-radius:50%}
+#panel{grid-area:panel;background:var(--card);border:1px solid var(--line);border-radius:14px;box-shadow:0 6px 20px rgba(16,24,40,.08);padding:16px 18px;overflow-wrap:break-word}#panel h3{margin-top:0}#panel h3:focus{outline:none}#panel .close{float:right;margin:-4px -6px 6px 12px;min-height:36px;padding:3px 12px;font-size:.84rem}
+@media(min-width:1000px){.map{grid-template-columns:minmax(300px,380px) minmax(0,1fr);grid-template-areas:"panel globe"}#panel{align-self:start;max-height:540px;overflow-y:auto}.controls{position:absolute;right:16px;bottom:16px;flex-direction:column}}
+.foot-row{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 16px;margin-top:10px}
+
+/* headlines */
+.filters{display:flex;flex-wrap:wrap;gap:2px;padding:4px;background:#eef0f3;border-radius:12px}
+.filters button{display:inline-flex;align-items:center;min-height:34px;padding:4px 12px;border:0;border-radius:9px;background:none;box-shadow:none;font-size:.84rem;color:#374151}.filters button:hover{background:rgba(255,255,255,.6)}
+.filters [aria-pressed=true]{background:var(--card);color:var(--fg);box-shadow:var(--shadow)}.filters b{margin-left:7px;padding:0 7px;border-radius:999px;background:#e2e5ea;font-size:.74rem}
+.levels{display:grid;gap:12px;margin-top:14px;align-items:start;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr))}.other-level{grid-column:1/-1}
+.level{background:var(--tint);border:1px solid var(--edge);border-radius:14px;padding:12px 16px}.level h3{display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px;margin:0 0 4px;font-size:.84rem;font-weight:500;color:#374151}
+.level ul{list-style:none;padding:0}.level li{padding:8px 0;margin:0;border-top:1px solid rgba(0,0,0,.07);font-size:.9rem;line-height:1.4}.level a{color:var(--fg)}.level .mut{white-space:nowrap;font-size:.78rem}.major-level a,.watch-level a{font-weight:600}
+@media(min-width:1000px){.levels .level:not(.other-level) ul{max-height:560px;overflow-y:auto}.other-level ul{columns:3;column-gap:28px}.level li{break-inside:avoid}}
+.days{display:flex;flex-wrap:wrap;gap:4px 14px}
+
+/* how markets move together */
+.grid-r td{text-align:center;font-weight:600;border:2px solid var(--card);border-radius:6px;min-width:58px}.grid-r .self{color:var(--mut);background:var(--soft)}.grid-r th{font-size:.8rem}
+.pair{display:grid;gap:12px 40px;margin-top:12px}.pair>div{min-width:0}@media(min-width:1000px){.pair{grid-template-columns:minmax(0,1fr) minmax(0,1.2fr)}}.pair h3:first-child{margin-top:0}
+
+/* glossary popover */
+.term{background:none;border:0;box-shadow:none;color:inherit;font-weight:inherit;border-radius:0;border-bottom:1.5px dotted var(--net);padding:0;min-height:0}.term:hover{color:var(--net);background:none}
+#tip{position:fixed;margin:0;inset:auto;max-width:min(340px,calc(100vw - 24px));background:var(--card);color:var(--fg);border:1px solid var(--line);border-radius:12px;box-shadow:0 10px 30px rgba(16,24,40,.16);padding:14px 16px;font-size:.93rem}#tip strong{display:block}
+
+/* learn pages */
+.page{max-width:800px;padding:26px 24px 48px}.page>header{margin-bottom:18px}.page>header .mut{margin-top:4px}
+.page>section,.lesson article{background:var(--card);border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow);padding:24px 28px;margin-top:16px}
+.page>section h2{font-size:1.15rem;margin-bottom:4px}
+.lessons{padding-left:1.4rem}.lessons li{margin-top:14px}.lessons a{font-weight:600}.finished>a::after{content:" ✓ Done";color:var(--up);font-weight:500;font-size:.86rem}
+#done{background:var(--fg);border-color:var(--fg);color:#fff}#done[aria-pressed=true]{background:#dcfce7;border-color:#bbf7d0;color:#166534}
+.lesson{font-size:1.06rem;line-height:1.65}.lesson h1{font-size:2rem;margin-top:6px}.lesson article{padding:32px 40px}
+.lesson article h2{font-size:1.3rem;margin:32px 0 8px}.lesson p,.lesson ul,.lesson ol,.lesson table{margin-top:12px}.lesson article>:first-child{margin-top:0}
+.lesson article section{background:var(--soft);border:1px solid var(--line);border-radius:12px;padding:20px 24px;margin-top:22px}.lesson article section h2{margin-top:0}.lesson>section{margin-top:16px}.lesson>section h2{margin-top:0}
+.lesson li{margin-top:6px}math{font-size:1.1em}math[display=block]{margin:16px 0;overflow-x:auto;overflow-y:hidden;padding:4px 0}.lesson svg{display:block;width:100%;height:auto;margin-top:16px}.lesson svg text{fill:var(--mut);font-size:13px}.lesson td,.lesson th{white-space:normal}
+.turn{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;margin:22px 0}
+.foot{padding:0 24px 40px}
+
+/* phones */
+@media(max-width:759px){
+  body{font-size:15px}html{scroll-padding:12px 0 84px}
+  .rail{left:0;right:0;top:auto;bottom:0;width:auto;padding:0;border:0;border-top:1px solid var(--line);border-radius:0;background:rgba(255,255,255,.96);-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px)}
+  .logo{display:none}.rail nav{flex-direction:row;gap:0;padding:4px 0 env(safe-area-inset-bottom)}.rail nav a{flex:1;min-width:0;padding:4px 0;font-size:.64rem}.rail nav .icon{width:18px;height:18px;padding:6px 12px;border-radius:999px}
+  .app{margin:0;padding-bottom:76px}.strip{margin:10px 0 0}.title{padding:16px 12px 0}h1{font-size:1.6rem}.notes{padding:12px 12px 0}
+  .actions{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:minmax(210px,1fr);overflow-x:auto;padding:14px 12px 2px;scrollbar-width:none}
+  .dash{padding:12px;gap:12px}.panel{padding:16px;border-radius:16px}.page{padding:18px 12px 32px}.page>section,.lesson article{padding:18px}
+  .list th:last-child,.list td:last-child{display:none}.list tbody th{white-space:normal;min-width:110px}.list .spark{width:60px}.list td:nth-last-child(2){padding-right:0}
+  .body{padding:0 14px 14px}.lead{font-size:1.06rem}.big{font-size:1.9rem}.story summary{grid-template-columns:30px minmax(0,1fr) 18px;gap:10px;padding:12px}.topic{width:30px;height:30px}
+  .bars li{grid-template-columns:minmax(0,1.4fr) minmax(60px,1fr) 58px}
+  .lesson{font-size:1.02rem}.lesson h1{font-size:1.6rem}.lesson article section{padding:16px}.lesson math[display=block]{font-size:1em}.lesson svg text{font-size:20px}.lesson svg{overflow:visible}
 }
 </style></head><body>
-<nav aria-label="Sections"><a class="brand" href="../index.html">Market Brief</a><a href="../index.html">Today</a><a href="../index.html#india">India</a><a href="../index.html#headlines">Headlines</a><a href="../index.html#world">World</a><a href="index.html">Learn</a></nav>
-<header><p class="mut">Unit: Risk first · Lesson 14 of 18</p></header>
-<main class="read lesson"><h1>Fat tails</h1>
+<aside class="rail"><a class="logo" href="../index.html#today" aria-label="Market Brief, today"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M16 7h6v6"/><path d="m22 7-8.5 8.5-5-5L2 17"/></svg></a>
+<nav aria-label="Sections">
+<a href="../index.html#today" class="go-brief"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect width="7" height="7" x="3" y="3" rx="1"/><rect width="7" height="7" x="14" y="3" rx="1"/><rect width="7" height="7" x="14" y="14" rx="1"/><rect width="7" height="7" x="3" y="14" rx="1"/></svg><span>Brief</span></a>
+<a href="../index.html#stories" class="go-alert"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3"/><path d="M12 9v4"/><path d="M12 17h.01"/></svg><span>Alerts</span></a>
+<a href="../index.html#markets" class="go-markets"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3v16a2 2 0 0 0 2 2h16"/><path d="m19 9-5 5-4-4-3 3"/></svg><span>Markets</span></a>
+<a href="../index.html#world" class="go-globe"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg><span>World</span></a>
+<a href="../index.html#fno" class="go-fno"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z"/><path d="M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12"/><path d="M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17"/></svg><span>F&amp;O</span></a>
+<a href="../index.html#headlines" class="go-news"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 18h-5"/><path d="M18 14h-8"/><path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-4 0v-9a2 2 0 0 1 2-2h2"/><rect width="8" height="4" x="10" y="6" rx="1"/></svg><span>News</span></a>
+<a href="index.html" class="go-learn" aria-current="page"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v16"/><path d="M20.001 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z"/></svg><span>Learn</span></a>
+</nav></aside>
+<div class="app">
+<main class="page read lesson"><header><p class="mut">Unit: Risk first · Lesson 14 of 18</p><h1>Fat tails</h1></header>
 <article data-terms><p>The normal distribution is the first model everyone learns. It works well for ordinary days in the market. It fails badly on the days that ruin people.</p>
 <h2>The test</h2>
 <p>Measure each day in standard deviations from the average, <math display="inline"><mrow><mi>z</mi><mo>&#x0003D;</mo><mo stretchy="false">&#x00028;</mo><mi>r</mi><mo>&#x02212;</mo><mi>&#x003BC;</mi><mo stretchy="false">&#x00029;</mo><mo>&#x0002F;</mo><mi>&#x003C3;</mi></mrow></math>. If returns were normal, we know how often large values of <math display="inline"><mrow><mi>z</mi></mrow></math> should appear. Here is the Nifty since September 2007: 4,724 days, with <math display="inline"><mrow><mi>&#x003C3;</mi><mo>&#x0003D;</mo><mn>1.289</mn><mi>&#x00025;</mi></mrow></math>.</p>
@@ -78,6 +213,7 @@ th,td{border-bottom:1px solid var(--line);padding:10px;text-align:right;font-wei
 <p class="turn"><a href="volatility.html">← Volatility</a><a href="correlation-and-beta.html">Correlation and beta →</a></p>
 <p class="mut">For learning, not investment advice.</p>
 </main>
+</div>
 <script>const LESSONS = [{"slug": "shares-and-indices", "title": "Shares and indices"}, {"slug": "order-book", "title": "The order book"}, {"slug": "returns", "title": "Returns"}, {"slug": "what-moves-an-index", "title": "What moves an index"}, {"slug": "rates-and-inflation", "title": "Interest rates and inflation"}, {"slug": "rupee-oil-foreign-money", "title": "The rupee, oil and foreign money"}, {"slug": "overnight-moves", "title": "Overnight moves and the Nifty"}, {"slug": "bond-yields", "title": "Bond yields and share values"}, {"slug": "war-and-sanctions", "title": "War and sanctions"}, {"slug": "elections-and-budgets", "title": "Elections and budgets"}, {"slug": "sectors", "title": "Sectors"}, {"slug": "reading-a-market-day", "title": "Reading a market day"}, {"slug": "volatility", "title": "Volatility"}, {"slug": "fat-tails", "title": "Fat tails"}, {"slug": "correlation-and-beta", "title": "Correlation and beta"}, {"slug": "diversification", "title": "Diversification"}, {"slug": "drawdown-and-position-size", "title": "Drawdown and position size"}, {"slug": "expected-value", "title": "Expected value, and why most F\u0026O traders lose"}], TERMS = {"Arbitrage": {"also": [], "means": "Buying and selling the same thing in two places to earn a near-riskless profit from the price difference."}, "Ask": {"also": ["ask price"], "means": "The lowest price a seller will accept right now."}, "Bank Nifty": {"also": ["Nifty Bank"], "means": "An index of large Indian bank shares."}, "Basis point": {"also": ["basis points", "bps"], "means": "One hundredth of a percentage point. A rise from 5.50% to 6.00% is 50 basis points."}, "Bear market": {"also": [], "means": "A long fall in prices, often counted as 20% or more from the peak."}, "Beta": {"also": [], "means": "How much a share tends to move when the market moves 1%. A beta of 1.2 suggests about 1.2%."}, "Bid": {"also": ["bid price"], "means": "The highest price a buyer will pay right now."}, "Bond": {"also": ["bonds"], "means": "A loan that can be bought and sold. It pays interest and returns the loan at the end."}, "Bond yield": {"also": ["bond yields", "Treasury yield", "Treasury yields", "yield", "yields"], "means": "The yearly return from buying a bond at today\u0027s price and holding it to the end. It rises when the bond\u0027s price falls."}, "Brent": {"also": ["Brent crude"], "means": "The main world price for crude oil, in US dollars a barrel."}, "Bull market": {"also": [], "means": "A long rise in prices."}, "Call option": {"also": ["call options"], "means": "The right, but not the duty, to buy at a fixed price until a set date. It gains when the price rises."}, "Capital expenditure": {"also": ["capex"], "means": "Money a company or government spends on lasting things such as factories, roads and machines."}, "Central bank": {"also": ["central banks"], "means": "The institution that manages a country\u0027s money and interest rates, such as the RBI or the US Federal Reserve."}, "Circuit breaker": {"also": ["circuit breakers"], "means": "A rule that pauses trading after a very large move."}, "Correlation": {"also": [], "means": "How reliably two things move together, from \u22121 (opposite) through 0 (unrelated) to 1 (in step)."}, "Credit rating": {"also": ["credit ratings"], "means": "A grade for how likely a borrower is to repay."}, "Current account deficit": {"also": [], "means": "When a country pays more to the world for goods, services and income than it earns."}, "DII": {"also": ["DIIs"], "means": "Domestic institutional investors: Indian mutual funds, insurers, banks and pension funds."}, "Default": {"also": ["defaults", "defaulted"], "means": "Failing to pay a debt on time."}, "Derivative": {"also": ["derivatives"], "means": "A contract whose value comes from something else, such as a share or an index. Futures and options are derivatives."}, "Diversification": {"also": [], "means": "Spreading money over different things so that some risks cancel out."}, "Dividend": {"also": ["dividends"], "means": "Part of a company\u0027s profit paid out to its shareholders."}, "Dovish": {"also": [], "means": "Leaning towards lower interest rates to support growth. The opposite is hawkish."}, "Drawdown": {"also": [], "means": "The fall from the highest value so far."}, "ECB": {"also": ["European Central Bank"], "means": "The central bank for the countries that use the euro."}, "ETF": {"also": ["ETFs"], "means": "Exchange-traded fund: a basket of investments that trades like one share."}, "Emerging market": {"also": ["emerging markets"], "means": "A country whose economy and markets are still developing, such as India or Brazil."}, "Expiry": {"also": ["expiry day"], "means": "The day a futures or options contract ends."}, "FPI": {"also": ["FPIs", "FII", "FIIs", "foreign portfolio investors", "foreign institutional investors"], "means": "Foreign investors who buy Indian shares and bonds without controlling the companies."}, "Federal Reserve": {"also": ["the Fed"], "means": "The central bank of the United States. Its interest rate affects markets everywhere."}, "Fiscal deficit": {"also": [], "means": "The gap between what a government spends and what it earns. It is covered by borrowing."}, "Free float": {"also": ["free-float"], "means": "The shares ordinary investors can trade, leaving out those held by founders or the government."}, "Futures": {"also": [], "means": "Contracts to buy or sell at a fixed price on a set date. Both sides must go through with it."}, "GDP": {"also": [], "means": "The value of everything a country produces in a period."}, "GIFT Nifty": {"also": [], "means": "Nifty futures traded in Gujarat\u0027s GIFT City, including when Mumbai is closed. A first clue to the opening price."}, "Hawkish": {"also": [], "means": "Leaning towards higher interest rates to control inflation. The opposite is dovish."}, "Hedge": {"also": ["hedging", "hedged"], "means": "A second position that gains when the first one loses, to reduce risk."}, "IPO": {"also": ["IPOs"], "means": "Initial public offering: the first time a company sells its shares to the public."}, "Implied volatility": {"also": [], "means": "The size of future price swings suggested by today\u0027s option prices."}, "Index": {"also": ["indices"], "means": "One number that follows the prices of a group of shares."}, "India VIX": {"also": [], "means": "How large a swing in the Nifty options are pricing for the next 30 days, as a yearly percentage."}, "Inflation": {"also": [], "means": "The speed at which prices in general are rising."}, "Leverage": {"also": ["leveraged"], "means": "Using borrowed money or a small deposit to control a larger position. It multiplies gains and losses."}, "Limit order": {"also": ["limit orders"], "means": "An order that trades only at your price or better."}, "Liquidity": {"also": ["liquid"], "means": "How easily something can be traded without moving its price."}, "Long position": {"also": [], "means": "A position that gains when the price rises."}, "Lot size": {"also": [], "means": "The fixed number of units in one futures or options contract."}, "Margin": {"also": [], "means": "A deposit you must keep with the broker to hold a position. In company news it means profit as a share of sales."}, "Margin call": {"also": ["margin calls"], "means": "A demand to add money because losses have used up your deposit."}, "Market capitalisation": {"also": ["market cap", "market capitalization"], "means": "Share price times the number of shares: the value of the whole company."}, "Market order": {"also": ["market orders"], "means": "An order that trades at once at whatever price is available."}, "Monetary policy": {"also": [], "means": "A central bank\u0027s decisions about interest rates and the supply of money."}, "NBFC": {"also": ["NBFCs"], "means": "Non-banking financial company: a firm that lends money but is not a bank."}, "NPA": {"also": ["NPAs", "non-performing assets"], "means": "A bank loan on which payments have stopped, usually for more than 90 days."}, "Nifty": {"also": ["Nifty 50"], "means": "An index of 50 large companies on India\u0027s National Stock Exchange."}, "OPEC": {"also": ["OPEC+"], "means": "A group of oil-producing countries that agree how much oil to supply."}, "Open interest": {"also": [], "means": "The number of futures or options contracts that are still open."}, "Option premium": {"also": [], "means": "The price paid to buy an option."}, "Overweight": {"also": [], "means": "Holding more of something than the index does."}, "P/E": {"also": ["P/E ratio", "price-to-earnings ratio"], "means": "Price divided by yearly profit per share: how many rupees people pay for one rupee of profit."}, "PSU": {"also": ["PSUs"], "means": "Public sector undertaking: a company owned mainly by the government."}, "Profit-booking": {"also": ["profit booking", "profit-taking"], "means": "Selling after a rise to lock in the gain. Often used as a guess when nobody knows why prices fell."}, "Put option": {"also": ["put options"], "means": "The right, but not the duty, to sell at a fixed price until a set date. It gains when the price falls."}, "Quantitative easing": {"also": [], "means": "A central bank creating money to buy bonds, which pushes interest rates down."}, "Rally": {"also": ["rallied"], "means": "A quick rise in prices."}, "Recession": {"also": [], "means": "A period when the economy shrinks, often counted as two quarters in a row."}, "Repo rate": {"also": [], "means": "The rate at which the RBI lends to banks overnight. It guides other interest rates in India."}, "Risk premium": {"also": [], "means": "The extra return investors want for taking a risk."}, "SEBI": {"also": [], "means": "The regulator of India\u0027s stock and derivatives markets."}, "STT": {"also": [], "means": "Securities transaction tax, charged in India on trades in shares, futures and options."}, "Safe haven": {"also": ["safe-haven"], "means": "Something people buy when they are afraid, such as gold, US bonds or the dollar."}, "Sanctions": {"also": [], "means": "Limits on trade, money or travel that countries use to punish or pressure another."}, "Sensex": {"also": [], "means": "An index of 30 large companies on the BSE, India\u0027s older exchange."}, "Short selling": {"also": ["short position"], "means": "Selling something you have borrowed, or a contract, to gain if its price falls."}, "Spread": {"also": [], "means": "The gap between two prices or rates, such as the best bid and the best ask."}, "Standard deviation": {"also": [], "means": "A measure of how far values usually lie from their average."}, "Stop-loss": {"also": ["stop loss"], "means": "An order to get out if the price reaches a chosen level. It limits losses but cannot guarantee the price."}, "Supply chain": {"also": ["supply chains"], "means": "All the steps and companies that bring a product from raw material to buyer."}, "Tariff": {"also": ["tariffs"], "means": "A tax on goods coming in from another country."}, "Trade deficit": {"also": [], "means": "When a country buys more goods from the world than it sells."}, "VIX": {"also": [], "means": "How large a swing in the US S\u0026P 500 options are pricing for the next 30 days. Often called the fear gauge."}, "Volatility": {"also": [], "means": "How much prices swing, in either direction."}};</script><script>// Course progress, kept in this browser only. `LESSONS` comes from the page.
 (() => {
   const read = () => { try { const v = JSON.parse(localStorage.getItem('done')); return Array.isArray(v) ? v : []; } catch { return []; } };
