@@ -2,11 +2,13 @@
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 import html
+import io
 import json
 import random
 import re
 import tempfile
 import xml.etree.ElementTree as ET
+import zipfile
 from unittest import mock
 import brief as b
 
@@ -158,4 +160,40 @@ assert b.heat({"change": -9, "normal": 1}) == b.shade((220, 38, 38), 1) and "255
 ist = lambda s: datetime.fromisoformat(s).replace(tzinfo=b.IST)
 assert [b.last_session(ist(s)) for s in ("2026-12-22T07:17", "2026-12-22T16:07", "2026-12-21T09:00", "2026-12-20T10:00")] == [
     "2026-12-21", "2026-12-22", "2026-12-18", "2026-12-18"]  # Tue morning, Tue close, Mon morning, Sunday
+# NSE futures and options
+part = ('""Participant wise Open Interest (no. of contracts) in Equity Derivatives as on Dec 18, 2026"",,,\n'
+        'Client Type,Future Index Long,Future Index Short,Future Stock Long,Future Stock Short       ,Total Long Contracts      \n'
+        'Client,171363,72725,1,2,3\nFII,46339,141284,1,2,3\nTOTAL,289554,289554,1,2,3\n')
+p = b.read_participants(part)
+assert list(p) == ["Client", "FII"] and p["FII"]["net"] == -94945 and p["FII"]["long_share"] == 24.7
+def bhav(rows):
+    out = io.BytesIO()
+    with zipfile.ZipFile(out, "w") as z:
+        z.writestr("fo.csv", "TradDt,TckrSymb,XpryDt,StrkPric,OptnTp,UndrlygPric,OpnIntrst\n" + "\n".join(rows))
+    return out.getvalue()
+o = b.read_options(bhav(["2026-12-22,NIFTY,2026-12-22,25700.00,CE,25728.55,999999",   # expires today: skipped
+                         "2026-12-22,NIFTY,2026-12-29,25700.00,CE,25728.55,100", "2026-12-22,NIFTY,2026-12-29,25700.00,PE,25728.55,300",
+                         "2026-12-22,NIFTY,2026-12-29,25750.00,CE,25728.55,50", "2026-12-22,NIFTY,2026-12-29,26000.00,CE,25728.55,400",
+                         "2026-12-22,NIFTY,2027-01-05,26000.00,PE,25728.55,700", "2026-12-22,BANKNIFTY,2026-12-29,60000.00,CE,63910,5",
+                         "2026-12-22,NIFTY,2026-12-29,0.00,XX,25728.55,7"]))
+assert o["expiry"] == "2026-12-29" and o["call_wall"] == 26000 and o["put_wall"] == 25700 and o["pcr"] == 0.55
+assert [k["strike"] for k in o["strikes"]] == [25700, 26000] and o["top"] == 400 and o["pcr_all"] == round(1000 / 550, 2)
+assert b.read_options(bhav(["2026-12-22,BANKNIFTY,2026-12-29,60000.00,CE,63910,5"])) is None
+assert b.vix_rank({f"2026-{m:02}-{d:02}": v for (m, d), v in zip([(m, d) for m in range(1, 3) for d in range(1, 29)], list(range(55)) + [10])}) == 18
+assert b.vix_rank({"2026-01-01": 1}) is None
+def fake_nse(path):
+    if path.startswith("fo/"):
+        return bhav(["2026-12-18,NIFTY,2026-12-22,25700.00,CE,25728.55,10"])
+    if "18122026" in path or "16122026" in path:
+        return part.replace("46339", "50000" if "18" in path else "46339").encode()
+    raise b.requests.HTTPError("404")
+trouble = []
+with mock.patch.object(b, "nse_file", fake_nse):  # Mon 21 not out yet, Fri 18 found, Thu 17 a holiday, Wed 16 found
+    f = b.get_fno(datetime(2026, 12, 22, 7, 17, tzinfo=b.IST), trouble)
+assert f["day"] == "2026-12-18" and f["groups"]["FII"]["change"] == 50000 - 46339 and f["options"]["expiry"] == "2026-12-22" and not trouble
+words = b.fno_words(f, 40)
+assert words[0].startswith("In Indian index futures at the close on Friday 18 December, individuals and companies (Client)") and "India VIX is higher than on 40%" in words[-1]
+with mock.patch.object(b, "nse_file", mock.Mock(side_effect=b.requests.ConnectionError())):
+    assert b.get_fno(datetime(2026, 12, 22, 7, 17, tzinfo=b.IST), trouble) is None and "unavailable" in trouble[-1]
+assert b.fno_words(None) == []
 print("ok")

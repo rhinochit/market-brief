@@ -81,5 +81,8 @@
  "Tariff": {"also": ["tariffs"], "means": "A tax on goods coming in from another country."},
  "Trade deficit": {"also": [], "means": "When a country buys more goods from the world than it sells."},
  "VIX": {"also": [], "means": "How large a swing in the US S&P 500 options are pricing for the next 30 days. Often called the fear gauge."},
- "Volatility": {"also": [], "means": "How much prices swing, in either direction."}
+ "Volatility": {"also": [], "means": "How much prices swing, in either direction."},
+ "Put-call ratio": {"also": ["PCR"], "means": "Open put options divided by open call options. Above 1 means more puts are open than calls."},
+ "Strike price": {"also": ["strike prices"], "means": "The fixed price at which an option lets you buy (call) or sell (put)."},
+ "Net position": {"also": ["net long", "net short"], "means": "Long contracts minus short contracts. Positive means the group gains overall if prices rise."}
 }

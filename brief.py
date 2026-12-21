@@ -1,4 +1,6 @@
 """Builds the market brief into site/index.html. Run: python brief.py"""
+import csv
+import io
 import json
 import os
 import re
@@ -7,8 +9,9 @@ import subprocess
 import sys
 import time
 import xml.etree.ElementTree as ET
+import zipfile
 from concurrent.futures import ThreadPoolExecutor
-from datetime import datetime, timedelta, timezone
+from datetime import date, datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
 from html import unescape
 from pathlib import Path
@@ -285,6 +288,114 @@ def get_news(problems):
             seen.add(item["title"].lower())
             news.append(item)
     return news
+
+
+# ---------- NSE futures and options ----------
+# NSE's official download archive. Its website blocks scripts, and that block is respected: only these files are used.
+NSE = "https://nsearchives.nseindia.com/content/"
+NSE_HEADERS = {"User-Agent": "market-brief/1.0 (personal study site)"}
+GROUPS = {"FII": "Foreign funds", "DII": "Indian funds", "Pro": "Brokers trading their own money", "Client": "Individuals and companies"}
+
+
+def nse_file(path):
+    r = requests.get(NSE + path, headers=NSE_HEADERS, timeout=30)
+    r.raise_for_status()
+    return r.content
+
+
+def read_participants(text):
+    """Index futures held by each group, in contracts, from NSE's participant open interest file."""
+    rows = list(csv.reader(io.StringIO(text)))
+    head = [h.strip() for h in rows[1]]
+    out = {}
+    for row in rows[2:]:
+        if row and row[0].strip() in GROUPS:
+            v = dict(zip(head, row))
+            long, short = int(v["Future Index Long"]), int(v["Future Index Short"])
+            out[row[0].strip()] = {"long": long, "short": short, "net": long - short,
+                                   "long_share": round(100 * long / (long + short), 1) if long + short else 50.0}
+    return out
+
+
+def read_options(zipped, symbol="NIFTY", width=1000):
+    """Nifty options on the nearest expiry: put-call ratio, the strikes with the most open interest, and open interest by strike."""
+    z = zipfile.ZipFile(io.BytesIO(zipped))
+    rows = [r for r in csv.DictReader(io.StringIO(z.read(z.namelist()[0]).decode("utf-8-sig")))
+            if r["TckrSymb"] == symbol and r["OptnTp"] in ("CE", "PE")]
+    if not rows:
+        return None
+    day = rows[0]["TradDt"]
+    # After the close, contracts expiring that day are finished, so the next session trades the following expiry.
+    rows = [r for r in rows if r["XpryDt"] > day]
+    if not rows:
+        return None
+    near = min(r["XpryDt"] for r in rows)
+    strikes = {}
+    for r in rows:
+        if r["XpryDt"] == near:
+            strikes.setdefault(float(r["StrkPric"]), {"CE": 0, "PE": 0})[r["OptnTp"]] += int(r["OpnIntrst"])
+    total = lambda rs, t: sum(int(r["OpnIntrst"]) for r in rs if r["OptnTp"] == t)
+    near_rows = [r for r in rows if r["XpryDt"] == near]
+    price = float(rows[0]["UndrlygPric"])
+    shown = [s for s in sorted(strikes) if abs(s - price) <= width and s % 100 == 0]
+    return {"day": day, "expiry": near, "price": price,
+            "pcr": round(total(near_rows, "PE") / (total(near_rows, "CE") or 1), 2), "pcr_all": round(total(rows, "PE") / (total(rows, "CE") or 1), 2),
+            "call_wall": max(strikes, key=lambda s: strikes[s]["CE"]), "put_wall": max(strikes, key=lambda s: strikes[s]["PE"]),
+            "strikes": [{"strike": s, "calls": strikes[s]["CE"], "puts": strikes[s]["PE"]} for s in shown],
+            "top": max([max(strikes[s]["CE"], strikes[s]["PE"]) for s in shown] or [1])}
+
+
+def vix_rank(closes):
+    """Where the latest close sits in the past year, as the share of earlier days that were lower (0 to 100)."""
+    v = [closes[d] for d in sorted(closes)][-250:]
+    return round(100 * sum(x < v[-1] for x in v[:-1]) / (len(v) - 1)) if len(v) > 20 else None
+
+
+def get_fno(now, problems):
+    """The latest NSE participant positions and Nifty option snapshot, with the change from the trading day before."""
+    day, found = date.fromisoformat(last_session(now)), []
+    try:
+        for _ in range(12):  # steps back over weekends, holidays and files not yet published
+            try:
+                found.append((day, read_participants(nse_file(f"nsccl/fao_participant_oi_{day:%d%m%Y}.csv").decode("utf-8-sig"))))
+            except requests.HTTPError:
+                pass
+            if len(found) == 2:
+                break
+            day -= timedelta(days=1)
+        if not found:
+            problems.append("NSE futures and options files were not found for the past 12 days")
+            return None
+        (last, groups), before = found[0], (found[1][1] if len(found) > 1 else {})
+        for g, x in groups.items():
+            x["change"] = x["net"] - before[g]["net"] if g in before else None
+        try:
+            options = read_options(nse_file(f"fo/BhavCopy_NSE_FO_0_0_0_{last:%Y%m%d}_F_0000.csv.zip"))
+        except (requests.HTTPError, zipfile.BadZipFile, KeyError, ValueError):
+            options = None
+            problems.append(f"NSE option prices for {last} could not be read")
+        return {"day": last.isoformat(), "groups": groups, "options": options}
+    except (requests.RequestException, KeyError, ValueError, IndexError) as e:
+        problems.append(f"NSE futures and options data unavailable ({type(e).__name__})")
+        return None
+
+
+def fno_words(fno, vix_pct=None):
+    """Plain sentences about positioning, for the AI's list of facts."""
+    if not fno:
+        return []
+    when = datetime.fromisoformat(fno["day"]).strftime("%A %d %B")
+    out = [f"In Indian index futures at the close on {when}, {GROUPS[g].lower()} ({g}) were {x['long_share']:.0f}% long and "
+           f"{100 - x['long_share']:.0f}% short, net {'long' if x['net'] >= 0 else 'short'} {abs(x['net']):,} contracts"
+           + ("." if x["change"] is None else f", {'more long' if x['change'] >= 0 else 'more short'} by {abs(x['change']):,} contracts than the day before.")
+           for g, x in fno["groups"].items() if g in ("FII", "Client")]
+    o = fno["options"]
+    if o:
+        out.append(f"Nifty options for the {o['expiry']} expiry: put-call ratio {o['pcr']:.2f}; the most call open interest is at the "
+                   f"{o['call_wall']:,.0f} strike and the most put open interest at {o['put_wall']:,.0f}, with the Nifty at {o['price']:,.0f}.")
+    if vix_pct is not None:
+        out.append(f"India VIX is higher than on {vix_pct}% of days in the past year.")
+    return out
 
 
 # ---------- AI, run by Ollama on the same computer as this script ----------
@@ -637,7 +748,10 @@ def main():
     prices = fetch_all({**{n: s for n, (_, s) in MARKETS.items()}, "VIX": "^VIX"}, problems)
     markets = {n: snapshot(p) for n, p in prices.items()}
     vix = markets.pop("VIX", None)
-    extra = {n: snapshot(p) for n, p in fetch_all({**INDIA, **SECTORS, **COMPANIES}, problems).items()}
+    raw = fetch_all({**INDIA, **SECTORS, **COMPANIES}, problems)
+    extra = {n: snapshot(p) for n, p in raw.items()}
+    vix_pct = vix_rank(raw["India VIX"]["closes"]) if "India VIX" in raw else None
+    fno = get_fno(now, problems)
     india, sectors, companies = ({n: extra[n] for n in group if n in extra} for group in (INDIA, SECTORS, COMPANIES))
     if "India" in markets and markets["India"]["day"] < last_session(now):
         problems.append(f"Indian prices stop at {markets['India']['day']}: Yahoo has not sent a newer day yet, or it was a market holiday")
@@ -669,7 +783,7 @@ def main():
                  **{f"Indian sector {n}": m for n, m in sectors.items() if n != "Banks"}, **companies}
         try:
             brief = write_brief(
-                news, prices="\n".join(in_words(n, m) for n, m in named.items()), habits=explain_links(matrix, lead), when=when,
+                news, prices="\n".join([in_words(n, m) for n, m in named.items()] + fno_words(fno, vix_pct)), habits=explain_links(matrix, lead), when=when,
                 earlier=[e["headline"] for e in saved["content"]["events"]] if saved else [],
                 alerted=state["alerted"], lesson=f"{lesson['title']}: {lesson['about']}")
             state["examples"][lesson["slug"]] = {"day": today, "text": brief["lesson_example"]}
@@ -709,7 +823,7 @@ def main():
     page = env.get_template("template.html").render(
         **shared, lesson=lesson, example=state["examples"].get(lesson["slug"]), now=now, today=today, part=part, india_closed=india_closed, topics=TOPICS,
         names=MARKETS, markets=markets, vix=vix, india=india, sectors=sectors, companies=companies, matrix=matrix, lead=lead, shocks=shocks, globe=globe,
-        simple=explain_links(matrix, lead), headlines=groups, latest=latest_news(news, groups, now),
+        simple=explain_links(matrix, lead), headlines=groups, latest=latest_news(news, groups, now), fno=fno, vix_pct=vix_pct, fno_groups=GROUPS,
         brief=brief, possible=possible, news=news, problems=problems,
         archive=sorted({p.stem for p in SITE.glob("20*.html")} - {today}, reverse=True)[:30])
     (SITE / f"{today}.html").write_text(page, "utf-8")

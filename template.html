@@ -84,7 +84,19 @@
 {% if example and example.day == today %}<div class="example"><h4>In today's news</h4><p>{{ example.text }}</p></div>{% endif %}
 <p><a class="go" href="learn/{{ lesson.slug }}.html">Read the lesson</a></p><p class="mut" id="progress" data-base="learn/"></p></section>
 
-<section class="panel fno" id="fno"><h2>{{ icon('fno') }}Futures and options</h2><p>Who is betting which way in Indian futures and options, and where Nifty option bets sit.</p><p class="mut">Coming next.</p></section>
+<section class="panel fno" id="fno" data-terms><div class="row"><h2>{{ icon('fno') }}Futures and options</h2>{% if fno %}<span class="count">NSE, {{ fno.day }}</span>{% endif %}</div>
+{% if fno %}<h3>Who is betting which way on the index</h3><p class="mut">Index futures held at the close. Green is the long share, red the short share.</p>
+<ul class="sides">{% for g, x in fno.groups.items() %}<li><span class="who"><b>{{ g }}</b><small>{{ fno_groups[g] }}</small></span>
+<span class="split" role="img" aria-label="{{ g }}: {{ '%.0f'|format(x.long_share) }}% long, {{ '%.0f'|format(100 - x.long_share) }}% short"><i style="width:{{ x.long_share }}%"></i></span>
+<span class="nums"><b>{{ '%.0f'|format(x.long_share) }}% long</b><small>net {{ '{:+,}'.format(x.net) }}{% if x.change is not none %}, {{ '{:+,}'.format(x.change) }} on the day{% endif %}</small></span></li>{% endfor %}</ul>
+{% set o = fno.options %}{% if o %}<h3>Nifty options, expiry {{ o.expiry }}</h3>
+<div class="stats"><div><small>Put-call ratio</small><b>{{ '%.2f'|format(o.pcr) }}</b></div><div><small>Most calls at</small><b>{{ num(o.call_wall) }}</b></div><div><small>Most puts at</small><b>{{ num(o.put_wall) }}</b></div>{% if vix_pct is not none %}<div><small>India VIX vs past year</small><b>{{ vix_pct }}%</b></div>{% endif %}</div>
+<div class="fly" role="img" aria-label="Open interest by strike for the {{ o.expiry }} expiry. Most calls at {{ num(o.call_wall) }}, most puts at {{ num(o.put_wall) }}, Nifty at {{ num(o.price) }}.">
+<p class="fly-head" aria-hidden="true"><span>Calls</span><span>Strike</span><span>Puts</span></p>
+{% for k in o.strikes|reverse %}<p class="{{ 'here' if (k.strike - o.price)|abs < 50 }}" aria-hidden="true"><span class="c"><i style="width:{{ (k.calls / o.top * 100)|round(1) }}%"></i></span><span class="k">{{ '{:,.0f}'.format(k.strike) }}</span><span class="p"><i style="width:{{ (k.puts / o.top * 100)|round(1) }}%"></i></span></p>{% endfor %}</div>
+<p class="mut">The highlighted strike is nearest the Nifty ({{ num(o.price) }}). Large open interest at a strike often becomes a level traders watch. A put-call ratio above 1 means more puts are open than calls.{% if vix_pct is not none %} India VIX is higher than on {{ vix_pct }}% of days in the past year.{% endif %}</p>{% endif %}
+<p class="mut">Positions show how each group is betting, not what will happen next. NSE publishes them each evening, so they appear in the next update.</p>
+{% else %}<p>NSE's futures and options files could not be read in this update.</p>{% endif %}</section>
 
 <section class="panel globe-card" id="world"><div class="row"><h2>{{ icon('globe') }}World map</h2>
 <p class="legend"><span><i class="dot up"></i>Market up</span><span><i class="dot down"></i>Market down</span>{% if brief %}<span><i class="tri major"></i>Major</span><span><i class="tri watch"></i>Watch</span>{% endif %}</p></div>

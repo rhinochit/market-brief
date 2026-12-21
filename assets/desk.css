@@ -113,6 +113,15 @@ button.tick:hover{background:var(--soft)}.tick span{color:var(--mut);font-weight
 .go{display:inline-flex;margin-top:14px;padding:9px 18px;border-radius:10px;background:#047857;color:#fff;font-weight:600}.go:hover{background:#065f46;text-decoration:none}
 #progress{margin-top:14px}progress{display:block;width:100%;height:6px;margin:8px 0;accent-color:var(--violet)}
 
+/* futures and options */
+.fno h3:first-of-type{margin-top:0}.sides{list-style:none;padding:0;margin-top:10px}.sides li{display:grid;grid-template-columns:8.5rem minmax(60px,1fr) 11rem;gap:12px;align-items:center;margin:0;padding:8px 0;border-top:1px solid var(--line)}
+.who b,.nums b{display:block;font-weight:650;font-size:.92rem}.who small,.nums small{display:block;font-size:.76rem;color:var(--mut);line-height:1.3}.nums{text-align:right}
+.split{display:block;height:12px;border-radius:99px;background:#fca5a5;overflow:hidden}.split i{display:block;height:100%;background:#22c55e;border-right:2px solid var(--card)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:8px;margin:10px 0 14px}.stats div{background:var(--soft);border:1px solid var(--line);border-radius:12px;padding:8px 12px}.stats small{display:block;font-size:.76rem;color:var(--mut)}.stats b{font-size:1.15rem;font-weight:700}
+.fly p{display:grid;grid-template-columns:1fr 64px 1fr;align-items:center;gap:6px;margin:0;font-size:.76rem;font-variant-numeric:tabular-nums}.fly p+p{margin-top:2px}.fly .k{text-align:center;color:var(--mut)}
+.fly .c,.fly .p{display:flex;height:12px}.fly .c{justify-content:flex-end}.fly .c i{background:#f87171;border-radius:4px 0 0 4px}.fly .p i{background:#34d399;border-radius:0 4px 4px 0}
+.fly{margin-bottom:12px}.fly-head{color:var(--mut);font-weight:600;margin-bottom:4px!important}.fly-head span:first-child{text-align:right}.fly .here{background:var(--a2);border-radius:6px}.fly .here .k{color:var(--fg);font-weight:700}
+
 /* tables */
 .scroll{overflow-x:auto}table{border-collapse:collapse;font-size:.9rem;width:100%}
 th,td{border-bottom:1px solid var(--line);padding:9px 8px;text-align:right;font-weight:400;white-space:nowrap}th:first-child{text-align:left;padding-left:0}td:last-child{padding-right:0}thead th{color:var(--mut);font-size:.74rem;font-weight:600;letter-spacing:.04em;text-transform:uppercase}
@@ -179,5 +188,6 @@ th,td{border-bottom:1px solid var(--line);padding:9px 8px;text-align:right;font-
   .list tbody th{white-space:normal;min-width:110px}.list .spark{width:60px}.list td:nth-last-child(2){padding-right:0}
   .body{padding:0 14px 14px}.lead{font-size:1.06rem}.big{font-size:1.9rem}.story summary{grid-template-columns:30px minmax(0,1fr) 18px;gap:10px;padding:12px}.topic{width:30px;height:30px}
   .bars li{grid-template-columns:minmax(0,1.4fr) minmax(60px,1fr) 58px}
+  .sides li{grid-template-columns:minmax(0,1fr) auto;grid-template-areas:"who nums" "split split";row-gap:6px}.who{grid-area:who}.nums{grid-area:nums}.split{grid-area:split}
   .lesson{font-size:1.02rem}.lesson h1{font-size:1.6rem}.lesson article section{padding:16px}.lesson math[display=block]{font-size:1em}.lesson svg text{font-size:20px}.lesson svg{overflow:visible}
 }
