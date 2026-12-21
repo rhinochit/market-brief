@@ -3,7 +3,7 @@ on:
   schedule:
     - cron: "17 2 * * *"  # 7:47 in India; GitHub often starts late, and off-the-hour slots are quieter
     - cron: "47 6 * * 1-5"  # 12:17 in India
-    - cron: "20 10 * * 1-5"  # 15:50 in India, after the close
+    - cron: "37 10 * * 1-5"  # 16:07 in India; futures and options trade until 15:45
   workflow_dispatch:
 permissions:
   contents: write

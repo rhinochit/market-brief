@@ -109,7 +109,7 @@ def fetch_all(symbols, problems):
 def session(now):
     """Which update this is, by the India clock, so a late run still describes itself correctly."""
     clock = now.strftime("%H:%M")
-    return "morning" if clock < "11:00" else "midday" if clock < "15:30" else "close"
+    return "morning" if clock < "11:00" else "midday" if clock < "15:45" else "close"
 
 
 def returns(closes):
@@ -268,7 +268,7 @@ SCHEMA = obj(
         severity={"type": "string", "enum": ["none", "watch", "major"]}, is_new={"type": "boolean"},
         affected={"type": "array", "items": {"type": "string", "enum": list(MARKETS)}}, sources=SOURCES,
         links={"type": "array", "items": obj(to={"type": "integer"}, reason=TEXT)})},
-    lesson=obj(title=TEXT, explanation=TEXT, todays_example=TEXT),
+    lesson_example=TEXT,
 )
 WHEN = {
     "morning": "Indian markets open at 9:15. Focus on what happened overnight.",
@@ -300,7 +300,7 @@ Fill in:
   - lat and lon: where the event is happening.
   - how_it_spreads: the chain from the event to the affected markets, in simple steps.
   - links: other events here that this one causes, worsens or shares a cause with. "to" is the other event's id; reason is one short sentence. Leave empty if there is no real connection.
-- lesson: one concept tied to today's news, not in LESSONS ALREADY TAUGHT.
+- lesson_example: 2-4 sentences showing the idea in TODAY'S LESSON at work in one of the stories or prices below. Do not teach the lesson again. If nothing fits well, say so and use the closest price move.
 
 MARKETS: {markets}
 INDIA PRICES: {india}
@@ -308,7 +308,7 @@ INDIAN SECTORS AND COMPANIES (% change, and the size of a normal day): {moves}
 EARLIER TODAY: {earlier}
 CORRELATIONS (1 = move together, 0 = unrelated): {links}
 ALREADY ALERTED: {alerted}
-LESSONS ALREADY TAUGHT: {lessons}
+TODAY'S LESSON: {lesson}
 
 HEADLINES:
 {headlines}"""
@@ -366,6 +366,30 @@ def prepare_events(events, news):
     return good
 
 
+# ---------- course ----------
+def next_lesson(state, today, lessons):
+    """One lesson a day in course order, then round again. Later runs that day keep the same one."""
+    slugs = [l["slug"] for l in lessons]
+    last = state.get("featured")
+    if not last or last["day"] != today or last["slug"] not in slugs:
+        at = slugs.index(last["slug"]) + 1 if last and last["slug"] in slugs else 0
+        state["featured"] = last = {"day": today, "slug": slugs[at % len(slugs)]}
+    return lessons[slugs.index(last["slug"])]
+
+
+def write_course(env, shared, units, lessons, examples):
+    folder = SITE / "learn"
+    folder.mkdir(exist_ok=True)
+    (folder / "index.html").write_text(env.get_template("learn.html").render(units=units, **shared), "utf-8")
+    page = env.get_template("lesson.html")
+    for i, l in enumerate(lessons):
+        (folder / f"{l['slug']}.html").write_text(page.render(
+            lesson=l, number=i + 1, unit=next(u["title"] for u in units if l in u["lessons"]),
+            body=Markup((ROOT / "course" / f"{l['slug']}.html").read_text("utf-8")), example=examples.get(l["slug"]),
+            before=lessons[i - 1] if i else None, after=lessons[i + 1] if i + 1 < len(lessons) else None,
+            **shared), "utf-8")
+
+
 # ---------- alerts ----------
 SITE_URL = "https://rhinochit.github.io/market-brief/"
 
@@ -409,7 +433,7 @@ def load_state():
         pass
     except ValueError:  # damaged by a crash or power cut: keep a copy and start fresh
         STATE.replace(STATE.with_suffix(".damaged"))
-    return {"lessons": {}, "alerted": [], "brief": None}
+    return {"alerted": [], "brief": None}
 
 
 def save_state(state):
@@ -449,8 +473,13 @@ def main():
 
     news = get_news(problems)
     saved = state["brief"]
-    if saved and (saved["day"] != today or "india" not in saved["content"]):  # older briefs lack the India parts
+    if saved and (saved["day"] != today or "lesson_example" not in saved["content"]):  # an older format
         saved = None
+    state.pop("lessons", None)  # from before the course existed
+    state.setdefault("examples", {})
+    units = json.loads((ROOT / "course" / "course.json").read_text("utf-8"))
+    lessons = [l for u in units for l in u["lessons"]]
+    lesson = next_lesson(state, today, lessons)
     when = f"It is {now:%A %d %B %Y, %H:%M} in India. " + (
         "The Indian market is closed today." if india_closed else WHEN[part])
     brief, key = None, os.getenv("GEMINI_API_KEY")
@@ -464,15 +493,14 @@ def main():
                 earlier=json.dumps([e["headline"] for e in saved["content"]["events"]] if saved else []),
                 links=json.dumps({"same day": matrix, "US session, then their next session": lead}),
                 alerted=json.dumps(state["alerted"][-30:]),
-                lessons=json.dumps([l["title"] for l in state["lessons"].values()]),
+                lesson=f"{lesson['title']}: {lesson['about']}",
                 headlines="\n".join(f"[{i}] {n['source']}: {n['title']} - {n['blurb']}" for i, n in enumerate(news)),
             ))
             brief = tidy(brief)
             brief["events"] = prepare_events(brief["events"], news)
             if not saved:
                 brief["whats_new"] = ""
-            # Later runs on the same day keep the first lesson.
-            brief["lesson"] = state["lessons"].setdefault(today, brief["lesson"])
+            state["examples"][lesson["slug"]] = {"day": today, "text": brief["lesson_example"]}
             state["brief"] = {"day": today, "time": now.strftime("%H:%M"), "content": brief}
         except (requests.RequestException, RuntimeError, KeyError, IndexError, TypeError, ValueError) as e:
             problems.append(f"Gemini failed: {e}")
@@ -494,12 +522,16 @@ def main():
                   for b, r in row.items() if a < b and r is not None and r >= 0.4],
         "events": brief["events"] if brief else []}
 
-    page = Environment(loader=FileSystemLoader(ROOT), autoescape=True).get_template("template.html").render(
-        now=now, today=today, part=part, india_closed=india_closed, topics=TOPICS,
+    env = Environment(loader=FileSystemLoader(ROOT), autoescape=True)
+    shared = {  # Scripts and styles are inlined so each page is one file that also opens on a phone.
+        "scripts": {n: Markup((ROOT / "assets" / n).read_text("utf-8")) for n in
+                    ("desk.css", "d3-array.min.js", "d3-geo.min.js", "dots.js", "globe.js", "learn.js", "terms.js")},
+        "glossary": json.loads((ROOT / "course" / "glossary.json").read_text("utf-8")),
+        "course": [{"slug": l["slug"], "title": l["title"]} for l in lessons]}
+    write_course(env, shared, units, lessons, state["examples"])
+    page = env.get_template("template.html").render(
+        **shared, lesson=lesson, example=state["examples"].get(lesson["slug"]), now=now, today=today, part=part, india_closed=india_closed, topics=TOPICS,
         names=MARKETS, markets=markets, vix=vix, india=india, sectors=sectors, companies=companies, matrix=matrix, lead=lead, shocks=shocks, globe=globe,
-        # Inlined so each page is one file that also opens on a phone.
-        scripts={n: Markup((ROOT / "assets" / n).read_text("utf-8"))
-                 for n in ("desk.css", "d3-array.min.js", "d3-geo.min.js", "dots.js", "globe.js")},
         simple=explain_links(matrix, lead),
         brief=brief, possible=possible, news=news, problems=problems,
         archive=sorted({p.stem for p in SITE.glob("20*.html")} - {today}, reverse=True)[:30])

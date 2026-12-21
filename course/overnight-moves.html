@@ -1,0 +1,19 @@
+<p>The US market closes at 1:30am India time in summer and 2:30am in winter. By the time you have your coffee, you know what happened there and the Nifty has not opened yet. How much does that tell you?</p>
+<h2>The gap</h2>
+<p>The Nifty often opens away from the previous close, because news arrived overnight. Split the day into two parts:</p>
+<math display="block"><mrow><msub><mi>r</mi><mrow><mtext>day</mtext></mrow></msub><mo>&#x0003D;</mo><munder><munder><mrow><mi>ln</mi><mfrac><mrow><mtext>open</mtext></mrow><mrow><mtext>previous&#x000A0;close</mtext></mrow></mfrac></mrow><mo>&#x23DF;</mo></munder><mrow><mtext>gap</mtext></mrow></munder><mo>&#x0002B;</mo><munder><munder><mrow><mi>ln</mi><mfrac><mrow><mtext>close</mtext></mrow><mrow><mtext>open</mtext></mrow></mfrac></mrow><mo>&#x23DF;</mo></munder><mrow><mtext>during&#x000A0;the&#x000A0;day</mtext></mrow></munder></mrow></math>
+<p>Overnight news mostly lands in the first part. By 9:15am it is already in the price, and you cannot trade at yesterday's close.</p>
+<h2>Measuring the link</h2>
+<p>A simple model says that India's next day depends on the US day before it:</p>
+<math display="block"><mrow><msub><mi>r</mi><mrow><mtext>India</mtext></mrow></msub><mo>&#x0003D;</mo><mi>&#x003B1;</mi><mo>&#x0002B;</mo><mi>&#x003B2;</mi><mspace width="0.167em" /><msub><mi>r</mi><mrow><mtext>US</mtext></mrow></msub><mo>&#x0002B;</mo><mi>&#x003B5;</mi></mrow></math>
+<p>Over the year to 21 December 2026, the correlation between a US day and the next Nifty day was 0.22. Squaring it gives the share of the movement that the model explains:</p>
+<math display="block"><mrow><msup><mi>R</mi><mn>2</mn></msup><mo>&#x0003D;</mo><msup><mn>0.22</mn><mn>2</mn></msup><mo>&#x02248;</mo><mn>0.05</mn></mrow></math>
+<p>The US explained about 5% of the Nifty's daily movement. The other 95% was something else.</p>
+<section><h2>Worked example: is the pattern real?</h2>
+<p>In that year, the S&amp;P 500 fell 1% or more on 34 occasions. The Nifty fell the next day on 21 of them, or 62%. The average move was −0.40%.</p>
+<p>Could it be luck? If the Nifty were a coin flip, the standard error of the share of down days would be</p>
+<math display="block"><mrow><msqrt><mrow><mfrac><mrow><mn>0.5</mn><mo>&#x000D7;</mo><mn>0.5</mn></mrow><mrow><mn>34</mn></mrow></mfrac></mrow></msqrt><mo>&#x0003D;</mo><mn>8.6</mn><mi>&#x00025;</mi></mrow></math>
+<p>The result is <math display="inline"><mrow><mo stretchy="false">&#x00028;</mo><mn>62</mn><mo>&#x02212;</mo><mn>50</mn><mo stretchy="false">&#x00029;</mo><mo>&#x0002F;</mo><mn>8.6</mn><mo>&#x02248;</mo><mn>1.4</mn></mrow></math> standard errors above half. Statisticians usually want at least 2. So the pattern is likely, but one year does not prove it.</p></section>
+<h2>What to watch out for</h2>
+<ul><li>A bad US night is a reason to expect a weak opening, not a weak whole day.</li><li>The link gets stronger in a crisis, when everyone sells everything.</li><li><strong>GIFT Nifty</strong> futures trade in Gujarat's GIFT City while Mumbai is closed. They are the usual first clue to the opening price.</li></ul>
+<p class="mut">Calculated from Yahoo Finance daily closing prices.</p>

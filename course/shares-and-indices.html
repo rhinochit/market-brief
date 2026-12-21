@@ -1,0 +1,19 @@
+<p>A <strong>share</strong> is a small piece of a company. Multiply the share price by the number of shares and you get the company's <strong>market capitalisation</strong>: what the market says the whole company is worth today.</p>
+<p>An <strong>index</strong> turns many share prices into one number, so that you can ask "how did the market do?" The Nifty 50 follows 50 large Indian companies. Bigger companies count for more, so a 1% move in HDFC Bank matters far more than a 1% move in the smallest member.</p>
+<h2>How the number is built</h2>
+<p>The Nifty uses <strong>free-float</strong> market capitalisation. It counts only the shares that ordinary investors can trade, and leaves out those held by founders or the government. With price <math display="inline"><mrow><msub><mi>P</mi><mi>i</mi></msub></mrow></math> and free-float shares <math display="inline"><mrow><msub><mi>F</mi><mi>i</mi></msub></mrow></math> for each company:</p>
+<math display="block"><mrow><msub><mi>I</mi><mi>t</mi></msub><mo>&#x0003D;</mo><mn>1000</mn><mo>&#x000D7;</mo><mfrac><mrow><msub><mo>&#x02211;</mo><mi>i</mi></msub><msub><mi>P</mi><mrow><mi>i</mi><mo>&#x0002C;</mo><mi>t</mi></mrow></msub><msub><mi>F</mi><mi>i</mi></msub></mrow><mrow><mtext>base&#x000A0;value</mtext></mrow></mfrac></mrow></math>
+<p>The base is 3 November 1995, when the index was set to 1,000. When a company joins or leaves, the base value is adjusted so that the index does not jump.</p>
+<p>For a single day, there is a more useful form. The index return is the weighted average of its members' returns:</p>
+<math display="block"><mrow><msub><mi>R</mi><mrow><mtext>index</mtext></mrow></msub><mo>&#x0003D;</mo><munder><mo>&#x02211;</mo><mi>i</mi></munder><msub><mi>w</mi><mi>i</mi></msub><msub><mi>R</mi><mi>i</mi></msub><mo>&#x0002C;</mo><mspace width="2em" /><msub><mi>w</mi><mi>i</mi></msub><mo>&#x0003D;</mo><mfrac><mrow><msub><mi>P</mi><mi>i</mi></msub><msub><mi>F</mi><mi>i</mi></msub></mrow><mrow><msub><mo>&#x02211;</mo><mi>j</mi></msub><msub><mi>P</mi><mi>j</mi></msub><msub><mi>F</mi><mi>j</mi></msub></mrow></mfrac></mrow></math>
+<section><h2>Worked example</h2>
+<p>A tiny index has three companies, valued at the start of the day:</p>
+<table><thead><tr><th>Company</th><th>Free-float value</th><th>Weight</th><th>Day's move</th></tr></thead><tbody><tr><th>A</th><td>₹1,000 crore</td><td>20%</td><td>+5%</td></tr><tr><th>B</th><td>₹2,000 crore</td><td>40%</td><td>−2%</td></tr><tr><th>C</th><td>₹2,000 crore</td><td>40%</td><td>+1%</td></tr></tbody></table>
+<math display="block"><mrow><mi>R</mi><mo>&#x0003D;</mo><mn>0.2</mn><mo stretchy="false">&#x00028;</mo><mn>5</mn><mo stretchy="false">&#x00029;</mo><mo>&#x0002B;</mo><mn>0.4</mn><mo stretchy="false">&#x00028;</mo><mo form="prefix">−</mo><mn>2</mn><mo stretchy="false">&#x00029;</mo><mo>&#x0002B;</mo><mn>0.4</mn><mo stretchy="false">&#x00028;</mo><mn>1</mn><mo stretchy="false">&#x00029;</mo><mo>&#x0003D;</mo><mn>0.6</mn><mi>&#x00025;</mi></mrow></math>
+<p>An index at 1,000 ends at 1,006. A rose the most, but B and C carry more weight.</p></section>
+<h2>Using it on a real day</h2>
+<p>At the end of November 2026, financial companies made up 39.18% of the Nifty. If they all fall 1.5% and nothing else moves, the index falls about <math display="inline"><mrow><mn>0.3918</mn><mo>&#x000D7;</mo><mn>1.5</mn><mo>&#x0003D;</mo><mn>0.59</mn><mi>&#x00025;</mi></mrow></math>. That is why bank news so often becomes Nifty news.</p>
+<h2>What to watch out for</h2>
+<ul><li>The index can rise while most of its members fall, if the largest ones rise.</li>
+<li>The Nifty number leaves out dividends. The <em>Total Return</em> version adds them back: over the five years to November 2026 it grew 10.29% a year, against 9.02% without them.</li></ul>
+<p class="mut">Source: <a href="https://www.niftyindices.com/Factsheet/Ind_Nifty50.pdf">Nifty 50 factsheet, 30 November 2026</a>. Weights change, so check the latest one.</p>

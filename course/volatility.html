@@ -1,0 +1,20 @@
+<p><strong>Volatility</strong> measures how much prices swing, in either direction. It is the most important number in options trading, because an option is mainly a bet on the size of the swings.</p>
+<h2>The definition</h2>
+<p>Take daily returns <math display="inline"><mrow><msub><mi>r</mi><mn>1</mn></msub><mo>&#x0002C;</mo><mo>&#x02026;</mo><mo>&#x0002C;</mo><msub><mi>r</mi><mi>n</mi></msub></mrow></math> with average <math display="inline"><mrow><mover><mrow><mi>r</mi></mrow><mo stretchy="true">&#x000AF;</mo></mover></mrow></math>. Volatility is their standard deviation:</p>
+<math display="block"><mrow><mi>&#x003C3;</mi><mo>&#x0003D;</mo><msqrt><mrow><mfrac><mrow><mn>1</mn></mrow><mrow><mi>n</mi><mo>&#x02212;</mo><mn>1</mn></mrow></mfrac><msubsup><mo>&#x02211;</mo><mrow><mi>t</mi><mo>&#x0003D;</mo><mn>1</mn></mrow><mrow><mi>n</mi></mrow></msubsup><mo stretchy="false">&#x00028;</mo><msub><mi>r</mi><mi>t</mi></msub><mo>&#x02212;</mo><mover><mrow><mi>r</mi></mrow><mo stretchy="true">&#x000AF;</mo></mover><msup><mo stretchy="false">&#x00029;</mo><mn>2</mn></msup></mrow></msqrt></mrow></math>
+<h2>The square root of time</h2>
+<p>If returns on different days are independent, their variances add. After <math display="inline"><mrow><mi>T</mi></mrow></math> days the variance is <math display="inline"><mrow><mi>T</mi><msup><mi>&#x003C3;</mi><mn>2</mn></msup></mrow></math>, so the volatility is</p>
+<math display="block"><mrow><msub><mi>&#x003C3;</mi><mi>T</mi></msub><mo>&#x0003D;</mo><mi>&#x003C3;</mi><msqrt><mrow><mi>T</mi></mrow></msqrt></mrow></math>
+<p>Four times the time gives twice the swing, not four times. Markets quote volatility per year, using about 252 trading days.</p>
+<section><h2>Worked example: the Nifty</h2>
+<p>Over the year to 21 December 2026, the daily standard deviation was 0.928%.</p>
+<ul><li>Per year: <math display="inline"><mrow><mn>0.928</mn><mo>&#x000D7;</mo><msqrt><mrow><mn>252</mn></mrow></msqrt><mo>&#x0003D;</mo><mn>14.7</mn><mi>&#x00025;</mi></mrow></math></li><li>Per week of 5 days: <math display="inline"><mrow><mn>0.928</mn><mo>&#x000D7;</mo><msqrt><mrow><mn>5</mn></mrow></msqrt><mo>&#x0003D;</mo><mn>2.1</mn><mi>&#x00025;</mi></mrow></math></li></ul>
+<p>Since September 2007 the daily figure is 1.289%, or 20.5% a year. So 2026 was a calm year.</p></section>
+<h2>Realised and implied</h2>
+<ul><li><strong>Realised volatility</strong> looks back. It is what you just calculated.</li><li><strong>Implied volatility</strong> looks forward. It is worked out from the prices people pay for options now.</li></ul>
+<p>India VIX is the implied volatility of the Nifty over the next 30 days, quoted per year. At 13.61, it says that a typical 30-day move is</p>
+<math display="block"><mrow><mn>13.61</mn><mo>&#x000D7;</mo><msqrt><mrow><mfrac><mrow><mn>30</mn></mrow><mrow><mn>365</mn></mrow></mfrac></mrow></msqrt><mo>&#x0003D;</mo><mn>3.9</mn><mi>&#x00025;</mi></mrow></math>
+<p>which is about 1,000 points on a Nifty at 25,562.55. If moves followed a normal distribution, the Nifty would stay inside that range about two times in three.</p>
+<h2>What to watch out for</h2>
+<ul><li>Volatility says nothing about direction.</li><li>It comes in clusters. Wild days follow wild days, and calm follows calm. So the "independent days" assumption is only roughly true.</li></ul>
+<p class="mut">Calculated from Yahoo Finance daily closing prices, 4,724 days since 18 September 2007.</p>

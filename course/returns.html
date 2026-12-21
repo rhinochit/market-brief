@@ -1,0 +1,20 @@
+<p>Prices cannot be compared directly. A ₹10 rise means a lot for a ₹100 share and little for a ₹5,000 one. So nearly everything in finance is done with <strong>returns</strong>.</p>
+<h2>Simple and log returns</h2>
+<math display="block"><mrow><msub><mi>R</mi><mi>t</mi></msub><mo>&#x0003D;</mo><mfrac><mrow><msub><mi>P</mi><mi>t</mi></msub></mrow><mrow><msub><mi>P</mi><mrow><mi>t</mi><mo>&#x02212;</mo><mn>1</mn></mrow></msub></mrow></mfrac><mo>&#x02212;</mo><mn>1</mn></mrow></math>
+<math display="block"><mrow><msub><mi>r</mi><mi>t</mi></msub><mo>&#x0003D;</mo><mi>ln</mi><mfrac><mrow><msub><mi>P</mi><mi>t</mi></msub></mrow><mrow><msub><mi>P</mi><mrow><mi>t</mi><mo>&#x02212;</mo><mn>1</mn></mrow></msub></mrow></mfrac></mrow></math>
+<p>The first is the <strong>simple return</strong>, the percentage you see in the news. The second is the <strong>log return</strong>. For small moves they are almost the same, because <math display="inline"><mrow><mi>ln</mi><mo stretchy="false">&#x00028;</mo><mn>1</mn><mo>&#x0002B;</mo><mi>R</mi><mo stretchy="false">&#x00029;</mo><mo>&#x02248;</mo><mi>R</mi><mo>&#x02212;</mo><mstyle displaystyle="false" scriptlevel="0"><mfrac><mrow><mn>1</mn></mrow><mrow><mn>2</mn></mrow></mfrac></mstyle><msup><mi>R</mi><mn>2</mn></msup></mrow></math>.</p>
+<p>Each one is good at a different job:</p>
+<ul><li><strong>Simple returns add up across shares.</strong> A portfolio's simple return is the weighted average of its parts.</li>
+<li><strong>Log returns add up across time.</strong> The log return of a week is the sum of the daily log returns.</li></ul>
+<p>Option pricing follows prices through time, so it is built on log returns.</p>
+<section><h2>Worked example: three wild days</h2>
+<p>Around the 2024 election result, the Nifty moved +3.25%, −5.93% and +3.36% on 3, 4 and 5 June. Adding those gives +0.68%, which is wrong. Returns multiply:</p>
+<math display="block"><mrow><mn>1.0325</mn><mo>&#x000D7;</mo><mn>0.9407</mn><mo>&#x000D7;</mo><mn>1.0336</mn><mo>&#x02212;</mo><mn>1</mn><mo>&#x0003D;</mo><mo>&#x0002B;</mo><mn>0.39</mn><mi>&#x00025;</mi></mrow></math>
+<p>With log returns you can add:</p>
+<math display="block"><mrow><mn>0.0320</mn><mo>&#x02212;</mo><mn>0.0611</mn><mo>&#x0002B;</mo><mn>0.0330</mn><mo>&#x0003D;</mo><mn>0.0039</mn></mrow></math>
+<p>and <math display="inline"><mrow><msup><mi>e</mi><mrow><mn>0.0039</mn></mrow></msup><mo>&#x02212;</mo><mn>1</mn><mo>&#x0003D;</mo><mn>0.39</mn><mi>&#x00025;</mi></mrow></math>. The two methods agree. The index closed at 22,530.70 before the three days and 22,620.35 after them.</p></section>
+<h2>Losses weigh more than gains</h2>
+<p>Lose 50% and you need +100% to get back. More generally, after a loss of <math display="inline"><mrow><mi>L</mi></mrow></math> you need</p>
+<math display="block"><mrow><mfrac><mrow><mn>1</mn></mrow><mrow><mn>1</mn><mo>&#x02212;</mo><mi>L</mi></mrow></mfrac><mo>&#x02212;</mo><mn>1</mn></mrow></math>
+<p>The same effect works quietly every day. If returns have average <math display="inline"><mrow><mi>&#x003BC;</mi></mrow></math> and variance <math display="inline"><mrow><msup><mi>&#x003C3;</mi><mn>2</mn></msup></mrow></math>, your money grows at roughly <math display="inline"><mrow><mi>&#x003BC;</mi><mo>&#x02212;</mo><mstyle displaystyle="false" scriptlevel="0"><mfrac><mrow><mn>1</mn></mrow><mrow><mn>2</mn></mrow></mfrac></mstyle><msup><mi>&#x003C3;</mi><mn>2</mn></msup></mrow></math>, not <math display="inline"><mrow><mi>&#x003BC;</mi></mrow></math>. Traders call the missing half-variance <strong>volatility drag</strong>. You will meet the same term again in the Black-Scholes formula.</p>
+<p class="mut">Nifty figures calculated from Yahoo Finance daily closing prices.</p>

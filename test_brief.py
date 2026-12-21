@@ -1,8 +1,11 @@
 """Run: python test_brief.py"""
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
+import html
+import json
 import random
 import tempfile
+import xml.etree.ElementTree as ET
 from unittest import mock
 import brief as b
 
@@ -30,7 +33,7 @@ feed = b"""<rss xmlns:atom="http://www.w3.org/2005/Atom"><channel>
 <item><title>Bad</title><link>javascript:alert(1)</link></item></channel></rss>"""
 items = b.parse_feed(feed, "X", datetime(2026, 12, 16, tzinfo=timezone.utc))
 assert [(i["title"], i["blurb"]) for i in items] == [("Fresh & new", "Hi")]
-for clock, part in (("00:05", "morning"), ("10:59", "morning"), ("11:00", "midday"), ("15:29", "midday"), ("15:30", "close")):
+for clock, part in (("00:05", "morning"), ("10:59", "morning"), ("11:00", "midday"), ("15:44", "midday"), ("15:45", "close")):
     assert b.session(datetime.fromisoformat(f"2026-12-22T{clock}")) == part
 def fake_prices(symbol):
     if symbol == "down":
@@ -71,6 +74,23 @@ with tempfile.TemporaryDirectory() as d:
     state["alerted"].append("x")
     b.save_state(state)
     assert b.load_state() == state
+
+course = [{"slug": s} for s in "abc"]
+state = {}
+order = [b.next_lesson(state, day, course)["slug"] for day in ("d1", "d1", "d2", "d3", "d4")]
+assert order == ["a", "a", "b", "c", "a"]               # one a day, then round again
+assert b.next_lesson({"featured": {"day": "d1", "slug": "gone"}}, "d1", course)["slug"] == "a"
+
+folder = b.ROOT / "course"
+units = json.loads((folder / "course.json").read_text("utf-8"))
+slugs = [l["slug"] for u in units for l in u["lessons"]]
+assert len(set(slugs)) == len(slugs) and {f"{s}.html" for s in slugs} == {p.name for p in folder.glob("*.html")}
+for s in slugs:                                         # every lesson is well-formed, so its formulas will show
+    text = (folder / f"{s}.html").read_text("utf-8")
+    ET.fromstring(f"<div>{html.unescape(text.replace('&lt;', '').replace('&gt;', '').replace('&amp;', '+'))}</div>")
+    assert "<h2>" in text and "Worked example" in text, s
+words = [w.lower() for n, t in json.loads((folder / "glossary.json").read_text("utf-8")).items() for w in (n, *t["also"])]
+assert len(set(words)) == len(words)
 
 class Reply:
     def __init__(self, code, text=""):

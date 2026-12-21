@@ -1,0 +1,19 @@
+<p><strong>Correlation</strong> tells you how reliably two things move together. <strong>Beta</strong> tells you by how much. They are easy to mix up.</p>
+<h2>Definitions</h2>
+<math display="block"><mrow><mi>&#x003C1;</mi><mo>&#x0003D;</mo><mfrac><mrow><mtext>Cov</mtext><mo stretchy="false">&#x00028;</mo><msub><mi>r</mi><mi>i</mi></msub><mo>&#x0002C;</mo><msub><mi>r</mi><mi>m</mi></msub><mo stretchy="false">&#x00029;</mo></mrow><mrow><msub><mi>&#x003C3;</mi><mi>i</mi></msub><msub><mi>&#x003C3;</mi><mi>m</mi></msub></mrow></mfrac></mrow></math>
+<math display="block"><mrow><mi>&#x003B2;</mi><mo>&#x0003D;</mo><mfrac><mrow><mtext>Cov</mtext><mo stretchy="false">&#x00028;</mo><msub><mi>r</mi><mi>i</mi></msub><mo>&#x0002C;</mo><msub><mi>r</mi><mi>m</mi></msub><mo stretchy="false">&#x00029;</mo></mrow><mrow><msubsup><mi>&#x003C3;</mi><mi>m</mi><mn>2</mn></msubsup></mrow></mfrac><mo>&#x0003D;</mo><mi>&#x003C1;</mi><mspace width="0.167em" /><mfrac><mrow><msub><mi>&#x003C3;</mi><mi>i</mi></msub></mrow><mrow><msub><mi>&#x003C3;</mi><mi>m</mi></msub></mrow></mfrac></mrow></math>
+<p>Correlation is always between −1 and 1. Beta can be anything. It is the slope of the best straight line through a chart of the share's returns against the market's.</p>
+<h2>Real numbers</h2>
+<p>Against the Nifty, over the year to 21 December 2026:</p>
+<table><thead><tr><th>Share or index</th><th>Daily volatility</th><th>Correlation</th><th>Beta</th></tr></thead><tbody><tr><th>Bank Nifty</th><td>1.17%</td><td>0.90</td><td>1.14</td></tr><tr><th>HDFC Bank</th><td>1.52%</td><td>0.78</td><td>1.27</td></tr><tr><th>Reliance</th><td>1.55%</td><td>0.58</td><td>0.96</td></tr><tr><th>TCS</th><td>1.98%</td><td>0.36</td><td>0.77</td></tr><tr><th>Infosys</th><td>2.07%</td><td>0.33</td><td>0.74</td></tr><tr><th>Bharti Airtel</th><td>1.39%</td><td>0.48</td><td>0.72</td></tr></tbody></table>
+<p>Look at Infosys. It swings the most of all six, but its beta is below 1. Most of its movement has nothing to do with the Nifty. High risk and high beta are different things.</p>
+<section><h2>Worked example</h2>
+<p>HDFC Bank's beta from its other numbers, with the Nifty's volatility at 0.93%:</p>
+<math display="block"><mrow><mi>&#x003B2;</mi><mo>&#x0003D;</mo><mn>0.78</mn><mo>&#x000D7;</mo><mfrac><mrow><mn>1.52</mn></mrow><mrow><mn>0.93</mn></mrow></mfrac><mo>&#x0003D;</mo><mn>1.27</mn></mrow></math>
+<p>On a day when the Nifty falls 1%, the best single guess for HDFC Bank is −1.27%.</p></section>
+<h2>Two kinds of risk</h2>
+<math display="block"><mrow><msubsup><mi>&#x003C3;</mi><mi>i</mi><mn>2</mn></msubsup><mo>&#x0003D;</mo><munder><munder><mrow><msup><mi>&#x003B2;</mi><mn>2</mn></msup><msubsup><mi>&#x003C3;</mi><mi>m</mi><mn>2</mn></msubsup></mrow><mo>&#x23DF;</mo></munder><mrow><mtext>market&#x000A0;risk</mtext></mrow></munder><mo>&#x0002B;</mo><munder><munder><mrow><msubsup><mi>&#x003C3;</mi><mi>&#x003B5;</mi><mn>2</mn></msubsup></mrow><mo>&#x23DF;</mo></munder><mrow><mtext>the&#x000A0;company's&#x000A0;own&#x000A0;risk</mtext></mrow></munder></mrow></math>
+<p>You can shrink the second part by owning many companies. The first part stays. It can only be reduced by hedging, for example by selling Nifty futures, which is in unit 4.</p>
+<h2>What to watch out for</h2>
+<ul><li>Correlation does not show what causes what. Two shares can move together because of a third thing.</li><li>Both numbers change. A beta measured last year is only an estimate for next year.</li><li>They describe straight-line links. An option's link to its share is curved, so one beta cannot describe it.</li></ul>
+<p class="mut">Calculated from Yahoo Finance daily closing prices.</p>

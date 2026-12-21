@@ -1,0 +1,23 @@
+<p>Before you learn futures and options, look at how people like you have done with them. In August 2026 SEBI, the market regulator, published two studies of individual traders.</p>
+<h2>What SEBI found for the year to March 2026</h2>
+<ul><li>87.7% of individual traders in futures and options lost money.</li><li>Together they lost ₹91,685 crore, an average of ₹1.17 lakh each.</li><li>They paid about ₹25,000 crore in trading costs.</li><li>93% traded only options.</li><li>Experience did not help. About 91% of first-year traders lost money, and more than 95% of those with four or more years in a row.</li></ul>
+<h2>Expected value</h2>
+<p>If you win with probability <math display="inline"><mrow><mi>p</mi></mrow></math>, the average win is <math display="inline"><mrow><mi>W</mi></mrow></math> and the average loss is <math display="inline"><mrow><mi>L</mi></mrow></math>:</p>
+<math display="block"><mrow><mi>E</mi><mo>&#x0003D;</mo><mi>p</mi><mi>W</mi><mo>&#x02212;</mo><mo stretchy="false">&#x00028;</mo><mn>1</mn><mo>&#x02212;</mo><mi>p</mi><mo stretchy="false">&#x00029;</mo><mi>L</mi></mrow></math>
+<section><h2>Worked example: SEBI's numbers</h2>
+<p>The average winner made ₹1.22 lakh in the year and the average loser lost ₹1.47 lakh.</p>
+<math display="block"><mrow><mi>E</mi><mo>&#x0003D;</mo><mn>0.123</mn><mo stretchy="false">&#x00028;</mo><mn>1.22</mn><mo stretchy="false">&#x00029;</mo><mo>&#x02212;</mo><mn>0.877</mn><mo stretchy="false">&#x00028;</mo><mn>1.47</mn><mo stretchy="false">&#x00029;</mo><mo>&#x0003D;</mo><mo form="prefix">−</mo><mn>1.14</mn><mtext>&#x000A0;lakh</mtext></mrow></math>
+<p>That is close to SEBI's own average of ₹1.17 lakh. The figures are rounded, so they do not match exactly.</p></section>
+<h2>A high win rate can still lose</h2>
+<p>A strategy wins ₹1,000 nine times in ten and loses ₹12,000 the other time:</p>
+<math display="block"><mrow><mn>0.9</mn><mo stretchy="false">&#x00028;</mo><mn>1000</mn><mo stretchy="false">&#x00029;</mo><mo>&#x02212;</mo><mn>0.1</mn><mo stretchy="false">&#x00028;</mo><mn>12000</mn><mo stretchy="false">&#x00029;</mo><mo>&#x0003D;</mo><mo form="prefix">−</mo><mn>300</mn></mrow></math>
+<p>It feels brilliant and loses money. Selling options has this shape. In SEBI's sample, only 44% of those who mainly sold options lost money, against about 90% of buyers. But when they lost, the average loss was ₹51.7 lakh, compared with ₹1.3 lakh for those who only bought. That part of the study used a small sample of about 5,050 traders, so treat it as a sign and not as proof.</p>
+<h2>Why the average trader loses</h2>
+<p>For every rupee won in futures and options, someone else loses one. Then everybody pays brokerage, taxes and the spread. So before costs the average is zero, and after costs it is negative. To win, you need an <strong>edge</strong>: a reason why the person on the other side is wrong more often than you are. That person is often a firm with fast computers.</p>
+<h2>If you do have an edge</h2>
+<p>The <strong>Kelly criterion</strong> gives the share of capital that makes money grow fastest. For a bet that pays <math display="inline"><mrow><mi>b</mi></mrow></math> times the stake:</p>
+<math display="block"><mrow><msup><mi>f</mi><mo>&#x0002A;</mo></msup><mo>&#x0003D;</mo><mi>p</mi><mo>&#x02212;</mo><mfrac><mrow><mn>1</mn><mo>&#x02212;</mo><mi>p</mi></mrow><mrow><mi>b</mi></mrow></mfrac></mrow></math>
+<p>With <math display="inline"><mrow><mi>p</mi><mo>&#x0003D;</mo><mn>0.55</mn></mrow></math> and <math display="inline"><mrow><mi>b</mi><mo>&#x0003D;</mo><mn>1</mn></mrow></math>, it says 10%. If <math display="inline"><mrow><mi>E</mi></mrow></math> is zero or negative, it says bet nothing. Most professionals use half of it or less, because nobody knows their true <math display="inline"><mrow><mi>p</mi></mrow></math>.</p>
+<h2>A sensible rule for now</h2>
+<p>Practise on paper until you have finished units 4 to 8 and have a tested reason to expect an edge. The maths is worth learning even if you never trade it: financial engineers are paid to understand these risks.</p>
+<p class="mut">Sources: SEBI, August 2026: <a href="https://www.sebi.gov.in/sebi_data/attachdocs/aug-2026/1787233506209.pdf">profits and losses of individuals</a> and <a href="https://www.sebi.gov.in/sebi_data/attachdocs/aug-2026/1787233601328.pdf">trading behaviour of individual traders</a>.</p>

@@ -1,0 +1,19 @@
+<p>If you spread your money, some of your risks cancel out. It is one of the few free benefits in finance, and the maths shows both how it works and where it stops.</p>
+<h2>Two shares</h2>
+<p>With weights <math display="inline"><mrow><msub><mi>w</mi><mn>1</mn></msub></mrow></math> and <math display="inline"><mrow><msub><mi>w</mi><mn>2</mn></msub></mrow></math>:</p>
+<math display="block"><mrow><msubsup><mi>&#x003C3;</mi><mi>p</mi><mn>2</mn></msubsup><mo>&#x0003D;</mo><msubsup><mi>w</mi><mn>1</mn><mn>2</mn></msubsup><msubsup><mi>&#x003C3;</mi><mn>1</mn><mn>2</mn></msubsup><mo>&#x0002B;</mo><msubsup><mi>w</mi><mn>2</mn><mn>2</mn></msubsup><msubsup><mi>&#x003C3;</mi><mn>2</mn><mn>2</mn></msubsup><mo>&#x0002B;</mo><mn>2</mn><msub><mi>w</mi><mn>1</mn></msub><msub><mi>w</mi><mn>2</mn></msub><mspace width="0.167em" /><mi>&#x003C1;</mi><mspace width="0.167em" /><msub><mi>&#x003C3;</mi><mn>1</mn></msub><msub><mi>&#x003C3;</mi><mn>2</mn></msub></mrow></math>
+<p>Everything depends on <math display="inline"><mrow><mi>&#x003C1;</mi></mrow></math>. Unless it is 1, the portfolio swings less than the average of its parts.</p>
+<section><h2>Worked example</h2>
+<p>Put half in each share, using last year's daily volatilities.</p>
+<table><thead><tr><th>Pair</th><th>Correlation</th><th>Average volatility</th><th>Portfolio volatility</th></tr></thead><tbody><tr><th>Reliance and Infosys</th><td>0.12</td><td>1.81%</td><td>1.37%</td></tr><tr><th>TCS and Infosys</th><td>0.77</td><td>2.03%</td><td>1.91%</td></tr></tbody></table>
+<p>The first pair removes about a quarter of the risk. The second removes almost nothing, because it is the same bet twice.</p></section>
+<h2>Many shares</h2>
+<p>Take <math display="inline"><mrow><mi>N</mi></mrow></math> shares in equal amounts, each with volatility <math display="inline"><mrow><mi>&#x003C3;</mi></mrow></math> and the same correlation <math display="inline"><mrow><mi>&#x003C1;</mi></mrow></math> between every pair:</p>
+<math display="block"><mrow><msubsup><mi>&#x003C3;</mi><mi>p</mi><mn>2</mn></msubsup><mo>&#x0003D;</mo><msup><mi>&#x003C3;</mi><mn>2</mn></msup><mrow><mo stretchy="true" fence="true" form="prefix">&#x00028;</mo><mi>&#x003C1;</mi><mo>&#x0002B;</mo><mfrac><mrow><mn>1</mn><mo>&#x02212;</mo><mi>&#x003C1;</mi></mrow><mrow><mi>N</mi></mrow></mfrac><mo stretchy="true" fence="true" form="postfix">&#x00029;</mo></mrow></mrow></math>
+<p>With <math display="inline"><mrow><mi>&#x003C3;</mi><mo>&#x0003D;</mo><mn>2</mn><mi>&#x00025;</mi></mrow></math> and <math display="inline"><mrow><mi>&#x003C1;</mi><mo>&#x0003D;</mo><mn>0.3</mn></mrow></math>:</p>
+<table><thead><tr><th>Shares</th><td>1</td><td>5</td><td>10</td><td>50</td><td>No limit</td></tr></thead><tbody><tr><th>Volatility</th><td>2.00%</td><td>1.33%</td><td>1.22%</td><td>1.12%</td><td>1.10%</td></tr></tbody></table>
+<p>The first few shares do nearly all the work. After that you reach a floor of <math display="inline"><mrow><mi>&#x003C3;</mi><msqrt><mrow><mi>&#x003C1;</mi></mrow></msqrt></mrow></math>, the market risk that everyone shares.</p>
+<h2>It is weakest when you need it</h2>
+<p>For Reliance, HDFC Bank, Infosys, TCS and Bharti Airtel, the average correlation between pairs was 0.26 over the last year. In the crash from mid-February to the end of April 2020 it was 0.70. In a panic people sell whatever they can, and different companies start to behave like one.</p>
+<p>So a portfolio that looks well spread on calm data can fall as one piece in a crash. Test it with a high correlation as well as the usual one.</p>
+<p class="mut">Calculated from Yahoo Finance daily closing prices.</p>

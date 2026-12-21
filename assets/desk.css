@@ -30,7 +30,17 @@ th,td{border-bottom:1px solid var(--line);padding:6px 10px;text-align:right;font
 @media(min-width:900px){#world{order:-1}#panel{max-height:460px;overflow-y:auto}}
 @media(max-width:899px){.desk{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:700px){
-  body{padding:0 12px 84px}html{scroll-padding-top:12px}section{padding:14px}
+  body{padding:0 12px 84px}html{scroll-padding:12px 0 76px}section{padding:14px}
   nav{position:fixed;top:auto;bottom:0;left:0;right:0;border-top:1px solid var(--line);border-bottom:0;padding-bottom:env(safe-area-inset-bottom)}
   nav a{flex:1;text-align:center;padding:14px 4px}.body{padding-left:0}
 }
+.go{display:inline-block;margin-top:12px;padding:9px 16px;background:var(--net);color:#08131a;font-weight:650;text-decoration:none}.go:hover{background:#6bb8d8}
+#progress{margin-top:12px}progress{display:block;width:100%;height:8px;margin:8px 0;accent-color:var(--up)}
+.term{border:0;border-bottom:1px dotted var(--net);padding:0;min-height:0}.term:hover{border-bottom-style:solid}
+#tip{position:fixed;margin:0;inset:auto;max-width:min(340px,calc(100vw - 24px));background:#222b36;color:var(--fg);border:1px solid var(--net);padding:12px 14px;font-size:.95rem}#tip strong{display:block}
+.read{max-width:760px;margin:20px auto}.lessons li{margin-top:12px}.lessons a{font-weight:600}.finished>a::after{content:" ✓ done";color:var(--up);font-weight:400}[aria-pressed=true]{border-color:var(--up);color:var(--up)}
+.lesson{font-size:1.06rem;line-height:1.65}.lesson h1{font-size:1.7rem;line-height:1.25;margin-bottom:14px}.lesson h2{font-size:1.15rem;margin:26px 0 8px}.lesson section h2{margin-top:0}.lesson p,.lesson ul,.lesson ol,.lesson table{margin-top:10px}.lesson section{margin-top:22px}
+.lesson li{margin-top:6px}math{font-size:1.1em}math[display=block]{margin:14px 0;overflow-x:auto;overflow-y:hidden;padding:4px 0}.lesson svg{display:block;width:100%;height:auto;margin-top:14px}.lesson svg text{fill:var(--mut);font-size:13px}.lesson td,.lesson th{white-space:normal}
+.turn{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;margin:18px 0}
+.read>#progress{margin-bottom:18px}nav [aria-current]{border-bottom:2px solid var(--net)}
+@media(max-width:700px){.lesson math[display=block]{font-size:1em}.lesson svg text{font-size:20px}.lesson svg{overflow:visible}}

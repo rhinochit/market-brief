@@ -1,0 +1,28 @@
+[
+ {"title": "Market basics", "about": "What the numbers on the Today page are, and what pushes them.", "lessons": [
+  {"slug": "shares-and-indices", "title": "Shares and indices", "about": "How the prices of 50 companies become one number, and why big companies count for more."},
+  {"slug": "order-book", "title": "The order book", "about": "Where a price comes from, and what a trade really costs you."},
+  {"slug": "returns", "title": "Returns", "about": "Why finance uses percentage changes, and why losses weigh more than gains."},
+  {"slug": "what-moves-an-index", "title": "What moves an index", "about": "Profits, mood and surprise: the three things behind every price move."},
+  {"slug": "rates-and-inflation", "title": "Interest rates and inflation", "about": "Why one decision by the RBI reaches every share price."},
+  {"slug": "rupee-oil-foreign-money", "title": "The rupee, oil and foreign money", "about": "Three outside forces that reach Indian markets almost every day."}]},
+ {"title": "The world to India", "about": "How events elsewhere arrive in Indian prices.", "lessons": [
+  {"slug": "overnight-moves", "title": "Overnight moves and the Nifty", "about": "How much a US night really tells you about the Indian morning."},
+  {"slug": "bond-yields", "title": "Bond yields and share values", "about": "Why shares fall when safe investments pay more."},
+  {"slug": "war-and-sanctions", "title": "War and sanctions", "about": "The four channels that carry a conflict into market prices."},
+  {"slug": "elections-and-budgets", "title": "Elections and budgets", "about": "How to read the market's guess before the result, and why surprises hurt."},
+  {"slug": "sectors", "title": "Sectors", "about": "How to tell a market story from a sector story."},
+  {"slug": "reading-a-market-day", "title": "Reading a market day", "about": "Six questions that turn a screen of numbers into one honest sentence."}]},
+ {"title": "Risk first", "about": "How to measure risk and survive it, before any futures or options.", "lessons": [
+  {"slug": "volatility", "title": "Volatility", "about": "Measuring how much prices swing, and the square root of time."},
+  {"slug": "fat-tails", "title": "Fat tails", "about": "Why extreme days happen far more often than the bell curve says."},
+  {"slug": "correlation-and-beta", "title": "Correlation and beta", "about": "How reliably, and by how much, a share follows the market."},
+  {"slug": "diversification", "title": "Diversification", "about": "Which risks cancel out when you spread your money, and which never do."},
+  {"slug": "drawdown-and-position-size", "title": "Drawdown and position size", "about": "How deep losses get, and how to choose a size that you can survive."},
+  {"slug": "expected-value", "title": "Expected value, and why most F&O traders lose", "about": "What a bet is worth on average, and what SEBI found about individual traders."}]},
+ {"title": "Futures", "about": "The contract, margin and daily settlement, cost of carry, basis, hedging, and leverage going wrong.", "lessons": []},
+ {"title": "Options", "about": "Calls and puts, payoffs, time value, put-call parity, expiry, and the risks of buyers and sellers.", "lessons": []},
+ {"title": "Pricing", "about": "Binomial trees, risk-neutral pricing, Brownian motion, Itô's lemma, Black-Scholes and implied volatility.", "lessons": []},
+ {"title": "Greeks and strategies", "about": "Delta, gamma, theta, vega, spreads, and hedging a position.", "lessons": []},
+ {"title": "Testing ideas", "about": "Costs and tax, backtesting, overfitting, the Sharpe ratio, Monte Carlo and a paper-trading journal.", "lessons": []}
+]

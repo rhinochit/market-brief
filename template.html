@@ -19,7 +19,7 @@
 {% for n, m in group.items() %}<tr><th scope="row">{{ n }}{% if m.change|abs >= 2 * m.normal %} <span class="watch">⚠ Unusual</span>{% endif %}</th><td>{{ move(m) }}</td><td class="mut">±{{ '%.1f'|format(m.normal) }}%</td></tr>{% endfor %}</table></div>{% endmacro %}
 
 <header id="today"><h1>Market Brief</h1><p class="mut">{{ {'morning': 'Morning', 'midday': 'Midday', 'close': 'After the close'}[part] }} update, {{ now.strftime('%A %d %B %Y, %H:%M') }} India time</p></header>
-<nav aria-label="Sections"><a href="#today">Today</a><a href="#india">India</a><a href="#world">World</a></nav>
+<nav aria-label="Sections"><a href="#today">Today</a><a href="#india">India</a><a href="#world">World</a><a href="learn/index.html">Learn</a></nav>
 <div class="strip" role="group" aria-label="Prices">
 {{ market('India') }}{% for n, m in india.items() %}{{ tile(n, m, n != 'Bank Nifty') }}{% endfor %}
 {% for n in names if n != 'India' %}{{ market(n) }}{% endfor %}{% if vix %}{{ tile('US VIX', vix, true) }}{% endif %}</div>
@@ -28,16 +28,19 @@
 
 <main class="desk"><div>
 {% if brief %}
-{% if brief.whats_new %}<section><h2>What changed since the last update</h2><p class="lead">{{ brief.whats_new }}</p></section>{% endif %}
-<section><h2>The world in one minute</h2><p class="lead">{{ brief.overview }}</p></section>
-<section id="india"><h2>India today</h2>{% if india_closed %}<p class="watch">The Indian market is closed today.</p>{% endif %}
+{% if brief.whats_new %}<section data-terms><h2>What changed since the last update</h2><p class="lead">{{ brief.whats_new }}</p></section>{% endif %}
+<section data-terms><h2>The world in one minute</h2><p class="lead">{{ brief.overview }}</p></section>
+<section id="india" data-terms><h2>India today</h2>{% if india_closed %}<p class="watch">The Indian market is closed today.</p>{% endif %}
 <p>{{ brief.india.summary }}</p><h4>Watch next</h4><ul>{% for w in brief.india.watch %}<li>{{ w }}</li>{% endfor %}</ul></section>
-<section><h2>Top stories</h2>{% for e in brief.events[:3] %}{{ story(e, loop.index0) }}{% else %}<p>No market-moving news found in this update.</p>{% endfor %}</section>
-<section><h2>Today's lesson: {{ brief.lesson.title }}</h2><p>{{ brief.lesson.explanation }}</p><h4>Today's example</h4><p>{{ brief.lesson.todays_example }}</p></section>
-{% if brief.events|length > 3 %}<section><h2>More stories</h2>
-{% for t in topics %}{% for e in brief.events if e.topic == t and brief.events.index(e) >= 3 %}{% if loop.first %}<h3>{{ t|capitalize }}</h3>{% endif %}{{ story(e, brief.events.index(e)) }}{% endfor %}{% endfor %}</section>{% endif %}
-{% else %}<section id="india"><h2>Headlines to check</h2><p>The AI brief is not available in this update. {% if possible %}These headlines contain risk words and have not been assessed:</p>
+<section data-terms><h2>Top stories</h2>{% for e in brief.events[:3] %}{{ story(e, loop.index0) }}{% else %}<p>No market-moving news found in this update.</p>{% endfor %}</section>
+{% endif %}
+{% if not brief %}<section id="india"><h2>Headlines to check</h2><p>The AI brief is not available in this update. {% if possible %}These headlines contain risk words and have not been assessed:</p>
 <ul>{% for n in possible %}<li><a href="{{ n.link }}" rel="noreferrer">{{ n.title }}</a> <span class="mut">{{ n.source }}</span></li>{% endfor %}</ul>{% else %}No headlines contain risk words right now.</p>{% endif %}</section>{% endif %}
+<section data-terms><h2>Today's lesson: {{ lesson.title }}</h2><p>{{ lesson.about }}</p>
+{% if example and example.day == today %}<h4>In today's news</h4><p>{{ example.text }}</p>{% endif %}
+<p><a class="go" href="learn/{{ lesson.slug }}.html">Read the lesson</a></p><p class="mut" id="progress" data-base="learn/"></p></section>
+{% if brief and brief.events|length > 3 %}<section data-terms><h2>More stories</h2>
+{% for t in topics %}{% for e in brief.events if e.topic == t and brief.events.index(e) >= 3 %}{% if loop.first %}<h3>{{ t|capitalize }}</h3>{% endif %}{{ story(e, brief.events.index(e)) }}{% endfor %}{% endfor %}</section>{% endif %}
 </div>
 
 <div class="right">
@@ -71,4 +74,5 @@
 <script>{{ scripts['d3-array.min.js'] }}</script><script>{{ scripts['d3-geo.min.js'] }}</script><script>{{ scripts['dots.js'] }}</script>
 <script>const data = {{ globe|tojson }};</script><script>{{ scripts['globe.js'] }}</script>
 <script>document.querySelectorAll('a[href^="#story-"]').forEach(a => a.addEventListener('click', () => { document.querySelector(a.hash).open = true; }));</script>
+<script>const LESSONS = {{ course|tojson }}, TERMS = {{ glossary|tojson }};</script><script>{{ scripts['learn.js'] }}</script><script>{{ scripts['terms.js'] }}</script>
 </body></html>
