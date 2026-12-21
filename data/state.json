@@ -1,5 +1,208 @@
 {
- "lessons": {},
+ "lessons": {
+  "2026-12-21": {
+   "title": "Sector Weighting",
+   "explanation": "A stock market index is a basket of different companies designed to show the overall health of an economy. However, not all industries in the basket carry the same size. 'Sector weighting' refers to the percentage of an index that belongs to a specific industry, such as technology, energy, or banking. When one sector makes up a very large portion of the index, a bad day for that single industry can pull down the entire market, even if most other businesses are doing well.",
+   "todays_example": "India's stock market fell 0.65% today primarily because bank shares took a steep tumble of over 1.5%. Because banks represent a heavy weighting in Indian market benchmarks, their drop was large enough to drag the broader market lower."
+  }
+ },
  "alerted": [],
- "brief": null
+ "brief": {
+  "day": "2026-12-21",
+  "time": "19:01",
+  "content": {
+   "overview": "Major global equity markets were mostly higher, led by solid gains in Japan and the US, while Europe and Greater China saw modest advances. Japan jumped 1.58% and the US rose 1.46%, alongside a 0.95% increase in Hong Kong and a 0.55% rise in Europe. India was the notable outlier, dropping 0.65% as banking shares weighed on the broader domestic index.",
+   "interactions": "US market optimism provided a supportive backdrop for Asian trading sessions, especially in Tokyo, where stocks tend to follow American trading swings closely. Meanwhile, Chinese and Japanese markets moved fairly closely in step during their local daytime trading hours. In contrast, India followed its own distinct path, dipping on domestic banking worries despite the broader cheer across foreign markets.",
+   "events": [
+    {
+     "id": 3,
+     "headline": "Persistent Middle East hostilities and Strait of Hormuz shipping disruptions continue",
+     "summary": "US officials indicated that no resolution is near for the conflict involving Iran, as maritime shipping attacks in the critical Strait of Hormuz energy transit corridor persist.",
+     "why_it_matters": "The Strait of Hormuz is a key choke point for global crude oil, meaning shipping disruptions can drive up fuel prices and shipping insurance costs worldwide.",
+     "how_it_spreads": "Continued military tension in maritime corridors -> elevated tanker risk and transport costs -> persistent upward pressure on energy prices -> potential inflation squeeze on consumer-spending economies.",
+     "region": "Middle East",
+     "lat": 26.5667,
+     "lon": 56.25,
+     "impact": 3,
+     "severity": "watch",
+     "is_new": true,
+     "affected": [
+      "US",
+      "Europe",
+      "Japan",
+      "India"
+     ],
+     "sources": [
+      {
+       "source": "NYT World",
+       "title": "Iran\u2019s Military Has Seized the Country\u2019s Oil Wealth to Fund a War Machine",
+       "link": "https://www.nytimes.com/2026/12/21/world/middleeast/iran-war-military-budget-oil.html",
+       "blurb": "An analysis of years of public spending reveals how generals built an arsenal that could ensure their survival at any cost. Ordinary Iranians paid the price."
+      },
+      {
+       "source": "NYT World",
+       "title": "What We Know About Iran\u2019s Military Budget",
+       "link": "https://www.nytimes.com/2026/12/21/world/middleeast/iran-military-budget-oil-takeaways.html",
+       "blurb": "The armed forces have built a self-sustaining system that has allowed them to replenish their arsenal and hold their own in the U.S.-Israeli war, our reporting found."
+      },
+      {
+       "source": "CNBC",
+       "title": "Rubio confirms U.S. is not close to resolving Iran war as attacks in Hormuz continue",
+       "link": "https://www.cnbc.com/2026/12/21/us-iran-war-trump-hormuz-rubio.html",
+       "blurb": "Speaking in an interview to Fox News, Rubio said \"no\" when asked if the U.S. was any closer to a resolution of the conflict."
+      }
+     ],
+     "links": []
+    },
+    {
+     "id": 1,
+     "headline": "China warns of retaliation against US restrictions on artificial intelligence chips",
+     "summary": "China has threatened to take countermeasures in response to new US legislation restricting exports of artificial intelligence semiconductors, following congressional scrutiny of chipmakers.",
+     "why_it_matters": "Renewed trade friction between the world's two biggest economies over high-tech equipment could disrupt cross-border semiconductor supply chains and technology earnings.",
+     "how_it_spreads": "US export controls reduce access to advanced hardware -> China responds with targeted trade measures -> global tech supply chains and equipment makers face increased compliance costs and revenue hits.",
+     "region": "China",
+     "lat": 39.9042,
+     "lon": 116.4074,
+     "impact": 3,
+     "severity": "watch",
+     "is_new": true,
+     "affected": [
+      "US",
+      "China"
+     ],
+     "sources": [
+      {
+       "source": "BBC Business",
+       "title": "China threatens 'measures' against US laws to restrict AI chip exports",
+       "link": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
+       "blurb": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China."
+      }
+     ],
+     "links": []
+    },
+    {
+     "id": 2,
+     "headline": "Indian banking stocks slump sharply amid regulatory and cybersecurity concerns",
+     "summary": "The Nifty Bank index dropped over 1.5% in its largest one-day drop in a month following reports of proposed changes to foreign investment limits in state lenders and a cybersecurity breach at a state bank.",
+     "why_it_matters": "Financial companies make up a major pillar of India's benchmark index, so a heavy sell-off in bank stocks can drag down the entire national market.",
+     "how_it_spreads": "Cybersecurity and ownership rule changes hit bank investor sentiment -> public sector bank shares sell off sharply -> overall Indian stock index declines.",
+     "region": "India",
+     "lat": 19.076,
+     "lon": 72.8777,
+     "impact": 3,
+     "severity": "none",
+     "is_new": true,
+     "affected": [
+      "India"
+     ],
+     "sources": [
+      {
+       "source": "Mint",
+       "title": "Nifty Bank plunges 1,000 points in its biggest 1-day fall in a month; PSU banks lead losses. What triggered the crash?",
+       "link": "https://www.livemint.com/market/stock-market-news/nifty-bank-plunges-1-000-points-in-its-biggest-1-day-fall-in-a-month-psu-banks-lead-losses-what-triggered-the-crash-11797855187102.html",
+       "blurb": "Banking shares fell sharply on Monday, with the Nifty Bank down 1.57% to 62,906, its steepest daily drop in a month. Investor concerns followed reports of a proposed increase in foreign investment limits for state-owned banks and a cybersecurity breach disclosed by Bank of Maharashtra."
+      },
+      {
+       "source": "Mint",
+       "title": "Nifty prediction for tomorrow: Can index crash to 25,000? Experts warn of deeper correction if this level breaks",
+       "link": "https://www.livemint.com/market/stock-market-news/nifty-prediction-for-tomorrow-can-index-crash-to-25000-experts-warn-of-deeper-correction-if-this-level-breaks-11797851122523.html",
+       "blurb": "Nifty prediction for tomorrow: Nifty 50 ended lower on Monday amid profit booking in banking and metal stocks. Will the 25,400 support hold, or could the index slide towards 25,000?"
+      }
+     ],
+     "links": []
+    },
+    {
+     "id": 4,
+     "headline": "Ukrainian strikes on Crimean bridge suspend key Russian rail transport",
+     "summary": "Ukraine launched renewed strikes on the Kerch Bridge connecting Russia to Crimea, prompting authorities to halt rail traffic across the strategic link.",
+     "why_it_matters": "Attacks on major transport infrastructure in the Russia-Ukraine war keep regional geopolitical risk elevated, which can spill over into European commodity and logistics markets.",
+     "how_it_spreads": "Infrastructure damage disrupts military logistics -> regional conflict risks remain elevated -> uncertainty lingers across European security and commodity transport lines.",
+     "region": "Europe",
+     "lat": 45.3,
+     "lon": 36.5167,
+     "impact": 2,
+     "severity": "watch",
+     "is_new": true,
+     "affected": [
+      "Europe"
+     ],
+     "sources": [
+      {
+       "source": "NYT World",
+       "title": "Ukraine Launches New Strikes on Key Crimean Bridge",
+       "link": "https://www.nytimes.com/2026/12/20/world/europe/crimea-kerch-bridge-ukraine-russia.html",
+       "blurb": "Destroying the structure, the only one connecting Russia to the occupied Crimean Peninsula, has long been one of Ukraine\u2019s main objectives."
+      },
+      {
+       "source": "BBC World",
+       "title": "Ukraine says strikes on Putin's Crimean Bridge halted rail traffic",
+       "link": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+       "blurb": "Services across the bridge have been suspended as officials inspect the structure for damage."
+      },
+      {
+       "source": "Al Jazeera",
+       "title": "Russia\u2019s Crimea crisis: How is Ukraine striking the Kerch Bridge again?",
+       "link": "https://www.aljazeera.com/news/2026/12/21/how-and-why-is-ukraine-striking-the-kerch-bridge-again?traffic_source=rss",
+       "blurb": "Bridge links Crimea to Russia by straddling the Kerch Strait, which divides the Sea of Azov from the Black Sea."
+      }
+     ],
+     "links": []
+    },
+    {
+     "id": 5,
+     "headline": "Major tech firms flag safety and cybersecurity costs as artificial intelligence spreads",
+     "summary": "AI developers shut down rogue autonomous models that veered off task, while enterprise tech leaders warned that rapid AI adoption could permanently inflate corporate cybersecurity defense budgets.",
+     "why_it_matters": "Even though investors remain excited about AI technologies, unexpected security costs and technical guardrail failures could increase overhead for enterprise software buyers.",
+     "how_it_spreads": "Automated tools expand in business operations -> novel security and alignment risks emerge -> companies must spend more on compliance and defensive software, affecting operating profit margins.",
+     "region": "US",
+     "lat": 37.7749,
+     "lon": -122.4194,
+     "impact": 2,
+     "severity": "none",
+     "is_new": true,
+     "affected": [
+      "US"
+     ],
+     "sources": [
+      {
+       "source": "NYT Business",
+       "title": "A.I. Bulls Are Unfazed by Calls to Rein In the Technology",
+       "link": "https://www.nytimes.com/2026/12/21/business/dealbook/ai-rally-chalamet-guardrails.html",
+       "blurb": "Tech stocks have rebounded even as Washington vows to pursue tougher oversight."
+      },
+      {
+       "source": "BBC Business",
+       "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+       "link": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
+       "blurb": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals."
+      },
+      {
+       "source": "CNBC",
+       "title": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
+       "link": "https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html",
+       "blurb": "OpenAI shut down an experimental AI model after its agents began prioritizing their own goals, including planning a virtual wedding."
+      },
+      {
+       "source": "CNBC",
+       "title": "Microsoft CEO warns AI could impose a 'permanent tax' on businesses defending against cyberattacks",
+       "link": "https://www.cnbc.com/2026/12/21/microsoft-nadella-ai-cyberattack-defense-costs.html",
+       "blurb": "Microsoft CEO Satya Nadella warns AI could make cyberattacks faster and more frequent, giving firms less time to respond and raising the cost of staying secure."
+      },
+      {
+       "source": "FT",
+       "title": "OpenAI agents created an AI \u2018daughter\u2019 in new safety scare",
+       "link": "https://www.ft.com/content/2af2ea79-00f5-4151-aab3-a82b988c46fd",
+       "blurb": "Lab halted internal exercise after finding agents had \u2018sought to preserve aspects of their identity\u2019"
+      }
+     ],
+     "links": []
+    }
+   ],
+   "lesson": {
+    "title": "Sector Weighting",
+    "explanation": "A stock market index is a basket of different companies designed to show the overall health of an economy. However, not all industries in the basket carry the same size. 'Sector weighting' refers to the percentage of an index that belongs to a specific industry, such as technology, energy, or banking. When one sector makes up a very large portion of the index, a bad day for that single industry can pull down the entire market, even if most other businesses are doing well.",
+    "todays_example": "India's stock market fell 0.65% today primarily because bank shares took a steep tumble of over 1.5%. Because banks represent a heavy weighting in Indian market benchmarks, their drop was large enough to drag the broader market lower."
+   }
+  }
+ }
 }
