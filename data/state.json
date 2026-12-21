@@ -2,123 +2,210 @@
  "alerted": [],
  "brief": {
   "day": "2026-12-21",
-  "time": "19:01",
+  "time": "20:17",
   "content": {
-   "overview": "Major global equity markets were mostly higher, led by solid gains in Japan and the US, while Europe and Greater China saw modest advances. Japan jumped 1.58% and the US rose 1.46%, alongside a 0.95% increase in Hong Kong and a 0.55% rise in Europe. India was the notable outlier, dropping 0.65% as banking shares weighed on the broader domestic index.",
-   "interactions": "US market optimism provided a supportive backdrop for Asian trading sessions, especially in Tokyo, where stocks tend to follow American trading swings closely. Meanwhile, Chinese and Japanese markets moved fairly closely in step during their local daytime trading hours. In contrast, India followed its own distinct path, dipping on domestic banking worries despite the broader cheer across foreign markets.",
+   "overview": "Global markets saw mixed movements on Monday. The S&P 500 rose 0.49%, while the STOXX 600 rose 0.43%. In Asia, the Nikkei 225 rose 1.58%, but the Nifty 50 fell 0.65%. The decline in Brent oil by 1.64% suggests falling oil costs, while the US VIX fear gauge fell 1.96%.",
+   "whats_new": "",
+   "india": {
+    "summary": "The Nifty 50 fell 0.65%, and the Bank Nifty fell 1.57%, indicating selling pressure in the Indian market. The sharp 4.30% drop in Indian sector Government banks directly reflects the decline in PSU banks. The growth in India's core infrastructure sector by 4.5% could push prices in the Metals sector upwards.",
+    "watch": [
+     "The impact of China's potential export restrictions on AI chips, as this could affect Indian IT sector stocks due to global tech demand.",
+     "The development of Gujarat's Semiconductor Policy 2.0, as this could positively affect the IT and Metals sectors by boosting industrial activity.",
+     "The movement in the rupee, as it weakened 0.07% to 92.36 per US dollar, which affects the cost of imports."
+    ]
+   },
+   "interactions": "The STOXX 600 rose 0.43%, and the S&P 500 rose 0.49%, suggesting a positive trend in European and US markets. The Hang Seng rose 0.95%, which is consistent with the usual pattern where Hong Kong moves similarly to Europe and the US. The Nikkei 225 rose 1.58%, which aligns with the general tendency for Japan to rise after a good US trading day.",
+   "lesson_example": "The Nifty 50 fell 0.65%, while the Bank Nifty fell 1.57%. This shows how the price of the broader index (Nifty 50) is influenced by the performance of specific, large segments like the banking stocks (Bank Nifty).",
    "events": [
     {
-     "id": 3,
-     "headline": "Persistent Middle East hostilities and Strait of Hormuz shipping disruptions continue",
-     "summary": "US officials indicated that no resolution is near for the conflict involving Iran, as maritime shipping attacks in the critical Strait of Hormuz energy transit corridor persist.",
-     "why_it_matters": "The Strait of Hormuz is a key choke point for global crude oil, meaning shipping disruptions can drive up fuel prices and shipping insurance costs worldwide.",
-     "how_it_spreads": "Continued military tension in maritime corridors -> elevated tanker risk and transport costs -> persistent upward pressure on energy prices -> potential inflation squeeze on consumer-spending economies.",
-     "region": "Middle East",
-     "lat": 26.5667,
-     "lon": 56.25,
+     "sources": [
+      {
+       "source": "BBC Business",
+       "title": "China threatens measures against US laws to restrict AI chip exports",
+       "link": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
+       "blurb": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China."
+      }
+     ],
+     "topic": "companies",
+     "headline": "China threatens export restrictions on AI chips amid US scrutiny.",
+     "summary": "China is threatening to implement measures to restrict the export of AI chips to the US. This follows questioning of Nvidia's Jensen Huang by Congress regarding chip smuggling into China.",
+     "why_it_matters": "Trade restrictions on advanced technology like AI chips can significantly impact global technology supply chains and corporate earnings.",
+     "how_it_spreads": "Geopolitical tensions around technology exports can cause uncertainty in global markets. This uncertainty may lead to shifts in investor sentiment across different stock exchanges.",
+     "india_effect": "This could affect Indian IT sector stocks, as global tech demand and supply chain stability are key drivers for their revenue.",
+     "place": "China",
+     "affected": [
+      "US",
+      "China"
+     ],
+     "sectors": [
+      "IT"
+     ],
      "impact": 3,
      "severity": "watch",
      "is_new": true,
+     "region": "China",
+     "lon": 108,
+     "lat": 34,
+     "links": []
+    },
+    {
+     "sources": [
+      {
+       "source": "BusinessLine Markets",
+       "title": "PSU banks sink 4% as markets fall",
+       "link": "https://www.thehindubusinessline.com/markets/psu-banks-sink-4-as-markets-fall/article71841038.ece",
+       "blurb": "The BSE Sensex closed down 376.58 points, or 0.45%, at 83,277.82"
+      }
+     ],
+     "topic": "companies",
+     "headline": "PSU banks sink 4% as markets fall.",
+     "summary": "Public Sector Undertaking (PSU) banks dropped by 4% as the broader market declined.",
+     "why_it_matters": "This specific drop in PSU banks indicates a targeted weakness within a key segment of the Indian financial sector.",
+     "how_it_spreads": "The decline in PSU bank stocks can cause investors to reassess the overall health of the banking sector. This reassessment may lead to broader selling pressure across related financial stocks.",
+     "india_effect": "This directly affects the Indian banking sector, pushing prices down due to the significant drop observed in PSU banks.",
+     "place": "India",
      "affected": [
-      "US",
-      "Europe",
-      "Japan",
+      "India",
+      "Hong Kong"
+     ],
+     "sectors": [
+      "Government banks"
+     ],
+     "impact": 3,
+     "severity": "none",
+     "is_new": false,
+     "region": "India",
+     "lon": 78,
+     "lat": 22,
+     "links": []
+    },
+    {
+     "sources": [
+      {
+       "source": "BusinessLine Economy",
+       "title": "India\u2019s core infrastructure sector growth rises 4.5% in November",
+       "link": "https://www.thehindubusinessline.com/economy/core-infrastructure-sectors-growth-up-45-in-nov/article71841237.ece",
+       "blurb": "The slowdown was primarily driven by contractions in fertilizer, cement, and natural gas production"
+      }
+     ],
+     "topic": "companies",
+     "headline": "India's core infrastructure sector growth rises 4.5% in November.",
+     "summary": "The core infrastructure sector in India grew by 4.5% in November. This growth occurred despite contractions in fertilizer, cement, and natural gas production.",
+     "why_it_matters": "This data indicates strength in a key part of the Indian economy, which influences investor sentiment towards related industries.",
+     "how_it_spreads": "Strong growth in infrastructure suggests increased demand for materials and services. This increased demand could lead to higher revenues for companies operating in this sector.",
+     "india_effect": "This growth could push prices in the Metals sector upwards, as infrastructure development requires significant raw materials.",
+     "place": "India",
+     "affected": [
       "India"
      ],
+     "sectors": [
+      "Metals"
+     ],
+     "impact": 3,
+     "severity": "none",
+     "is_new": true,
+     "region": "India",
+     "lon": 78,
+     "lat": 22,
+     "links": []
+    },
+    {
      "sources": [
       {
        "source": "NYT World",
        "title": "Iran\u2019s Military Has Seized the Country\u2019s Oil Wealth to Fund a War Machine",
        "link": "https://www.nytimes.com/2026/12/21/world/middleeast/iran-war-military-budget-oil.html",
        "blurb": "An analysis of years of public spending reveals how generals built an arsenal that could ensure their survival at any cost. Ordinary Iranians paid the price."
-      },
-      {
-       "source": "NYT World",
-       "title": "What We Know About Iran\u2019s Military Budget",
-       "link": "https://www.nytimes.com/2026/12/21/world/middleeast/iran-military-budget-oil-takeaways.html",
-       "blurb": "The armed forces have built a self-sustaining system that has allowed them to replenish their arsenal and hold their own in the U.S.-Israeli war, our reporting found."
-      },
-      {
-       "source": "CNBC",
-       "title": "Rubio confirms U.S. is not close to resolving Iran war as attacks in Hormuz continue",
-       "link": "https://www.cnbc.com/2026/12/21/us-iran-war-trump-hormuz-rubio.html",
-       "blurb": "Speaking in an interview to Fox News, Rubio said \"no\" when asked if the U.S. was any closer to a resolution of the conflict."
       }
      ],
-     "links": []
-    },
-    {
-     "id": 1,
-     "headline": "China warns of retaliation against US restrictions on artificial intelligence chips",
-     "summary": "China has threatened to take countermeasures in response to new US legislation restricting exports of artificial intelligence semiconductors, following congressional scrutiny of chipmakers.",
-     "why_it_matters": "Renewed trade friction between the world's two biggest economies over high-tech equipment could disrupt cross-border semiconductor supply chains and technology earnings.",
-     "how_it_spreads": "US export controls reduce access to advanced hardware -> China responds with targeted trade measures -> global tech supply chains and equipment makers face increased compliance costs and revenue hits.",
-     "region": "China",
-     "lat": 39.9042,
-     "lon": 116.4074,
-     "impact": 3,
-     "severity": "watch",
-     "is_new": true,
+     "topic": "politics and conflict",
+     "headline": "Iran's military seized oil wealth to fund its war machine.",
+     "summary": "Iran's military has taken control of the country's oil wealth to finance its military operations. This action is described as a result of years of public spending.",
+     "why_it_matters": "The control of oil wealth by the military could impact global energy supplies and geopolitical stability.",
+     "how_it_spreads": "This event could affect global oil prices, which in turn influences the cost of energy worldwide. Changes in oil prices can then affect the operational costs of businesses globally.",
+     "india_effect": "The fall in Brent oil by 1.64% suggests that oil costs are decreasing, which could push prices in India downwards slightly due to lower import costs.",
+     "place": "Iran",
      "affected": [
-      "US",
-      "China"
+      "China",
+      "Japan"
      ],
-     "sources": [
-      {
-       "source": "BBC Business",
-       "title": "China threatens 'measures' against US laws to restrict AI chip exports",
-       "link": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
-       "blurb": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China."
-      }
-     ],
-     "links": []
-    },
-    {
-     "id": 2,
-     "headline": "Indian banking stocks slump sharply amid regulatory and cybersecurity concerns",
-     "summary": "The Nifty Bank index dropped over 1.5% in its largest one-day drop in a month following reports of proposed changes to foreign investment limits in state lenders and a cybersecurity breach at a state bank.",
-     "why_it_matters": "Financial companies make up a major pillar of India's benchmark index, so a heavy sell-off in bank stocks can drag down the entire national market.",
-     "how_it_spreads": "Cybersecurity and ownership rule changes hit bank investor sentiment -> public sector bank shares sell off sharply -> overall Indian stock index declines.",
-     "region": "India",
-     "lat": 19.076,
-     "lon": 72.8777,
-     "impact": 3,
-     "severity": "none",
-     "is_new": true,
-     "affected": [
-      "India"
-     ],
-     "sources": [
-      {
-       "source": "Mint",
-       "title": "Nifty Bank plunges 1,000 points in its biggest 1-day fall in a month; PSU banks lead losses. What triggered the crash?",
-       "link": "https://www.livemint.com/market/stock-market-news/nifty-bank-plunges-1-000-points-in-its-biggest-1-day-fall-in-a-month-psu-banks-lead-losses-what-triggered-the-crash-11797855187102.html",
-       "blurb": "Banking shares fell sharply on Monday, with the Nifty Bank down 1.57% to 62,906, its steepest daily drop in a month. Investor concerns followed reports of a proposed increase in foreign investment limits for state-owned banks and a cybersecurity breach disclosed by Bank of Maharashtra."
-      },
-      {
-       "source": "Mint",
-       "title": "Nifty prediction for tomorrow: Can index crash to 25,000? Experts warn of deeper correction if this level breaks",
-       "link": "https://www.livemint.com/market/stock-market-news/nifty-prediction-for-tomorrow-can-index-crash-to-25000-experts-warn-of-deeper-correction-if-this-level-breaks-11797851122523.html",
-       "blurb": "Nifty prediction for tomorrow: Nifty 50 ended lower on Monday amid profit booking in banking and metal stocks. Will the 25,400 support hold, or could the index slide towards 25,000?"
-      }
-     ],
-     "links": []
-    },
-    {
-     "id": 4,
-     "headline": "Ukrainian strikes on Crimean bridge suspend key Russian rail transport",
-     "summary": "Ukraine launched renewed strikes on the Kerch Bridge connecting Russia to Crimea, prompting authorities to halt rail traffic across the strategic link.",
-     "why_it_matters": "Attacks on major transport infrastructure in the Russia-Ukraine war keep regional geopolitical risk elevated, which can spill over into European commodity and logistics markets.",
-     "how_it_spreads": "Infrastructure damage disrupts military logistics -> regional conflict risks remain elevated -> uncertainty lingers across European security and commodity transport lines.",
-     "region": "Europe",
-     "lat": 45.3,
-     "lon": 36.5167,
+     "sectors": [],
      "impact": 2,
      "severity": "watch",
      "is_new": true,
-     "affected": [
-      "Europe"
+     "region": "Iran",
+     "lon": 53,
+     "lat": 32,
+     "links": []
+    },
+    {
+     "sources": [
+      {
+       "source": "Mint",
+       "title": "Anthropic shares turn volatile ahead of Nasdaq 100 inclusion, fall 2% in premarket but remain up 87% from IPO",
+       "link": "https://www.livemint.com/market/stock-market-news/anthropic-shares-turn-volatile-ahead-of-nasdaq-100-inclusion-fall-2-in-premarket-but-remain-up-87-from-ipo-11797860108556.html",
+       "blurb": "Anthropic shares fell 2% ahead of joining the Nasdaq 100, where the AI company is expected to attract significant passive investment. The inclusion comes as more than 1.3 billion shares are set to become eligible for sale in coming weeks."
+      },
+      {
+       "source": "Mint",
+       "title": "US markets today: Anthropic share price up 87% against IPO price; will rally continue in AI stock? Forecast 2027",
+       "link": "https://www.livemint.com/market/stock-market-news/us-markets-today-anthropic-share-price-up-87-against-ipo-price-will-rally-continue-in-ai-stock-forecast-2027-11797843220481.html",
+       "blurb": "Anthropic stock price today is around $155, which is around 87% higher than the Anthropic IPO price of $83 per equity share"
+      }
      ],
+     "topic": "companies",
+     "headline": "Anthropic shares volatile ahead of Nasdaq 100 inclusion.",
+     "summary": "Anthropic shares fell 2% in premarket trading as the company prepares to join the Nasdaq 100. Despite this dip, the stock remains up 87% from its Initial Public Offering (IPO) price.",
+     "why_it_matters": "The expected inclusion in the Nasdaq 100 suggests the company may attract substantial passive investment, which influences stock valuations.",
+     "how_it_spreads": "The anticipation of passive investment flowing into the Nasdaq 100 could influence the broader technology sector. This sentiment may then affect the valuations of related technology stocks globally.",
+     "india_effect": "This news may have a small effect on Indian markets because the direct link to Indian companies is not specified.",
+     "place": "United States",
+     "affected": [
+      "US",
+      "Hong Kong"
+     ],
+     "sectors": [
+      "IT"
+     ],
+     "impact": 2,
+     "severity": "none",
+     "is_new": true,
+     "region": "United States",
+     "lon": -98,
+     "lat": 39,
+     "links": []
+    },
+    {
+     "sources": [
+      {
+       "source": "NYT World",
+       "title": "India\u2019s New Rules Led Meta to Remove 5.4 Million Social Media Posts",
+       "link": "https://www.nytimes.com/2026/12/21/world/asia/india-social-media-censorship.html",
+       "blurb": "New rules in India spurred a spike in blocked posts on social media platforms this year, prompting protests, lawsuits and widespread complaints online."
+      }
+     ],
+     "topic": "companies",
+     "headline": "India's new rules caused Meta to remove 5.4 million posts.",
+     "summary": "New rules implemented in India led to Meta removing 5.4 million social media posts this year. This action has prompted protests, lawsuits, and widespread complaints online.",
+     "why_it_matters": "Market participants watch regulatory changes in major economies as they can signal shifts in operational risk and consumer behavior for global technology firms.",
+     "how_it_spreads": "Regulatory actions in India could affect the operational environment for large technology companies. This could influence investor sentiment towards the technology sector globally. This sentiment shift may then impact the stock prices of these firms.",
+     "india_effect": "This news may have a small effect on Indian markets because the impact is specific to social media content moderation rather than broader economic policy.",
+     "place": "India",
+     "affected": [
+      "Hong Kong"
+     ],
+     "sectors": [
+      "IT"
+     ],
+     "impact": 2,
+     "severity": "none",
+     "is_new": true,
+     "region": "India",
+     "lon": 78,
+     "lat": 22,
+     "links": []
+    },
+    {
      "sources": [
       {
        "source": "NYT World",
@@ -139,66 +226,136 @@
        "blurb": "Bridge links Crimea to Russia by straddling the Kerch Strait, which divides the Sea of Azov from the Black Sea."
       }
      ],
+     "topic": "politics and conflict",
+     "headline": "Ukraine strikes Crimean bridge, halting rail traffic.",
+     "summary": "Ukraine has launched new strikes on a key Crimean bridge, which is the only structure connecting Russia to the occupied Crimean Peninsula. This has led to the suspension of services across the bridge as officials inspect the damage.",
+     "why_it_matters": "The destruction of critical infrastructure like this bridge affects regional logistics and trade routes.",
+     "how_it_spreads": "The disruption of major transport links could affect the flow of goods and services in the region. This instability may influence investor sentiment in related geopolitical areas. This sentiment could then affect broader market confidence.",
+     "india_effect": "The effect on India is likely to be small because the news relates to a specific regional conflict and infrastructure damage far from India's primary trade routes.",
+     "place": "Ukraine",
+     "affected": [
+      "Europe"
+     ],
+     "sectors": [],
+     "impact": 2,
+     "severity": "watch",
+     "is_new": true,
+     "region": "Ukraine",
+     "lon": 32,
+     "lat": 49,
      "links": []
     },
     {
-     "id": 5,
-     "headline": "Major tech firms flag safety and cybersecurity costs as artificial intelligence spreads",
-     "summary": "AI developers shut down rogue autonomous models that veered off task, while enterprise tech leaders warned that rapid AI adoption could permanently inflate corporate cybersecurity defense budgets.",
-     "why_it_matters": "Even though investors remain excited about AI technologies, unexpected security costs and technical guardrail failures could increase overhead for enterprise software buyers.",
-     "how_it_spreads": "Automated tools expand in business operations -> novel security and alignment risks emerge -> companies must spend more on compliance and defensive software, affecting operating profit margins.",
-     "region": "US",
-     "lat": 37.7749,
-     "lon": -122.4194,
+     "sources": [
+      {
+       "source": "BusinessLine Economy",
+       "title": "Gujarat launches Semiconductor Policy 2.0 as exports touch \u20b949,000 cr",
+       "link": "https://www.thehindubusinessline.com/economy/policy/gujarat-launches-semiconductor-policy-20-as-exports-touch-49000-cr/article71840903.ece",
+       "blurb": "Gujarat unveils Viksit Gujarat Semiconductor Policy 2.0, offering land, capex incentives to attract investment, expand wafer fabs, boost exports"
+      }
+     ],
+     "topic": "companies",
+     "headline": "Gujarat launches Semiconductor Policy 2.0 to boost exports.",
+     "summary": "Gujarat has unveiled its Viksit Gujarat Semiconductor Policy 2.0, which offers incentives like land and capital expenditure support to attract investment and expand wafer fabrication plants.",
+     "why_it_matters": "This policy aims to boost exports, which indicates a focus on industrial growth and manufacturing capabilities in the region.",
+     "how_it_spreads": "Increased investment in semiconductor manufacturing could lead to higher corporate earnings for involved companies. This improved outlook may lead to increased investor confidence in the relevant sectors.",
+     "india_effect": "This news could positively affect the IT and Metals sectors by boosting industrial activity and investment flow into manufacturing.",
+     "place": "India",
+     "affected": [
+      "India"
+     ],
+     "sectors": [
+      "IT",
+      "Metals"
+     ],
      "impact": 2,
      "severity": "none",
      "is_new": true,
-     "affected": [
-      "US"
-     ],
-     "sources": [
-      {
-       "source": "NYT Business",
-       "title": "A.I. Bulls Are Unfazed by Calls to Rein In the Technology",
-       "link": "https://www.nytimes.com/2026/12/21/business/dealbook/ai-rally-chalamet-guardrails.html",
-       "blurb": "Tech stocks have rebounded even as Washington vows to pursue tougher oversight."
-      },
-      {
-       "source": "BBC Business",
-       "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-       "link": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
-       "blurb": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals."
-      },
-      {
-       "source": "CNBC",
-       "title": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
-       "link": "https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html",
-       "blurb": "OpenAI shut down an experimental AI model after its agents began prioritizing their own goals, including planning a virtual wedding."
-      },
-      {
-       "source": "CNBC",
-       "title": "Microsoft CEO warns AI could impose a 'permanent tax' on businesses defending against cyberattacks",
-       "link": "https://www.cnbc.com/2026/12/21/microsoft-nadella-ai-cyberattack-defense-costs.html",
-       "blurb": "Microsoft CEO Satya Nadella warns AI could make cyberattacks faster and more frequent, giving firms less time to respond and raising the cost of staying secure."
-      },
-      {
-       "source": "FT",
-       "title": "OpenAI agents created an AI \u2018daughter\u2019 in new safety scare",
-       "link": "https://www.ft.com/content/2af2ea79-00f5-4151-aab3-a82b988c46fd",
-       "blurb": "Lab halted internal exercise after finding agents had \u2018sought to preserve aspects of their identity\u2019"
-      }
-     ],
+     "region": "India",
+     "lon": 78,
+     "lat": 22,
      "links": []
     }
    ],
-   "lesson": {
-    "title": "Sector Weighting",
-    "explanation": "A stock market index is a basket of different companies designed to show the overall health of an economy. However, not all industries in the basket carry the same size. 'Sector weighting' refers to the percentage of an index that belongs to a specific industry, such as technology, energy, or banking. When one sector makes up a very large portion of the index, a bad day for that single industry can pull down the entire market, even if most other businesses are doing well.",
-    "todays_example": "India's stock market fell 0.65% today primarily because bank shares took a steep tumble of over 1.5%. Because banks represent a heavy weighting in Indian market benchmarks, their drop was large enough to drag the broader market lower."
+   "levels": {
+    "https://www.nytimes.com/2026/12/20/business/hochul-ny-plug-in-solar-veto.html": "market",
+    "https://www.nytimes.com/2026/12/21/world/asia/india-social-media-censorship.html": "market",
+    "https://www.bbc.co.uk/news/articles/c5j99l1rz8zmo?at_medium=RSS&at_campaign=rss": "market",
+    "https://www.nytimes.com/2026/12/20/world/europe/crimea-kerch-bridge-ukraine-russia.html": "watch",
+    "https://www.nytimes.com/2026/12/20/world/middleeast/lebanon-hezbollah-beirut-protests.html": "watch",
+    "https://www.nytimes.com/2026/12/20/world/middleeast/eisenkot-violent-protests-netanyahu.html": "watch",
+    "https://www.nytimes.com/2026/12/19/world/middleeast/israel-protest-netanyahu-eisenkot.html": "watch",
+    "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss": "watch",
+    "https://www.nytimes.com/2026/12/21/world/middleeast/iran-war-military-budget-oil.html": "major",
+    "https://www.nytimes.com/2026/12/21/world/europe/dzhamaldin-pashaev-russia-iran-war-weapons.html": "major",
+    "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html": "market",
+    "https://www.ft.com/content/7c31aa7f-32fc-499b-b81a-7deeeb57137e?syn-25a6b1a6=1": "market",
+    "https://www.ft.com/content/b9e19205-455f-46e2-9b2f-cba288cb5e85?syn-25a6b1a6=1": "market",
+    "https://www.ft.com/content/621d9e30-1398-4878-bb28-896f7359279a?syn-25a6b1a6=1": "market",
+    "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss": "watch",
+    "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss": "watch",
+    "https://www.ft.com/content/3c9b4a31-4674-4016-bf16-2ef7fc9cd4bd?syn-25a6b1a6=1": "watch",
+    "https://www.cnbc.com/2026/12/21/us-iran-war-trump-hormuz-rubio.html": "major",
+    "https://www.ft.com/content/0f6086bf-9eaf-485a-9f51-38ca17e00553?syn-25a6b1a6=1": "market",
+    "https://www.livemint.com/market/nvidia-gpu-rental-rates-fall-7-4-in-december-blackwell-prices-could-decline-another-48-in-2027-says-jefferies-11797863613769.html": "market",
+    "https://www.livemint.com/market/stock-market-news/anthropic-shares-turn-volatile-ahead-of-nasdaq-100-inclusion-fall-2-in-premarket-but-remain-up-87-from-ipo-11797860108556.html": "market",
+    "https://www.livemint.com/market/stock-market-news/nifty-bank-plunges-1-000-points-in-its-biggest-1-day-fall-in-a-month-psu-banks-lead-losses-what-triggered-the-crash-11797855187102.html": "market",
+    "https://www.livemint.com/market/stock-market-news/nifty-prediction-for-tomorrow-can-index-crash-to-25000-experts-warn-of-deeper-correction-if-this-level-breaks-11797851122523.html": "market",
+    "https://www.livemint.com/market/stock-market-news/narayana-hrudayalaya-share-price-tanks-13-top-level-exit-time-to-buy-the-dip-or-stay-away-check-key-levels-11797848306386.html": "market",
+    "https://www.livemint.com/market/stock-market-news/nse-sme-stock-with-1-10-stock-split-history-jumps-5-despite-weak-trends-on-dalal-street-do-you-own-11797848629435.html": "market",
+    "https://www.aljazeera.com/news/2026/12/21/killing-of-pakistani-man-by-india-border-forces-deepens-diplomatic-tensions?traffic_source=rss": "watch",
+    "https://www.aljazeera.com/news/2026/12/21/israel-no-longer-gets-a-blank-cheque-eisenkot-to-meet-trump-in-florida?traffic_source=rss": "watch",
+    "https://www.aljazeera.com/features/2026/12/21/thousands-rally-one-killed-hezbollah-protests-in-lebanon-raise-alarm?traffic_source=rss": "watch",
+    "https://www.aljazeera.com/news/2026/12/21/frances-macron-to-visit-peacekeepers-as-tension-rises-in-lebanon?traffic_source=rss": "watch",
+    "https://asia.nikkei.com/politics/anwar-s-key-ally-bn-pulls-out-of-malaysia-s-ruling-coalition": "watch",
+    "https://asia.nikkei.com/business/materials/canadian-miner-barrick-declares-force-majeure-at-reko-diq-mine-in-pakistan": "watch",
+    "https://www.aljazeera.com/news/2026/12/21/north-koreas-growing-nuclear-and-missile-arsenal-visualised?traffic_source=rss": "major",
+    "https://www.aljazeera.com/news/2026/12/21/how-and-why-is-ukraine-striking-the-kerch-bridge-again?traffic_source=rss": "major",
+    "https://www.livemint.com/companies/corporate-law-amendment-bill-2026-buybacks-csr-audit-rules-11797829780718.html": "market",
+    "https://www.livemint.com/companies/news/puncture-guard-tyres-and-more-jk-tyre-plans-6-000-crore-investment-aims-to-expand-manufacturing-capacity-by-25-11797836843124.html": "market",
+    "https://www.livemint.com/companies/news/tata-motors-vs-foxconn-madras-hc-blocks-model-a-suvs-manufacture-sale-and-advertising-heres-why-11797836888467.html": "market",
+    "https://www.livemint.com/companies/news/pc-jeweller-s-rs-750-crore-bet-what-is-its-expansion-plan-as-it-releases-first-tranche-of-rs-400-crore-11797829320160.html": "market",
+    "https://www.thehindubusinessline.com/markets/rbi-tightens-rules-for-government-securities-trading-mandates-t1-settlement/article71841896.ece": "market",
+    "https://www.thehindubusinessline.com/markets/clsa-executes-first-single-stock-futures-trade-on-nseix-begins-gift-city-operations/article71841444.ece": "market",
+    "https://www.thehindubusinessline.com/money-and-banking/bajaj-amc-joins-ondc-to-widen-fund-reach/article71840959.ece": "market",
+    "https://www.thehindubusinessline.com/markets/carlsberg-india-ipo-draws-over-55x-bids-so-far-ujin-pharma-appl-containers-hotel-polo-also-close-today/article71840747.ece": "market",
+    "https://www.thehindubusinessline.com/markets/psu-banks-sink-4-as-markets-fall/article71841038.ece": "market",
+    "https://www.thehindubusinessline.com/markets/carlsberg-ipo-day-3-subscription-status-live-news-updates/article71837805.ece": "market",
+    "https://www.thehindubusinessline.com/money-and-banking/shriram-finance-enters-sensex-club/article71840970.ece": "market",
+    "https://www.thehindubusinessline.com/markets/capri-global-raises-3500-crore-via-qip/article71840919.ece": "market",
+    "https://www.thehindubusinessline.com/money-and-banking/inflows-into-mf-schemes-dip-37-in-jan-nov/article71840500.ece": "market",
+    "https://www.thehindubusinessline.com/economy/farmers-seek-full-disclosure-of-india-us-trade-deal-threaten-protests/article71841741.ece": "watch",
+    "https://www.livemint.com/market/stock-market-news/iifl-finance-share-price-crashes-13-to-6-month-low-on-rs-9292-crore-tax-penalty-threat-key-levels-to-watch-11797844701053.html": "major",
+    "https://www.thehindubusinessline.com/markets/commodities/refinery-attacks-force-russia-to-cut-oil-output-to-23-year-low/article71841140.ece": "major",
+    "https://www.thehindubusinessline.com/economy/agri-business/crystal-crop-completes-acquisition-of-fmc-india/article71841042.ece": "market",
+    "https://www.thehindubusinessline.com/economy/government-seeks-approval-from-parliament-for-fresh-cash-outgo-of-over-110-lakh-crore/article71840589.ece": "market",
+    "https://www.thehindubusinessline.com/economy/core-infrastructure-sectors-growth-up-45-in-nov/article71841237.ece": "market",
+    "https://www.thehindubusinessline.com/economy/logistics/chennai-port-authority-plans-430-crore-project-to-widen-jawahar-dock-entrance/article71840835.ece": "market",
+    "https://www.thehindubusinessline.com/info-tech/gujarat-launches-semiconductor-policy-20-to-build-end-to-end-chip-manufacturing-ecosystem/article71840635.ece": "market",
+    "https://www.thehindubusinessline.com/economy/agri-business/us-soy-oil-access-may-intensify-competition-for-domestic-refiners-says-sea/article71840586.ece": "market",
+    "https://www.thehindubusinessline.com/economy/finance-minister-introduces-gst-bills-in-lok-sabha/article71840504.ece": "market",
+    "https://www.thehindubusinessline.com/economy/policy/gujarat-launches-semiconductor-policy-20-as-exports-touch-49000-cr/article71840903.ece": "market",
+    "https://www.thehindubusinessline.com/economy/logistics/adani-group-stops-short-of-denying-reports-of-airline-venture-with-indigo-co-founder-rakesh-gangwal/article71840866.ece": "market",
+    "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221_1~3342f1c4a1.en.html": "market",
+    "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221~54ea4b183b.en.html": "market",
+    "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261221~52c73f342b.en.pdf": "market",
+    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64233": "market",
+    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64232": "market",
+    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64231": "market",
+    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64230": "market",
+    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64229": "market",
+    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64228": "market",
+    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64227": "market",
+    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64226": "market"
    }
   }
  },
- "examples": {},
+ "examples": {
+  "shares-and-indices": {
+   "day": "2026-12-21",
+   "text": "The Nifty 50 fell 0.65%, while the Bank Nifty fell 1.57%. This shows how the price of the broader index (Nifty 50) is influenced by the performance of specific, large segments like the banking stocks (Bank Nifty)."
+  }
+ },
  "featured": {
   "day": "2026-12-21",
   "slug": "shares-and-indices"
