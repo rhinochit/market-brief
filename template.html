@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Market Brief {{ today }}</title>
-<meta name="theme-color" content="#f4f5f7">
+<meta name="theme-color" content="#f4efe6">
 <link rel="preload" href="assets/inter.woff2" as="font" type="font/woff2" crossorigin>
 <style>@font-face{font-family:Inter;src:url(assets/inter.woff2) format("woff2");font-weight:100 900;font-display:swap}</style>
 <style>{{ scripts['desk.css'] }}</style></head><body>
@@ -11,7 +11,7 @@
 {% macro chart(name, values, w, h, days) %}{% set s = spark(values, w, h) %}{% if s %}<svg class="spark {{ 'rise' if s.up else 'fall' }}" viewBox="0 0 {{ w }} {{ h }}" preserveAspectRatio="none" role="img" aria-label="{{ name }}, last {{ days }}: {{ 'up' if s.up else 'down' }} {{ '%.1f'|format(s.change|abs) }}%, range {{ num(s.lo) }} to {{ num(s.hi) }}"><path class="area" d="{{ s.area }}"/><polyline points="{{ s.line }}" pathLength="1" vector-effect="non-scaling-stroke"/></svg>{% endif %}{% endmacro %}
 {% macro chip(label, m, plain=false, market=none) %}{% if market %}<button class="tick" data-market="{{ market }}">{% else %}<div class="tick">{% endif %}<span>{{ label }}</span><b>{{ num(m.level) }}</b>{{ pill(m, plain) }}{% if market %}</button>{% else %}</div>{% endif %}{% endmacro %}
 {% macro story(e, i) %}<details class="story {{ e.severity }}-card" id="story-{{ i + 1 }}"{% if i < 3 %} data-top{% endif %}><summary>
-<span class="topic" title="{{ e.topic|capitalize }}">{{ icon(e.topic) }}</span>
+<span class="topic {{ e.topic|replace(' ', '-') }}" title="{{ e.topic|capitalize }}">{{ icon(e.topic) }}</span>
 <span class="what"><span class="line"><strong>{{ e.headline }}</strong>{% if e.severity != 'none' %}<span class="tag {{ e.severity }}-level">{{ icon('alert') }} {{ 'Major' if e.severity == 'major' else 'Watch' }}</span>{% endif %}</span>
 <span class="sum">{{ e.summary }}</span>
 <span class="meta"><span class="num">#{{ i + 1 }}</span><span class="impact" role="img" aria-label="Impact {{ e.impact }} out of 5">{% for k in range(5) %}<i{% if k < e.impact %} class="on"{% endif %}></i>{% endfor %}</span>{% if e.affected %}<span>{{ e.affected|join(' · ') }}</span>{% endif %}</span></span>
@@ -77,7 +77,7 @@
 <p class="mut">Tap a market to see it on the globe. Normal is the typical daily move over about three months.</p></section>
 
 <section class="panel activity"><div class="row"><h2>{{ icon('clock') }}Recent activity</h2><a class="see" href="#headlines">See all</a></div>
-<ol class="feed">{% for n in latest %}<li class="{{ n.level }}-level"><span class="src">{{ n.source[:2] }}</span><span><a href="{{ n.link }}" target="_blank" rel="noreferrer">{{ n.title }}</a>
+<ol class="feed">{% for n in latest %}<li class="{{ n.level }}-level"><span class="src c{{ n.source|length % 6 }}">{{ n.source[:2] }}</span><span><a href="{{ n.link }}" target="_blank" rel="noreferrer">{{ n.title }}</a>
 <span class="chips"><span class="chip">{{ n.source }}</span>{% if n.level in ('major', 'watch') %}<span class="tag {{ n.level }}-level">{{ icon('alert') }} {{ 'Major risk' if n.level == 'major' else 'Watch' }}</span>{% endif %}<time datetime="{{ n.when }}">{{ n.at }}</time></span></span></li>{% else %}<li>No timed headlines in this update.</li>{% endfor %}</ol></section>
 
 <section class="panel lesson-card" data-terms><h2>{{ icon('learn') }}Today's lesson</h2><h3>{{ lesson.title }}</h3><p>{{ lesson.about }}</p>
