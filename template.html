@@ -19,11 +19,11 @@
 {% for n, m in group.items() %}<tr><th scope="row">{{ n }}{% if m.change|abs >= 2 * m.normal %} <span class="watch">⚠ Unusual</span>{% endif %}</th><td>{{ move(m) }}</td><td class="mut">±{{ '%.1f'|format(m.normal) }}%</td></tr>{% endfor %}</table></div>{% endmacro %}
 
 <nav aria-label="Sections"><a class="brand" href="#today">Market Brief</a><a href="#today">Today</a><a href="#india">India</a><a href="#headlines">Headlines</a><a href="#world">World</a><a href="learn/index.html">Learn</a></nav>
-<header id="today"><h1>{{ now.strftime('%A') }}, {{ now.day }} {{ now.strftime('%B') }}</h1><p class="mut">{{ {'morning': 'Morning', 'midday': 'Midday', 'close': 'After the close'}[part] }} update, {{ now.strftime('%H:%M') }} India time</p></header>
-<div class="strip" role="group" aria-label="Indian prices">
-{{ market('India') }}{% for n, m in india.items() %}{{ tile(n, m, n != 'Bank Nifty') }}{% endfor %}</div>
-<div class="strip" role="group" aria-label="World prices">
-{% for n in names if n != 'India' %}{{ market(n) }}{% endfor %}{% if vix %}{{ tile('US VIX', vix, true) }}{% endif %}</div>
+<header id="today"><h1>{{ now.strftime('%A') }}, {{ now.day }} {{ now.strftime('%B') }}</h1><p class="mut">{{ {'morning': 'Morning', 'midday': 'Midday', 'close': 'After the close'}[part] }} update, {{ now.strftime('%H:%M') }} India time</p><button id="still" aria-label="Pause the moving prices" hidden>Pause</button></header>
+<div class="strip" role="group" aria-label="Indian prices"><div>
+{{ market('India') }}{% for n, m in india.items() %}{{ tile(n, m, n != 'Bank Nifty') }}{% endfor %}</div></div>
+<div class="strip" role="group" aria-label="World prices"><div>
+{% for n in names if n != 'India' %}{{ market(n) }}{% endfor %}{% if vix %}{{ tile('US VIX', vix, true) }}{% endif %}</div></div>
 {% if problems %}<div class="problems">{% for p in problems %}<p class="mut">⚠ {{ p }}</p>{% endfor %}</div>{% endif %}
 {% for s in shocks %}<div class="alert"><strong>Unusual move</strong><p>{{ s.text }}</p></div>{% endfor %}
 
@@ -71,6 +71,23 @@
 {% for n in group %}<li><a href="{{ n.link }}" target="_blank" rel="noreferrer">{{ n.title }}</a> <span class="mut">{{ n.source }}</span></li>{% endfor %}</ul></details>{% endfor %}
 {% if archive %}<h3>Earlier days</h3><p>{% for d in archive %}<a href="{{ d }}.html">{{ d }}</a> {% endfor %}</p>{% endif %}</section>
 <p class="mut foot">For learning, not investment advice. AI summaries can be wrong; check the linked source. A higher USD/INR means a weaker rupee.</p>
+<script>
+// Moving price rows: a second copy follows the first, so the loop has no gap. Runs before globe.js, which makes both copies clickable.
+if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  const rows = document.querySelectorAll('.strip'), still = document.getElementById('still');
+  rows.forEach(row => {
+    const copy = row.firstElementChild.cloneNode(true);
+    copy.setAttribute('aria-hidden', 'true'); copy.querySelectorAll('button').forEach(b => b.tabIndex = -1);
+    row.append(copy); row.classList.add('moving');
+    row.addEventListener('focusout', () => { if (row.classList.contains('moving')) row.scrollLeft = 0; });
+  });
+  still.hidden = false;
+  still.onclick = () => rows.forEach(row => {
+    const on = row.classList.toggle("moving"); row.scrollLeft = 0;
+    still.textContent = on ? "Pause" : "Play"; still.ariaLabel = `${on ? "Pause" : "Play"} the moving prices`;
+  });
+}
+</script>
 <script>{{ scripts['d3-array.min.js'] }}</script><script>{{ scripts['d3-geo.min.js'] }}</script><script>{{ scripts['dots.js'] }}</script>
 <script>const data = {{ globe|tojson }};</script><script>{{ scripts['globe.js'] }}</script>
 <script>document.querySelectorAll('a[href^="#story-"]').forEach(a => a.addEventListener('click', () => { document.querySelector(a.hash).open = true; }));</script>

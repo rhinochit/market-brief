@@ -13,8 +13,10 @@ button{font:inherit;color:var(--net);background:var(--soft);border:0;border-radi
 nav{position:sticky;top:0;z-index:5;display:flex;align-items:center;margin:0 calc(-1*var(--side));padding:0 var(--side);background:rgba(245,245,247,.86);-webkit-backdrop-filter:saturate(180%) blur(20px);backdrop-filter:saturate(180%) blur(20px);border-bottom:1px solid var(--line)}
 nav a{color:var(--fg);font-size:.88rem;padding:15px 14px}nav .brand{font-size:1.2rem;font-weight:600;letter-spacing:-.01em;margin-right:auto;padding:10px 0}nav [aria-current]{color:var(--net);font-weight:600}
 header{padding:52px 0 26px}header .mut{font-size:1.15rem;margin-top:8px}body:has(.read) header{max-width:760px;margin:auto}body:has(.lesson) header{padding-bottom:8px}
-.strip{display:flex;overflow-x:auto;background:var(--card);border-radius:22px;padding:8px;margin-bottom:12px}
-.strip>*{flex:1 0 auto;min-width:116px;color:var(--fg);background:none;border-radius:16px;padding:10px 12px;text-align:left;font-size:.84rem;line-height:1.35;font-variant-numeric:tabular-nums}
+.strip{display:flex;overflow-x:auto;background:var(--card);border-radius:22px;padding:8px 0;margin-bottom:12px}
+.strip>div{display:flex;flex:0 0 auto;min-width:100%}.strip:not(.moving)>[aria-hidden]{display:none}.moving{overflow:hidden}.moving>div{animation:glide 32s linear infinite}@keyframes glide{to{transform:translateX(-100%)}}.moving:focus-within>div{animation-play-state:paused}@media(hover:hover){.moving:hover>div{animation-play-state:paused}}
+#today{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:8px 16px}#today h1{flex-basis:100%}#still{background:var(--card);font-size:.88rem}#still[hidden]{display:none}
+.strip>div>*{flex:1 0 auto;min-width:116px;color:var(--fg);background:none;border-radius:16px;padding:10px 12px;text-align:left;font-size:.84rem;line-height:1.35;font-variant-numeric:tabular-nums}
 .strip b{display:block;font-size:1.25rem;font-weight:600;letter-spacing:-.01em;margin:2px 0 6px}.strip span{display:inline-block;background:var(--mut);color:#fff;font-weight:600;font-size:.8rem;border-radius:7px;padding:2px 8px}.strip .up{background:var(--up)}.strip .down{background:var(--down)}
 section{background:var(--card);border-radius:28px;padding:36px 40px;margin-top:20px;overflow-wrap:anywhere}
 .lead{font-size:1.4rem;line-height:1.45;letter-spacing:-.008em}.alert{background:#ffeced;border-radius:22px;padding:18px 24px;margin-top:20px}.problems{margin:16px 4px}
@@ -45,7 +47,7 @@ th,td{border-bottom:1px solid var(--line);padding:10px;text-align:right;font-wei
 @media(max-width:700px){
   body{--side:16px;padding-bottom:104px}html{scroll-padding:12px 0 84px}header{padding:28px 4px 18px}h2{font-size:1.5rem}section,.lesson article{padding:24px 20px;border-radius:24px;margin-top:14px}.lead{font-size:1.2rem}
   nav{position:fixed;top:auto;bottom:0;left:0;right:0;margin:0;padding:0 4px env(safe-area-inset-bottom);border-top:1px solid var(--line);border-bottom:0}nav .brand{display:none}
-  nav a{flex:1;text-align:center;font-size:.86rem;padding:17px 2px}.strip{margin-left:-16px;margin-right:-16px;border-radius:0;padding:6px 8px}.strip>*{min-width:104px}
+  nav a{flex:1;text-align:center;font-size:.86rem;padding:17px 2px}.strip{margin-left:-16px;margin-right:-16px;border-radius:0;padding:6px 0}.strip>div>*{min-width:104px}
   .story summary{grid-template-columns:30px 1fr}.body{padding-left:0}.lesson section,.lesson>section{padding:20px;border-radius:20px}.level{padding:8px 16px;margin-left:-8px;margin-right:-8px}#panel{padding:18px}
   .lesson{font-size:1.06rem}.lesson math[display=block]{font-size:1em}.lesson svg text{font-size:20px}.lesson svg{overflow:visible}
 }
