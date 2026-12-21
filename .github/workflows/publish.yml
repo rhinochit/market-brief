@@ -1,0 +1,29 @@
+name: Publish site
+# Puts the saved site folder online. Runs after each brief, or by hand if only publishing failed.
+on:
+  workflow_call:
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    environment: github-pages
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main  # the brief was saved after this run began
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: site
+      - run: sleep 10  # GitHub sometimes cannot find an upload straight away
+      - id: first
+        continue-on-error: true
+        uses: actions/deploy-pages@v5
+      - if: steps.first.outcome == 'failure'
+        run: sleep 60
+      - if: steps.first.outcome == 'failure'
+        uses: actions/deploy-pages@v5
