@@ -30,8 +30,18 @@ feed = b"""<rss xmlns:atom="http://www.w3.org/2005/Atom"><channel>
 <item><title>Bad</title><link>javascript:alert(1)</link></item></channel></rss>"""
 items = b.parse_feed(feed, "X", datetime(2026, 12, 16, tzinfo=timezone.utc))
 assert [(i["title"], i["blurb"]) for i in items] == [("Fresh & new", "Hi")]
+for clock, part in (("00:05", "morning"), ("10:59", "morning"), ("11:00", "midday"), ("15:29", "midday"), ("15:30", "close")):
+    assert b.session(datetime.fromisoformat(f"2026-12-22T{clock}")) == part
+def fake_prices(symbol):
+    if symbol == "down":
+        raise ValueError
+    return {"closes": us if symbol == "good" else {"2026-01-01": 1}, "open": False}
+with mock.patch.object(b, "get_prices", fake_prices):
+    trouble = []
+    assert list(b.fetch_all({"A": "good", "B": "down", "C": "short"}, trouble)) == ["A"] and len(trouble) == 2
+
 def event(id, impact, affected, links=(), sources=(0,), lat=0):
-    return {"id": id, "impact": impact, "affected": affected, "lat": lat, "lon": 0, "sources": list(sources),
+    return {"id": id, "impact": impact, "affected": affected, "sectors": ["IT", "Moon", "IT"], "lat": lat, "lon": 0, "sources": list(sources),
             "links": [{"to": t, "reason": "r"} for t in links]}
 out = b.prepare_events([
     event(7, 2, ["US"], links=[9, 7, 55, 3]),         # links to itself, a missing event and a dropped one
@@ -41,7 +51,7 @@ out = b.prepare_events([
     event(4, 5, ["US"], lat=200),                     # impossible place
 ], items)
 assert [e["id"] for e in out] == [9, 8, 7]
-assert out[0]["impact"] == 5 and out[0]["affected"] == ["US", "India"] and out[0]["sources"] == items
+assert out[0]["sectors"] == ["IT"] and out[0]["impact"] == 5 and out[0]["affected"] == ["US", "India"] and out[0]["sources"] == items
 assert [l["to"] for l in out[0]["links"]] == [2] and [l["to"] for l in out[2]["links"]] == [0]
 
 assert [b.strength(r) for r in (0.6, 0.4, 0.2, 0.19, -0.4)] == [
@@ -85,6 +95,8 @@ assert ask(Reply(503), Reply(200)) == ({"a": 1}, list(b.MODELS[:2]))
 assert ask(b.requests.ReadTimeout(), Reply(200))[0] == {"a": 1}
 assert ask(Reply(400, "bad key")) == ("HTTP 400: bad key", [b.MODELS[0]])
 assert ask(*[Reply(503)] * 6)[1] == list(b.MODELS) * 2
+
+assert b.tidy({"a": ["Fell [12], then rose [3, 4]."], "sources": [12]}) == {"a": ["Fell, then rose."], "sources": [12]}
 
 def run_daily(*results):
     sent = []

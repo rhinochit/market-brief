@@ -115,7 +115,7 @@ function open(node, from) {
   const close = add('button', '✕ Close'); close.className = 'close'; close.onclick = shut;
   if (node.kind === 'market') {
     add('h3', `${node.name}: ${node.index}`).tabIndex = -1;
-    add('p', `${Math.round(node.level).toLocaleString('en-US')} (${sign(node)}) on ${node.day}, ${node.open ? 'open now' : 'closed'}`);
+    add('p', `${Math.round(node.level).toLocaleString('en-US')} (${sign(node)}) on ${node.day}, ${node.open ? 'open now' : 'closed'}. A normal day is about ±${node.normal}%.`);
     list('Compared with other markets on the same day', node.partners, (p, li) => {
       pick(market(p.name), p.name, li); li.append(`: they ${p.words}`);
     });
@@ -124,6 +124,7 @@ function open(node, from) {
     add('h3', `${node.rank}. ${node.headline}`).tabIndex = -1;
     add('p', `${node.severity === 'none' ? '' : `⚠ ${node.severity === 'major' ? 'Major' : 'Watch'} · `}${node.region} · Impact ${node.impact} out of 5`).className = 'mut';
     add('p', node.summary);
+    add('h4', 'What it could mean for India'); add('p', node.india_effect);
     add('h4', 'Why it matters'); add('p', node.why_it_matters);
     add('h4', 'How it spreads'); add('p', node.how_it_spreads);
     list('Markets it may affect', node.affected, (m, li) => market(m) ? pick(market(m), m, li) : li.append(m));
@@ -189,6 +190,5 @@ document.querySelectorAll('[data-event]').forEach(b => b.onclick = () => open(da
 document.querySelectorAll('[data-market]').forEach(b => b.onclick = () => open(market(b.dataset.market), b));
 addEventListener('keydown', e => { if (e.key === 'Escape') shut(); });
 addEventListener('resize', draw);
-matchMedia('(prefers-color-scheme: dark)').addEventListener('change', draw);
 draw();
 (function tick() { if (spin) { turn(.05, 0); requestAnimationFrame(tick); } })();
