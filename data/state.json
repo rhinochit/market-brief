@@ -2,54 +2,29 @@
  "alerted": [],
  "brief": {
   "day": "2026-12-21",
-  "time": "21:20",
+  "time": "21:23",
   "content": {
-   "overview": "Global markets saw mixed movements on Monday. The S&P 500 rose 0.49%, while the STOXX 600 rose 0.43%. In Asia, the Nikkei 225 rose 1.58%, but the Nifty 50 fell 0.65%. The decline in Brent oil by 1.64% suggests falling oil costs, while the US VIX fear gauge fell 1.96%.",
-   "whats_new": "",
+   "overview": "The S&P 500 rose 0.75% and the STOXX 600 rose 0.44% on Monday, with the Hang Seng rising 0.95% and the Shanghai Composite rising 0.12%. In contrast, the Nifty 50 fell 0.65% and the Bank Nifty fell 1.57% on Monday. Brent oil fell 1.87% on Monday, while the US VIX fear gauge fell 0.81% on Monday.",
+   "whats_new": "The Nifty Bank fell 1.57% on Monday, which is different from the earlier news about PSU banks sinking 4%.",
    "india": {
-    "summary": "The Nifty 50 fell 0.65%, and the Bank Nifty fell 1.57%, indicating selling pressure in the Indian market. The sharp 4.30% drop in Indian sector Government banks directly reflects the decline in PSU banks. The growth in India's core infrastructure sector by 4.5% could push prices in the Metals sector upwards.",
+    "summary": "The sharp fall in Indian sector Government banks by 4.30% directly impacts the banking sector, which could push prices lower for related stocks. The weakening of the rupee by 0.07% to 92.36 per US dollar on Monday could affect the cost of imports. The fall in Brent oil by 1.87% on Monday may slightly ease input costs for Indian businesses.",
     "watch": [
-     "The impact of China's potential export restrictions on AI chips, as this could affect Indian IT sector stocks due to global tech demand.",
-     "The development of Gujarat's Semiconductor Policy 2.0, as this could positively affect the IT and Metals sectors by boosting industrial activity.",
-     "The movement in the rupee, as it weakened 0.07% to 92.36 per US dollar, which affects the cost of imports."
+     "The performance of Indian sector Government banks: This is because they fell by 4.30% on Monday, indicating sector-specific weakness.",
+     "The movement of the rupee: This is because it weakened by 0.07% to 92.36 per US dollar on Monday, affecting import costs.",
+     "The outlook for the agricultural sector: This is because farmers are demanding trade deal details and threatening protests over potential US imports."
     ]
    },
-   "interactions": "The STOXX 600 rose 0.43%, and the S&P 500 rose 0.49%, suggesting a positive trend in European and US markets. The Hang Seng rose 0.95%, which is consistent with the usual pattern where Hong Kong moves similarly to Europe and the US. The Nikkei 225 rose 1.58%, which aligns with the general tendency for Japan to rise after a good US trading day.",
-   "lesson_example": "The Nifty 50 fell 0.65%, while the Bank Nifty fell 1.57%. This shows how the price of the broader index (Nifty 50) is influenced by the performance of specific, large segments like the banking stocks (Bank Nifty).",
+   "interactions": "The US market's movement can influence foreign investor sentiment, which may affect Indian markets. Generally, Europe and the US markets tend to move in the same direction. The US has a smaller pull on the next day in India.",
+   "lesson_example": "The Nifty 50 fell 0.65% on Monday, which shows how the collective movement of many stocks results in a single index number. The Bank Nifty fell 1.57% on Monday, demonstrating that the performance of a specific group of stocks heavily influences the overall index movement.",
    "events": [
     {
      "sources": [
       {
-       "source": "BBC Business",
-       "title": "China threatens measures against US laws to restrict AI chip exports",
-       "link": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
-       "blurb": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China."
-      }
-     ],
-     "topic": "companies",
-     "headline": "China threatens export restrictions on AI chips amid US scrutiny.",
-     "summary": "China is threatening to implement measures to restrict the export of AI chips to the US. This follows questioning of Nvidia's Jensen Huang by Congress regarding chip smuggling into China.",
-     "why_it_matters": "Trade restrictions on advanced technology like AI chips can significantly impact global technology supply chains and corporate earnings.",
-     "how_it_spreads": "Geopolitical tensions around technology exports can cause uncertainty in global markets. This uncertainty may lead to shifts in investor sentiment across different stock exchanges.",
-     "india_effect": "This could affect Indian IT sector stocks, as global tech demand and supply chain stability are key drivers for their revenue.",
-     "place": "China",
-     "affected": [
-      "US",
-      "China"
-     ],
-     "sectors": [
-      "IT"
-     ],
-     "impact": 3,
-     "severity": "watch",
-     "is_new": true,
-     "region": "China",
-     "lon": 108,
-     "lat": 34,
-     "links": []
-    },
-    {
-     "sources": [
+       "source": "Mint",
+       "title": "Nifty Bank plunges 1,000 points in its biggest 1-day fall in a month; PSU banks lead losses. What triggered the crash?",
+       "link": "https://www.livemint.com/market/stock-market-news/nifty-bank-plunges-1-000-points-in-its-biggest-1-day-fall-in-a-month-psu-banks-lead-losses-what-triggered-the-crash-11797855187102.html",
+       "blurb": "Banking shares fell sharply on Monday, with the Nifty Bank down 1.57% to 62,906, its steepest daily drop in a month. Investor concerns followed reports of a proposed increase in foreign investment limits for state-owned banks and a cybersecurity breach disclosed by Bank of Maharashtra."
+      },
       {
        "source": "BusinessLine Markets",
        "title": "PSU banks sink 4% as markets fall",
@@ -58,52 +33,23 @@
       }
      ],
      "topic": "companies",
-     "headline": "PSU banks sink 4% as markets fall.",
-     "summary": "Public Sector Undertaking (PSU) banks dropped by 4% as the broader market declined.",
-     "why_it_matters": "This specific drop in PSU banks indicates a targeted weakness within a key segment of the Indian financial sector.",
-     "how_it_spreads": "The decline in PSU bank stocks can cause investors to reassess the overall health of the banking sector. This reassessment may lead to broader selling pressure across related financial stocks.",
-     "india_effect": "This directly affects the Indian banking sector, pushing prices down due to the significant drop observed in PSU banks.",
+     "headline": "Nifty Bank plunges 1,000 points; PSU banks lead losses.",
+     "summary": "Banking shares fell sharply on Monday, with the Nifty Bank down 1.57%. This decline was accompanied by PSU banks sinking 4%.",
+     "why_it_matters": "Markets pay attention to banking sector movements because banks are crucial to the overall financial health of the economy.",
+     "how_it_spreads": "Investor concerns regarding proposed foreign investment limits for state-owned banks and a disclosed cybersecurity breach may cause selling pressure across the banking sector. This selling pressure could lead to broader market declines.",
+     "india_effect": "The sharp fall in Indian sector Government banks by 4.30% directly impacts the banking sector, which could push prices lower for related stocks.",
      "place": "India",
      "affected": [
       "India",
-      "Hong Kong"
+      "US"
      ],
      "sectors": [
-      "Government banks"
+      "Government banks",
+      "Financial services"
      ],
      "impact": 3,
      "severity": "none",
      "is_new": false,
-     "region": "India",
-     "lon": 78,
-     "lat": 22,
-     "links": []
-    },
-    {
-     "sources": [
-      {
-       "source": "BusinessLine Economy",
-       "title": "India\u2019s core infrastructure sector growth rises 4.5% in November",
-       "link": "https://www.thehindubusinessline.com/economy/core-infrastructure-sectors-growth-up-45-in-nov/article71841237.ece",
-       "blurb": "The slowdown was primarily driven by contractions in fertilizer, cement, and natural gas production"
-      }
-     ],
-     "topic": "companies",
-     "headline": "India's core infrastructure sector growth rises 4.5% in November.",
-     "summary": "The core infrastructure sector in India grew by 4.5% in November. This growth occurred despite contractions in fertilizer, cement, and natural gas production.",
-     "why_it_matters": "This data indicates strength in a key part of the Indian economy, which influences investor sentiment towards related industries.",
-     "how_it_spreads": "Strong growth in infrastructure suggests increased demand for materials and services. This increased demand could lead to higher revenues for companies operating in this sector.",
-     "india_effect": "This growth could push prices in the Metals sector upwards, as infrastructure development requires significant raw materials.",
-     "place": "India",
-     "affected": [
-      "India"
-     ],
-     "sectors": [
-      "Metals"
-     ],
-     "impact": 3,
-     "severity": "none",
-     "is_new": true,
      "region": "India",
      "lon": 78,
      "lat": 22,
@@ -120,14 +66,14 @@
      ],
      "topic": "politics and conflict",
      "headline": "Iran's military seized oil wealth to fund its war machine.",
-     "summary": "Iran's military has taken control of the country's oil wealth to finance its military operations. This action is described as a result of years of public spending.",
-     "why_it_matters": "The control of oil wealth by the military could impact global energy supplies and geopolitical stability.",
-     "how_it_spreads": "This event could affect global oil prices, which in turn influences the cost of energy worldwide. Changes in oil prices can then affect the operational costs of businesses globally.",
-     "india_effect": "The fall in Brent oil by 1.64% suggests that oil costs are decreasing, which could push prices in India downwards slightly due to lower import costs.",
+     "summary": "Iran's military has taken control of the country's oil wealth to finance its military operations. This analysis suggests that generals have built up an arsenal through years of public spending, which has impacted ordinary Iranians.",
+     "why_it_matters": "The control of oil wealth in a major producer like Iran can affect global energy supplies and commodity prices.",
+     "how_it_spreads": "Changes in oil supply or perceived stability in the region could influence global oil prices. This, in turn, affects the cost of crude oil worldwide. Higher or lower oil prices then impact the cost of production for various industries.",
+     "india_effect": "Brent oil fell 1.87% on Monday, which suggests that the impact on India's oil costs may be small as the price has already moved downwards. This could slightly ease input costs for Indian businesses.",
      "place": "Iran",
      "affected": [
       "China",
-      "Japan"
+      "Europe"
      ],
      "sectors": [],
      "impact": 2,
@@ -155,10 +101,10 @@
      ],
      "topic": "companies",
      "headline": "Anthropic shares volatile ahead of Nasdaq 100 inclusion.",
-     "summary": "Anthropic shares fell 2% in premarket trading as the company prepares to join the Nasdaq 100. Despite this dip, the stock remains up 87% from its Initial Public Offering (IPO) price.",
-     "why_it_matters": "The expected inclusion in the Nasdaq 100 suggests the company may attract substantial passive investment, which influences stock valuations.",
-     "how_it_spreads": "The anticipation of passive investment flowing into the Nasdaq 100 could influence the broader technology sector. This sentiment may then affect the valuations of related technology stocks globally.",
-     "india_effect": "This news may have a small effect on Indian markets because the direct link to Indian companies is not specified.",
+     "summary": "Anthropic shares fell 2% in premarket trading before the company is expected to be included in the Nasdaq 100. The stock remains up 87% from its Initial Public Offering (IPO) price.",
+     "why_it_matters": "Inclusion in a major index like the Nasdaq 100 can attract large amounts of passive investment, which can influence stock prices.",
+     "how_it_spreads": "The expected inclusion in the Nasdaq 100 could lead to increased demand for Anthropic shares. This increased demand may cause the stock price to rise further. The subsequent movement in this stock could affect broader technology sector sentiment.",
+     "india_effect": "The effect on Indian markets is likely to be small because the news is specific to a single US technology stock. However, strong performance in US tech stocks could generally influence foreign investor sentiment.",
      "place": "United States",
      "affected": [
       "US",
@@ -178,6 +124,35 @@
     {
      "sources": [
       {
+       "source": "CNBC",
+       "title": "Trader who made $300 million timing March low makes new bullish S&P 500 bet",
+       "link": "https://www.cnbc.com/2026/12/21/trader-who-made-300-million-timing-march-low-makes-sp-500-rally-bet.html",
+       "blurb": "A trader who made $300 million timing the stock-market low in March is now sizing up another monster trade for a potential billion-dollar payoff."
+      }
+     ],
+     "topic": "companies",
+     "headline": "Trader bets on S&P 500 after big March profit.",
+     "summary": "A trader who earned $300 million by timing the low in March is now considering a large new investment in the S&P 500.",
+     "why_it_matters": "This indicates that some large investors are feeling confident about the future direction of the S&P 500.",
+     "how_it_spreads": "Increased confidence from large traders can lead to more buying activity in the S&P 500. This buying pressure can cause the index to rise further.",
+     "india_effect": "This news may have a small effect on Indian markets as it relates to US market sentiment.",
+     "place": "United States",
+     "affected": [
+      "US",
+      "Europe"
+     ],
+     "sectors": [],
+     "impact": 2,
+     "severity": "none",
+     "is_new": true,
+     "region": "United States",
+     "lon": -98,
+     "lat": 39,
+     "links": []
+    },
+    {
+     "sources": [
+      {
        "source": "NYT World",
        "title": "India\u2019s New Rules Led Meta to Remove 5.4 Million Social Media Posts",
        "link": "https://www.nytimes.com/2026/12/21/world/asia/india-social-media-censorship.html",
@@ -186,10 +161,10 @@
      ],
      "topic": "companies",
      "headline": "India's new rules caused Meta to remove 5.4 million posts.",
-     "summary": "New rules implemented in India led to Meta removing 5.4 million social media posts this year. This action has prompted protests, lawsuits, and widespread complaints online.",
-     "why_it_matters": "Market participants watch regulatory changes in major economies as they can signal shifts in operational risk and consumer behavior for global technology firms.",
-     "how_it_spreads": "Regulatory actions in India could affect the operational environment for large technology companies. This could influence investor sentiment towards the technology sector globally. This sentiment shift may then impact the stock prices of these firms.",
-     "india_effect": "This news may have a small effect on Indian markets because the impact is specific to social media content moderation rather than broader economic policy.",
+     "summary": "New rules implemented in India have led to a significant increase in blocked social media posts on platforms like Meta. This situation has resulted in online protests, lawsuits, and numerous complaints.",
+     "why_it_matters": "Markets pay attention to regulatory changes in large economies because they signal potential shifts in how businesses operate and generate revenue in that region.",
+     "how_it_spreads": "Regulatory actions affecting large tech platforms could impact the operational costs and user engagement of these companies. This could potentially affect the stock valuations of companies heavily reliant on digital advertising or user data.",
+     "india_effect": "The effect on Indian markets could be small because the news relates to social media content moderation rather than broader economic indicators like oil costs or foreign investment flows.",
      "place": "India",
      "affected": [
       "Hong Kong"
@@ -203,6 +178,36 @@
      "region": "India",
      "lon": 78,
      "lat": 22,
+     "links": []
+    },
+    {
+     "sources": [
+      {
+       "source": "BBC Business",
+       "title": "China vows measures against US laws to restrict AI chip exports",
+       "link": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
+       "blurb": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China."
+      }
+     ],
+     "topic": "companies",
+     "headline": "China vows measures against US laws to restrict AI chip exports.",
+     "summary": "China is planning to implement measures to restrict AI chip exports, following questioning of Nvidia's Jensen Huang by Congress regarding chip smuggling into China.",
+     "why_it_matters": "This news is important because it signals a potential escalation in technology trade tensions between China and the US.",
+     "how_it_spreads": "Increased trade restrictions could lead to uncertainty in the global technology supply chain. This uncertainty may cause investors to adjust their risk assessments across various markets.",
+     "india_effect": "The effect on India's IT sector could be small because the news is focused on US-China technology disputes, which may not directly impact Indian tech exports.",
+     "place": "China",
+     "affected": [
+      "Hong Kong"
+     ],
+     "sectors": [
+      "IT"
+     ],
+     "impact": 2,
+     "severity": "watch",
+     "is_new": true,
+     "region": "China",
+     "lon": 108,
+     "lat": 34,
      "links": []
     },
     {
@@ -228,10 +233,10 @@
      ],
      "topic": "politics and conflict",
      "headline": "Ukraine strikes Crimean bridge, halting rail traffic.",
-     "summary": "Ukraine has launched new strikes on a key Crimean bridge, which is the only structure connecting Russia to the occupied Crimean Peninsula. This has led to the suspension of services across the bridge as officials inspect the damage.",
+     "summary": "Ukraine has launched new strikes on a key Crimean bridge, destroying the structure that connects Russia to the occupied Crimean Peninsula. This has caused services across the bridge to be suspended as officials inspect the damage.",
      "why_it_matters": "The destruction of critical infrastructure like this bridge affects regional logistics and trade routes.",
-     "how_it_spreads": "The disruption of major transport links could affect the flow of goods and services in the region. This instability may influence investor sentiment in related geopolitical areas. This sentiment could then affect broader market confidence.",
-     "india_effect": "The effect on India is likely to be small because the news relates to a specific regional conflict and infrastructure damage far from India's primary trade routes.",
+     "how_it_spreads": "Damage to major transport links can disrupt supply chains in the region. This disruption may affect the movement of goods and energy across the strait. Consequently, this could influence commodity prices.",
+     "india_effect": "The effect on India is likely to be small because the news relates to a specific regional conflict and not global trade flows that directly impact Indian imports or exports.",
      "place": "Ukraine",
      "affected": [
       "Europe"
@@ -249,24 +254,24 @@
      "sources": [
       {
        "source": "BusinessLine Economy",
-       "title": "Gujarat launches Semiconductor Policy 2.0 as exports touch \u20b949,000 cr",
-       "link": "https://www.thehindubusinessline.com/economy/policy/gujarat-launches-semiconductor-policy-20-as-exports-touch-49000-cr/article71840903.ece",
-       "blurb": "Gujarat unveils Viksit Gujarat Semiconductor Policy 2.0, offering land, capex incentives to attract investment, expand wafer fabs, boost exports"
+       "title": "Farmers seek full disclosure of India-US trade deal, threaten protests",
+       "link": "https://www.thehindubusinessline.com/economy/farmers-seek-full-disclosure-of-india-us-trade-deal-threaten-protests/article71841741.ece",
+       "blurb": "BKU argues that Indian farmers will be destroyed if made to compete with heavily subsidised US farm imports; plans nationwide campaign"
       }
      ],
-     "topic": "companies",
-     "headline": "Gujarat launches Semiconductor Policy 2.0 to boost exports.",
-     "summary": "Gujarat has unveiled its Viksit Gujarat Semiconductor Policy 2.0, which offers incentives like land and capital expenditure support to attract investment and expand wafer fabrication plants.",
-     "why_it_matters": "This policy aims to boost exports, which indicates a focus on industrial growth and manufacturing capabilities in the region.",
-     "how_it_spreads": "Increased investment in semiconductor manufacturing could lead to higher corporate earnings for involved companies. This improved outlook may lead to increased investor confidence in the relevant sectors.",
-     "india_effect": "This news could positively affect the IT and Metals sectors by boosting industrial activity and investment flow into manufacturing.",
+     "topic": "politics and conflict",
+     "headline": "Farmers demand trade deal details, threaten protests.",
+     "summary": "Farmers are asking for complete information regarding the India-US trade deal. They are concerned that Indian farmers might be harmed by competing with heavily subsidized farm imports from the US.",
+     "why_it_matters": "This matters because the trade deal could affect the agricultural sector's competitiveness. The threat of protests suggests potential domestic instability.",
+     "how_it_spreads": "Concerns over subsidized imports could lead to negative sentiment about trade agreements. This sentiment may cause investors to reassess risks associated with agricultural exports.",
+     "india_effect": "This could push prices in the agricultural sector downwards due to fears of increased competition from US imports.",
      "place": "India",
      "affected": [
       "India"
      ],
      "sectors": [
-      "IT",
-      "Metals"
+      "Pharma",
+      "Consumer goods"
      ],
      "impact": 2,
      "severity": "none",
@@ -284,58 +289,89 @@
     "https://www.nytimes.com/2026/12/20/world/europe/crimea-kerch-bridge-ukraine-russia.html": "watch",
     "https://www.nytimes.com/2026/12/20/world/middleeast/lebanon-hezbollah-beirut-protests.html": "watch",
     "https://www.nytimes.com/2026/12/20/world/middleeast/eisenkot-violent-protests-netanyahu.html": "watch",
-    "https://www.nytimes.com/2026/12/19/world/middleeast/israel-protest-netanyahu-eisenkot.html": "watch",
     "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss": "watch",
     "https://www.nytimes.com/2026/12/21/world/middleeast/iran-war-military-budget-oil.html": "major",
     "https://www.nytimes.com/2026/12/21/world/europe/dzhamaldin-pashaev-russia-iran-war-weapons.html": "major",
     "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html": "market",
+    "https://www.ft.com/content/3c932902-fe96-4f42-ae8c-053b21b58246?syn-25a6b1a6=1": "market",
     "https://www.ft.com/content/7c31aa7f-32fc-499b-b81a-7deeeb57137e?syn-25a6b1a6=1": "market",
-    "https://www.ft.com/content/b9e19205-455f-46e2-9b2f-cba288cb5e85?syn-25a6b1a6=1": "market",
-    "https://www.ft.com/content/621d9e30-1398-4878-bb28-896f7359279a?syn-25a6b1a6=1": "market",
+    "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html": "market",
+    "https://www.cnbc.com/2026/12/21/openai-launches-voyager-program-select-companies-researchers.html": "market",
+    "https://www.ft.com/content/eca8131b-dd44-40d0-ab55-0aacf6393432?syn-25a6b1a6=1": "market",
     "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss": "watch",
     "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss": "watch",
     "https://www.ft.com/content/3c9b4a31-4674-4016-bf16-2ef7fc9cd4bd?syn-25a6b1a6=1": "watch",
     "https://www.cnbc.com/2026/12/21/us-iran-war-trump-hormuz-rubio.html": "major",
+    "https://www.ft.com/content/b9e19205-455f-46e2-9b2f-cba288cb5e85?syn-25a6b1a6=1": "market",
     "https://www.ft.com/content/0f6086bf-9eaf-485a-9f51-38ca17e00553?syn-25a6b1a6=1": "market",
+    "https://asia.nikkei.com/business/business-deals/sony-abandons-offer-for-lens-maker-tamron-in-strategy-rethink": "market",
+    "https://asia.nikkei.com/business/softbank/sb-energy-offers-ohio-neighbors-payments-for-silence-on-giant-data-center": "market",
+    "https://asia.nikkei.com/business/transportation/shanghai-ride-hailing-clampdown-puts-gig-economy-in-spotlight": "market",
+    "https://asia.nikkei.com/business/transportation/vietnam-s-16bn-airport-s-opening-faces-delay-until-october-2027": "market",
+    "https://asia.nikkei.com/business/materials/canadian-miner-barrick-declares-force-majeure-at-reko-diq-mine-in-pakistan": "market",
+    "https://asia.nikkei.com/business/biotechnology/japan-state-funded-body-seeks-civil-rehabilitation-of-biotech-firm-chitose2": "market",
+    "https://asia.nikkei.com/politics/international-relations/japan-china-tensions/chinese-chip-players-seek-japan-expansion-despite-risks-on-both-sides": "market",
+    "https://asia.nikkei.com/business/automobiles/electric-vehicles/vietnam-s-kim-long-taps-byd-technology-in-new-battery-plant": "market",
+    "https://asia.nikkei.com/politics/philippines-marcos-picks-sotto-as-vice-president-after-duterte-ouster": "market",
+    "https://asia.nikkei.com/business/markets/property/japan-s-marubeni-to-launch-real-estate-fund-in-india": "market",
+    "https://asia.nikkei.com/business/business-deals/china-s-innovent-biologics-to-acquire-bayer-linked-domestic-biotech-firm": "market",
+    "https://asia.nikkei.com/business/health-care/india-s-healthcare-investment-boom-faces-profitability-test": "market",
+    "https://asia.nikkei.com/economy/demography/schools-become-senior-homes-as-taiwan-singapore-adapt-to-low-birth-rates": "market",
+    "https://asia.nikkei.com/business/markets/trading-asia/japan-s-yen-interventions-make-mrs.-watanabe-an-unlikely-winner": "market",
+    "https://www.livemint.com/market/stock-market-news/sudarshan-chemical-shares-in-focus-as-board-considers-bonus-issue-shares-rebound-over-50-from-march-lows-11797865503422.html": "market",
     "https://www.livemint.com/market/nvidia-gpu-rental-rates-fall-7-4-in-december-blackwell-prices-could-decline-another-48-in-2027-says-jefferies-11797863613769.html": "market",
     "https://www.livemint.com/market/stock-market-news/anthropic-shares-turn-volatile-ahead-of-nasdaq-100-inclusion-fall-2-in-premarket-but-remain-up-87-from-ipo-11797860108556.html": "market",
-    "https://www.livemint.com/market/stock-market-news/nifty-bank-plunges-1-000-points-in-its-biggest-1-day-fall-in-a-month-psu-banks-lead-losses-what-triggered-the-crash-11797855187102.html": "market",
     "https://www.livemint.com/market/stock-market-news/nifty-prediction-for-tomorrow-can-index-crash-to-25000-experts-warn-of-deeper-correction-if-this-level-breaks-11797851122523.html": "market",
-    "https://www.livemint.com/market/stock-market-news/narayana-hrudayalaya-share-price-tanks-13-top-level-exit-time-to-buy-the-dip-or-stay-away-check-key-levels-11797848306386.html": "market",
-    "https://www.livemint.com/market/stock-market-news/nse-sme-stock-with-1-10-stock-split-history-jumps-5-despite-weak-trends-on-dalal-street-do-you-own-11797848629435.html": "market",
+    "https://www.ft.com/content/621d9e30-1398-4878-bb28-896f7359279a?syn-25a6b1a6=1": "watch",
+    "https://www.aljazeera.com/news/2026/12/21/russia-rejects-links-to-serbia-blast-as-eu-investigators-launch-probe?traffic_source=rss": "watch",
     "https://www.aljazeera.com/news/2026/12/21/killing-of-pakistani-man-by-india-border-forces-deepens-diplomatic-tensions?traffic_source=rss": "watch",
+    "https://www.aljazeera.com/news/2026/12/21/serbia-seeks-probe-into-blasts-why-is-russia-being-blamed?traffic_source=rss": "watch",
     "https://www.aljazeera.com/news/2026/12/21/israel-no-longer-gets-a-blank-cheque-eisenkot-to-meet-trump-in-florida?traffic_source=rss": "watch",
+    "https://www.aljazeera.com/news/2026/12/21/north-koreas-growing-nuclear-and-missile-arsenal-visualised?traffic_source=rss": "watch",
     "https://www.aljazeera.com/features/2026/12/21/thousands-rally-one-killed-hezbollah-protests-in-lebanon-raise-alarm?traffic_source=rss": "watch",
     "https://www.aljazeera.com/news/2026/12/21/frances-macron-to-visit-peacekeepers-as-tension-rises-in-lebanon?traffic_source=rss": "watch",
+    "https://www.aljazeera.com/news/2026/12/21/how-and-why-is-ukraine-striking-the-kerch-bridge-again?traffic_source=rss": "watch",
     "https://asia.nikkei.com/politics/anwar-s-key-ally-bn-pulls-out-of-malaysia-s-ruling-coalition": "watch",
-    "https://asia.nikkei.com/business/materials/canadian-miner-barrick-declares-force-majeure-at-reko-diq-mine-in-pakistan": "watch",
-    "https://www.aljazeera.com/news/2026/12/21/north-koreas-growing-nuclear-and-missile-arsenal-visualised?traffic_source=rss": "major",
-    "https://www.aljazeera.com/news/2026/12/21/how-and-why-is-ukraine-striking-the-kerch-bridge-again?traffic_source=rss": "major",
+    "https://www.livemint.com/market/stock-market-news/nifty-bank-plunges-1-000-points-in-its-biggest-1-day-fall-in-a-month-psu-banks-lead-losses-what-triggered-the-crash-11797855187102.html": "major",
+    "https://www.livemint.com/market/stock-market-news/iifl-finance-share-price-crashes-13-to-6-month-low-on-rs-9292-crore-tax-penalty-threat-key-levels-to-watch-11797844701053.html": "market",
+    "https://www.thehindubusinessline.com/markets/psu-banks-sink-4-as-markets-fall/article71841038.ece": "market",
+    "https://www.thehindubusinessline.com/markets/rbi-tightens-rules-for-government-securities-trading-mandates-t1-settlement/article71841896.ece": "market",
+    "https://www.thehindubusinessline.com/markets/significant-fpi-inflows-into-bonds-hinges-on-bloomberg-index-inclusion/article71841944.ece": "market",
     "https://www.livemint.com/companies/corporate-law-amendment-bill-2026-buybacks-csr-audit-rules-11797829780718.html": "market",
     "https://www.livemint.com/companies/news/puncture-guard-tyres-and-more-jk-tyre-plans-6-000-crore-investment-aims-to-expand-manufacturing-capacity-by-25-11797836843124.html": "market",
-    "https://www.livemint.com/companies/news/tata-motors-vs-foxconn-madras-hc-blocks-model-a-suvs-manufacture-sale-and-advertising-heres-why-11797836888467.html": "market",
-    "https://www.livemint.com/companies/news/pc-jeweller-s-rs-750-crore-bet-what-is-its-expansion-plan-as-it-releases-first-tranche-of-rs-400-crore-11797829320160.html": "market",
-    "https://www.thehindubusinessline.com/markets/rbi-tightens-rules-for-government-securities-trading-mandates-t1-settlement/article71841896.ece": "market",
-    "https://www.thehindubusinessline.com/markets/clsa-executes-first-single-stock-futures-trade-on-nseix-begins-gift-city-operations/article71841444.ece": "market",
-    "https://www.thehindubusinessline.com/money-and-banking/bajaj-amc-joins-ondc-to-widen-fund-reach/article71840959.ece": "market",
+    "https://www.livemint.com/companies/news/anil-agarwal-unveils-vedanta-s-1-lakh-cr-investment-plan-in-bihar-manufacturing-hub-mineral-exploration-and-ipl-team-11797856884832.html": "market",
+    "https://www.livemint.com/companies/news/pc-jeweller-approves-750-cr-investment-in-new-lightweight-gold-lab-grown-diamond-business-inside-the-expansion-plan-11797858394940.html": "market",
     "https://www.thehindubusinessline.com/markets/carlsberg-india-ipo-draws-over-55x-bids-so-far-ujin-pharma-appl-containers-hotel-polo-also-close-today/article71840747.ece": "market",
-    "https://www.thehindubusinessline.com/markets/psu-banks-sink-4-as-markets-fall/article71841038.ece": "market",
     "https://www.thehindubusinessline.com/markets/carlsberg-ipo-day-3-subscription-status-live-news-updates/article71837805.ece": "market",
+    "https://www.livemint.com/companies/news/jetsynthesys-listing-24-months-expects-revenue-to-double-in-fy27-11797584816252.html": "market",
+    "https://www.thehindubusinessline.com/markets/gic-backed-bandhan-financial-services-explores-2027-ipo-after-shelving-stake-sale/article71842048.ece": "market",
+    "https://www.thehindubusinessline.com/markets/commodities/ongc-targets-fy28-commercial-gas-production-from-kankpul-1-discovery-in-bengal/article71841213.ece": "market",
+    "https://www.thehindubusinessline.com/markets/commodities/omc-profitability-set-to-rebound-to-17-21-a-barrel-next-fiscal-says-crisil/article71840909.ece": "market",
     "https://www.thehindubusinessline.com/money-and-banking/shriram-finance-enters-sensex-club/article71840970.ece": "market",
-    "https://www.thehindubusinessline.com/markets/capri-global-raises-3500-crore-via-qip/article71840919.ece": "market",
-    "https://www.thehindubusinessline.com/money-and-banking/inflows-into-mf-schemes-dip-37-in-jan-nov/article71840500.ece": "market",
-    "https://www.thehindubusinessline.com/economy/farmers-seek-full-disclosure-of-india-us-trade-deal-threaten-protests/article71841741.ece": "watch",
-    "https://www.livemint.com/market/stock-market-news/iifl-finance-share-price-crashes-13-to-6-month-low-on-rs-9292-crore-tax-penalty-threat-key-levels-to-watch-11797844701053.html": "major",
+    "https://www.livemint.com/market/stock-market-news/nse-sme-stock-with-1-10-stock-split-history-jumps-5-despite-weak-trends-on-dalal-street-do-you-own-11797848629435.html": "market",
+    "https://www.livemint.com/market/stock-market-news/us-markets-today-anthropic-share-price-up-87-against-ipo-price-will-rally-continue-in-ai-stock-forecast-2027-11797843220481.html": "market",
+    "https://www.livemint.com/market/stock-market-news/narayana-hrudayalaya-share-price-tanks-13-top-level-exit-time-to-buy-the-dip-or-stay-away-check-key-levels-11797848306386.html": "market",
+    "https://www.livemint.com/market/stock-market-news/indian-bank-is-the-best-all-round-psu-lender-says-expert-how-it-compares-with-sbi-and-bank-of-maharashtra-11797844862140.html": "market",
+    "https://www.livemint.com/market/stock-market-news/hdfc-bank-nestle-india-godawari-power-rentomojo-and-more-nirmal-bang-shares-new-year-2027-picks-check-targets-11797844159678.html": "market",
+    "https://www.thehindubusinessline.com/markets/brokers-call-syrma-sgs-technology-buy/article71841030.ece": "market",
+    "https://www.thehindubusinessline.com/markets/brokers-call-tata-capital-neutral/article71841193.ece": "market",
+    "https://www.thehindubusinessline.com/money-and-banking/bajaj-amc-joins-ondc-to-widen-fund-reach/article71840959.ece": "market",
+    "https://www.livemint.com/market/commodities/gold-price-prediction-yellow-metal-continues-its-weak-trend-can-it-fall-below-1-21-000-per-10-gm-forecast-by-expert-11797842172572.html": "market",
+    "https://www.livemint.com/companies/spicejet-employees-protest-alpa-dgca-grounded-flights-dues-11797857711762.html": "market",
+    "https://www.livemint.com/companies/news/our-aspiration-to-rebuild-spicejet-amid-operational-and-financial-woes-acquisition-offer-sparks-hope-among-employees-11797842890865.html": "market",
+    "https://www.livemint.com/companies/news/two-big-foreign-funds-sell-adani-enterprises-shares-worth-6-703-crore-11797863340384.html": "watch",
+    "https://www.livemint.com/companies/news/tata-motors-vs-foxconn-madras-hc-blocks-model-a-suvs-manufacture-sale-and-advertising-heres-why-11797836888467.html": "watch",
     "https://www.thehindubusinessline.com/markets/commodities/refinery-attacks-force-russia-to-cut-oil-output-to-23-year-low/article71841140.ece": "major",
+    "https://www.thehindubusinessline.com/economy/loan-write-offs-by-public-banks-fall-39-in-four-years/article71841766.ece": "market",
+    "https://www.thehindubusinessline.com/economy/three-trade-deals-open-up-markets-worth-over-1-trillion-in-labour-intensive-sectors-goyal/article71841873.ece": "market",
+    "https://www.thehindubusinessline.com/economy/farmers-seek-full-disclosure-of-india-us-trade-deal-threaten-protests/article71841741.ece": "market",
+    "https://www.thehindubusinessline.com/economy/agri-business/shree-renuka-sugars-faces-ransomware-attack-assesses-situation/article71841232.ece": "market",
     "https://www.thehindubusinessline.com/economy/agri-business/crystal-crop-completes-acquisition-of-fmc-india/article71841042.ece": "market",
     "https://www.thehindubusinessline.com/economy/government-seeks-approval-from-parliament-for-fresh-cash-outgo-of-over-110-lakh-crore/article71840589.ece": "market",
     "https://www.thehindubusinessline.com/economy/core-infrastructure-sectors-growth-up-45-in-nov/article71841237.ece": "market",
     "https://www.thehindubusinessline.com/economy/logistics/chennai-port-authority-plans-430-crore-project-to-widen-jawahar-dock-entrance/article71840835.ece": "market",
     "https://www.thehindubusinessline.com/info-tech/gujarat-launches-semiconductor-policy-20-to-build-end-to-end-chip-manufacturing-ecosystem/article71840635.ece": "market",
     "https://www.thehindubusinessline.com/economy/agri-business/us-soy-oil-access-may-intensify-competition-for-domestic-refiners-says-sea/article71840586.ece": "market",
-    "https://www.thehindubusinessline.com/economy/finance-minister-introduces-gst-bills-in-lok-sabha/article71840504.ece": "market",
-    "https://www.thehindubusinessline.com/economy/policy/gujarat-launches-semiconductor-policy-20-as-exports-touch-49000-cr/article71840903.ece": "market",
-    "https://www.thehindubusinessline.com/economy/logistics/adani-group-stops-short-of-denying-reports-of-airline-venture-with-indigo-co-founder-rakesh-gangwal/article71840866.ece": "market",
     "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221_1~3342f1c4a1.en.html": "market",
     "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221~54ea4b183b.en.html": "market",
     "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261221~52c73f342b.en.pdf": "market",
@@ -353,7 +389,7 @@
  "examples": {
   "shares-and-indices": {
    "day": "2026-12-21",
-   "text": "The Nifty 50 fell 0.65%, while the Bank Nifty fell 1.57%. This shows how the price of the broader index (Nifty 50) is influenced by the performance of specific, large segments like the banking stocks (Bank Nifty)."
+   "text": "The Nifty 50 fell 0.65% on Monday, which shows how the collective movement of many stocks results in a single index number. The Bank Nifty fell 1.57% on Monday, demonstrating that the performance of a specific group of stocks heavily influences the overall index movement."
   }
  },
  "featured": {
