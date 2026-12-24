@@ -1,22 +1,120 @@
 {
  "alerted": [],
  "brief": {
-  "day": "2026-12-23",
-  "time": "23:04",
+  "day": "2026-12-24",
+  "time": "13:27",
   "content": {
-   "overview": "The STOXX 600 rose 1.54% on Wednesday, while the S&P 500 fell 0.14% on Wednesday. Brent oil fell 5.59% on Wednesday, which could reduce input costs for Indian businesses. US consumer prices rose 3.8% year-over-year, and U.S. retail sales grew 5.7% from last year. The Nifty 50 fell 0.14% on Wednesday.",
-   "whats_new": "The rupee weakened 0.50% to 92.83 per US dollar on Wednesday, whereas earlier today, the Sensex and Nifty 50 closed marginally higher.",
+   "overview": "Global markets saw mixed movement on Wednesday, with the S&P 500 rising 0.82% and the STOXX 600 rising 1.00%. On Thursday, the Shanghai Composite rose 0.14% and the Nikkei 225 rose 0.70%. In contrast, the Nifty 50 fell 0.76% on Thursday, an ordinary move.",
+   "whats_new": "",
    "india": {
-    "summary": "The fall in Brent oil by 5.59% could reduce input costs for Indian businesses, which may push prices higher. The rupee weakened by 0.50% to 92.83 per US dollar, which could put slight pressure on import-dependent sectors. Indian sector Government banks rose 0.92% on Wednesday.",
+    "summary": "The Nifty 50's decline of 0.76% could exert downward pressure on the rupee, as foreign investors might react to this domestic market weakness. The fall in Brent oil prices, reflected in Brent oil falling 3.01%, may push prices in the Energy sector lower due to reduced input costs. Furthermore, securing three trade deals with the US, EU, and Canada could positively affect sectors involved in international trade.",
     "watch": [
-     "The movement in US tech stocks could affect Indian IT sector stocks, as this could push prices down if investor sentiment turns cautious.",
-     "The strength of US consumer spending could attract foreign investors into emerging markets, potentially pushing the rupee higher.",
-     "The acquisition by L&T could push the Autos sector prices up slightly due to increased industrial activity."
+     "The Nifty 50's performance: This will indicate the immediate sentiment of domestic investors.",
+     "The rupee's movement: Its reaction to the Nifty's fall will show how foreign investors are perceiving the domestic market.",
+     "The IT sector's movement: This will show how the market is pricing in the potential impact of global interest rate changes."
     ]
    },
-   "interactions": "The STOXX 600 rose 1.54% on Wednesday, while the S&P 500 fell 0.14% on Wednesday. The US has a smaller pull on the next day in India. The Hang Seng rose 0.95% on Monday, and the Nikkei 225 rose 1.58% on Monday.",
-   "lesson_example": "The Nifty 50 fell 0.14% on Wednesday, while the Bank Nifty rose 0.13% on Wednesday. This shows that even with a small overall market move, different sectors can move in opposing directions.",
+   "interactions": "The Nifty 50's decline could cause downward pressure on the rupee. The fall in Brent oil prices may push prices in the Energy sector lower. The US and China extending their trade truce may have a small effect on Indian markets.",
+   "lesson_example": "The Nifty 50 fell 0.76% on Thursday, an ordinary move. This price change reflects the market's current mood, as indicated by the benchmark index extending its losses.",
    "events": [
+    {
+     "sources": [
+      {
+       "source": "BusinessLine Markets",
+       "title": "Sensex today | Stock Market Live: Sensex drops 700 pts, Nifty slips near 25,300; Airtel, Unilever lead losers",
+       "link": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-24th-december-2026/article71849509.ece",
+       "blurb": "Sensex, Nifty, Share Prices LIVE: Benchmark indices extended losses on Thursday afternoon, led by information technology and fast-moving consumer goods (FMCG) stocks.",
+       "when": "2026-12-24T13:21+05:30"
+      },
+      {
+       "source": "BusinessLine Markets",
+       "title": "Sensex slumps over 600 points as IT, FMCG stocks drag; Nifty near 25,300",
+       "link": "https://www.thehindubusinessline.com/markets/sensex-slumps-over-600-points-as-it-fmcg-stocks-drag-nifty-near-25300/article71851997.ece",
+       "blurb": "Hindustan Unilever led the Nifty50 losers, falling 2.96 per cent to \u20b92,124.20.",
+       "when": "2026-12-24T12:56+05:30"
+      },
+      {
+       "source": "BusinessLine Markets",
+       "title": "Sensex falls 248 points, Nifty slips below 25,450 ahead of Christmas",
+       "link": "https://www.thehindubusinessline.com/markets/sensex-falls-248-points-nifty-slips-below-25450-ahead-of-christmas/article71851460.ece",
+       "blurb": "Sensex was at 82,717.77, down 247.56 points, or 0.30%; Nifty was at 25,421.20, down 104.80 points, or 0.41%",
+       "when": "2026-12-24T10:35+05:30"
+      }
+     ],
+     "topic": "economy",
+     "headline": "Sensex and Nifty fall, led by IT and FMCG stocks.",
+     "summary": "The Sensex fell 247.56 points, or 0.30%, while the Nifty slipped 104.80 points, or 0.41%, on Thursday afternoon. Benchmark indices extended their losses.",
+     "why_it_matters": "This indicates selling pressure in the market, as investors are moving out of stocks, particularly in the technology and consumer goods sectors.",
+     "how_it_spreads": "The selling in specific sectors like IT and FMCG can drag down the overall market indices. This broad selling can cause investors to re-evaluate risk across different asset classes.",
+     "india_effect": "The decline in the Nifty 50 could cause a downward pressure on the rupee, as foreign investors might react to domestic market weakness.",
+     "place": "India",
+     "affected": [
+      "India",
+      "Hong Kong"
+     ],
+     "sectors": [
+      "IT",
+      "Consumer goods"
+     ],
+     "impact": 3,
+     "severity": "none",
+     "is_new": true,
+     "region": "India",
+     "lon": 78,
+     "lat": 22,
+     "links": []
+    },
+    {
+     "sources": [
+      {
+       "source": "BBC Business",
+       "title": "US and China agree to extend trade truce by six months",
+       "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+       "blurb": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
+       "when": "2026-12-24T10:20+05:30"
+      },
+      {
+       "source": "CNBC",
+       "title": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
+       "link": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
+       "blurb": "The U.S. and China agreed to extend their trade truce through July 10, as President Donald Trump weighs legislation tightening AI chip export controls.",
+       "when": "2026-12-24T03:42+05:30"
+      },
+      {
+       "source": "FT",
+       "title": "US and China agree 6-month extension to trade truce",
+       "link": "https://www.ft.com/content/07d20f82-4e8e-45da-98a8-cd3a722f23c5?syn-25a6b1a6=1",
+       "blurb": "Treasury secretary Scott Bessent says two nations agree to move Busan Agreement expiration to July",
+       "when": "2026-12-24T10:58+05:30"
+      },
+      {
+       "source": "Nikkei Asia",
+       "title": "US and China extend trade truce by 6 months to July 10",
+       "link": "https://asia.nikkei.com/politics/international-relations/us-china-tensions/us-and-china-extend-trade-truce-by-6-months-to-july-10",
+       "blurb": "",
+       "when": ""
+      }
+     ],
+     "topic": "politics and conflict",
+     "headline": "US and China extend trade truce by six months.",
+     "summary": "The United States and China have agreed to extend their trade truce until July 10th. This extension comes while the US considers legislation to tighten controls on AI chip exports.",
+     "why_it_matters": "Trade agreements between major economies like the US and China can influence global business sentiment and commodity prices.",
+     "how_it_spreads": "An agreement on trade relations can reduce uncertainty in global markets. Reduced uncertainty may lead to more stable trading across international stock exchanges. This stability could influence investor sentiment globally.",
+     "india_effect": "The effect on Indian markets is likely to be small because the news relates to trade policy between the US and China, which is not directly tied to India's trade flows.",
+     "place": "United States",
+     "affected": [
+      "US",
+      "China"
+     ],
+     "sectors": [],
+     "impact": 2,
+     "severity": "none",
+     "is_new": true,
+     "region": "United States",
+     "lon": -98,
+     "lat": 39,
+     "links": []
+    },
     {
      "sources": [
       {
@@ -34,36 +132,28 @@
        "when": "2026-12-23T15:27+05:30"
       },
       {
-       "source": "BBC Business",
-       "title": "China and EU criticise US move to restrict AI chip exports",
-       "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-       "blurb": "Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws.",
-       "when": "2026-12-22T20:08+05:30"
-      },
-      {
        "source": "CNBC",
-       "title": "ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia",
-       "link": "https://www.cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html",
-       "blurb": "ASML is pushing back against U.S. legislation that could restrict its ability to sell and service certain chipmaking machines in China.",
-       "when": "2026-12-23T22:40+05:30"
+       "title": "Trump leaves open whether he\u2019ll sign AI chip export control bill",
+       "link": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html",
+       "blurb": "Trump said \u201cwe\u2019ll see\u201d when asked whether he would sign bipartisan legislation tightening U.S. export controls on advanced AI chips bound for China.",
+       "when": "2026-12-23T21:34+05:30"
       }
      ],
      "topic": "politics and conflict",
-     "headline": "Chip export bills spark trade reordering and retaliation risks.",
-     "summary": "Congressional approval of AI chip controls has caused global semiconductor stocks to slide. China and the EU have criticized this US move.",
-     "why_it_matters": "These restrictions on chip sales could significantly alter global trade patterns and lead to countermeasures from other nations.",
-     "how_it_spreads": "The US legislation restricts the sale of certain chips, which could impact the global supply chain for semiconductors. This uncertainty may cause investors to adjust their valuations of companies involved in chip production and sales. This could lead to shifts in stock prices across related markets.",
-     "india_effect": "The impact on India could be small because the news relates to specific US-China trade tensions regarding advanced chips, which may not directly affect Indian manufacturing or demand in the short term.",
+     "headline": "Chip export bills could reorder trade and risk retaliation.",
+     "summary": "Congressional approval of AI chip controls caused global semiconductor stocks to slide. Criticism has been drawn from China and some allies regarding these controls.",
+     "why_it_matters": "These trade restrictions affect the global flow of advanced technology, which is a key driver for many international markets.",
+     "how_it_spreads": "The uncertainty around the finalization of the US chip export control bill could cause shifts in sentiment across global technology stocks. This uncertainty may influence investor positioning in related sectors.",
+     "india_effect": "The impact on Indian IT stocks could be a small effect because the news relates to specific US-China trade dynamics rather than broad demand changes.",
      "place": "United States",
      "affected": [
       "US",
-      "China",
-      "Europe"
+      "China"
      ],
      "sectors": [
       "IT"
      ],
-     "impact": 3,
+     "impact": 2,
      "severity": "watch",
      "is_new": true,
      "region": "United States",
@@ -74,36 +164,40 @@
     {
      "sources": [
       {
-       "source": "BusinessLine Markets",
-       "title": "Equities rebound on easing crude prices, snapping two-session losing streak",
-       "link": "https://www.thehindubusinessline.com/markets/equities-rebound-on-easing-crude-prices-snapping-two-session-losing-streak/article71849309.ece",
-       "blurb": "Realty, auto and PSU banks gain; IT stocks decline sharply",
-       "when": "2026-12-23T19:31+05:30"
+       "source": "NYT Business",
+       "title": "AI Is Coming for the Corporate Org Chart, and Middle Managers",
+       "link": "https://www.nytimes.com/2026/12/23/business/ai-middle-managers.html",
+       "blurb": "Chief executives are looking anew at the structure of their corporations. Middle managers, beware.",
+       "when": "2026-12-23T21:15+05:30"
+      },
+      {
+       "source": "Mint",
+       "title": "Carlsberg India IPO makes strong debut! Check gains, company financials, other details you should know post-listing",
+       "link": "https://www.livemint.com/market/carlsberg-india-shares-extend-gain-after-listing-at-a-bumper-20-premium-against-ipo-price-buy-sell-or-hold-11798092740919.html",
+       "blurb": "Carlsberg India share: With established regional positions, broad distribution and a growing premium portfolio, Carlsberg India has opportunities to expand its presence and capacity",
+       "when": "2026-12-24T12:12+05:30"
       }
      ],
      "topic": "economy",
-     "headline": "Equities rebound on easing crude prices, snapping losing streak.",
-     "summary": "Equities rebounded as crude oil prices eased, leading to gains in Realty, auto, and PSU banks, while IT stocks declined sharply.",
-     "why_it_matters": "The movement in crude oil prices affects the cost of energy, which influences company profits and overall market sentiment.",
-     "how_it_spreads": "Easing crude prices can reduce operational costs for companies, which may lead to higher expected profits. This improved outlook could cause investors to buy more stocks, pushing prices up. Conversely, the sharp decline in IT stocks suggests specific sector performance is weighing on the broader market.",
-     "india_effect": "The fall in Brent oil by 5.59% could reduce input costs for Indian businesses, which may push prices higher. The rupee weakened by 0.50% to 92.83 per US dollar, which could put slight pressure on import-dependent sectors.",
-     "place": "North Korea",
+     "headline": "AI changes corporate structure; Carlsberg India IPO debuts strongly.",
+     "summary": "News suggests Artificial Intelligence (AI) is prompting chief executives to rethink corporate structures, while the Carlsberg India IPO made a strong debut.",
+     "why_it_matters": "Changes in corporate structure due to AI could affect business operations, and a strong IPO debut indicates positive market reception for the company.",
+     "how_it_spreads": "The AI news may cause businesses to restructure, which could influence the operational outlook for various companies. The strong IPO debut suggests investor confidence in specific listed companies.",
+     "india_effect": "The AI news could affect the IT sector, as companies might need to restructure their technology-driven operations. The IPO success could boost investor sentiment towards listed companies.",
+     "place": "United States",
      "affected": [
-      "India",
-      "US"
+      "Hong Kong",
+      "India"
      ],
      "sectors": [
-      "Real estate",
-      "Autos",
-      "Government banks",
       "IT"
      ],
-     "impact": 3,
+     "impact": 2,
      "severity": "none",
      "is_new": true,
-     "region": "North Korea",
-     "lon": 127,
-     "lat": 40,
+     "region": "United States",
+     "lon": -98,
+     "lat": 39,
      "links": []
     },
     {
@@ -113,100 +207,19 @@
        "title": "Price Increases Kept Pressure on U.S. Consumers in November",
        "link": "https://www.nytimes.com/2026/12/23/business/economy/inflation-pce-interest-rates.html",
        "blurb": "The Personal Consumption Expenditures index, the Federal Reserve\u2019s preferred inflation gauge, showed a 3.8 percent increase in consumer prices from a year earlier.",
-       "when": "2026-12-23T20:49+05:30"
-      },
-      {
-       "source": "NYT Business",
-       "title": "Americans Splurged While Holiday Shopping, Despite Economic Pressures",
-       "link": "https://www.nytimes.com/2026/12/22/business/americans-splurged-holiday-shopping.html",
-       "blurb": "Mastercard said U.S. retail sales grew more than it expected during the vital holiday shopping season, up 5.7 percent from last year.",
-       "when": "2026-12-22T18:30+05:30"
+       "when": "2026-12-24T02:04+05:30"
       }
      ],
      "topic": "economy",
-     "headline": "US consumer prices rose 3.8% while retail sales grew 5.7%",
-     "summary": "The Personal Consumption Expenditures index showed a 3.8 percent increase in consumer prices year-over-year. Separately, Mastercard reported that U.S. retail sales grew 5.7 percent from last year during the holiday shopping season.",
-     "why_it_matters": "These figures give insight into the health of the US economy, which influences global financial conditions.",
-     "how_it_spreads": "Inflationary pressures, indicated by the consumer price increase, could affect central bank decisions regarding interest rates. Strong retail sales suggest consumer demand remains robust despite these pressures.",
-     "india_effect": "The strength of US consumer spending could attract foreign investors into emerging markets, potentially pushing the rupee higher.",
+     "headline": "US consumer prices rose 3.8% in November.",
+     "summary": "The Personal Consumption Expenditures index, which is the Federal Reserve\u2019s preferred inflation gauge, showed that consumer prices increased by 3.8 percent compared to a year ago.",
+     "why_it_matters": "This data point is important because it reflects the rate at which prices are changing for consumers, which influences the Federal Reserve's decisions on interest rates.",
+     "how_it_spreads": "Higher inflation readings could lead the Federal Reserve to maintain or increase interest rates. Higher interest rates can increase the cost of borrowing for businesses and consumers. This increased cost of capital may affect corporate earnings and consumer spending.",
+     "india_effect": "This could push prices in the Indian IT sector downwards, as higher global interest rates can affect the demand for services from Indian IT firms.",
      "place": "United States",
      "affected": [
       "US",
-      "India"
-     ],
-     "sectors": [],
-     "impact": 2,
-     "severity": "none",
-     "is_new": true,
-     "region": "United States",
-     "lon": -98,
-     "lat": 39,
-     "links": []
-    },
-    {
-     "sources": [
-      {
-       "source": "FT",
-       "title": "Bank of Japan to stick with quarterly rate rises for now",
-       "link": "https://www.ft.com/content/8d077fa2-434a-4299-801a-f5de8c48f4f5",
-       "blurb": "Read the BoJ\u2019s December forecast from the FT\u2019s Monetary Policy Radar team",
-       "when": "2026-12-23T20:00+05:30"
-      },
-      {
-       "source": "Nikkei Asia",
-       "title": "Japan eyes more retail government bond buyers with $6 minimum, higher rates",
-       "link": "https://asia.nikkei.com/business/markets/bonds/japan-eyes-more-retail-government-bond-buyers-with-6-minimum-higher-rates",
-       "blurb": "",
-       "when": ""
-      },
-      {
-       "source": "Nikkei Asia",
-       "title": "Japan's fiscal 2027 budget to jump a quarter to record $938bn",
-       "link": "https://asia.nikkei.com/economy/japan-s-fiscal-2027-budget-to-jump-a-quarter-to-record-938bn",
-       "blurb": "",
-       "when": ""
-      }
-     ],
-     "topic": "economy",
-     "headline": "Japan's central bank maintains current rate increase pace.",
-     "summary": "The Bank of Japan decided to continue its policy of quarterly interest rate increases. Additionally, Japan plans to increase its fiscal budget for 2027 to a record $938bn.",
-     "why_it_matters": "Central bank decisions on interest rates influence borrowing costs and economic expectations, which can affect global financial markets.",
-     "how_it_spreads": "The decision on interest rates could influence the attractiveness of Japanese assets globally. This, combined with the increased government spending, may affect investor sentiment across Asian markets. This sentiment could then influence capital flows into emerging markets.",
-     "india_effect": "The change in interest rate expectations in Japan could affect foreign investors' decisions regarding capital flows into India, potentially influencing the rupee.",
-     "place": "Japan",
-     "affected": [
-      "Hong Kong",
-      "Japan"
-     ],
-     "sectors": [],
-     "impact": 2,
-     "severity": "none",
-     "is_new": true,
-     "region": "Japan",
-     "lon": 138,
-     "lat": 36,
-     "links": []
-    },
-    {
-     "sources": [
-      {
-       "source": "Mint",
-       "title": "US Markets Today: AMD stock drops 6%, still up 113% YTD; Should you buy after multibagger return in 2026? Experts advise",
-       "link": "https://www.livemint.com/market/stock-market-news/us-markets-today-amd-stock-drops-6-still-up-113-ytd-should-you-buy-after-multibagger-return-in-2026-experts-advise-11798022107089.html",
-       "blurb": "AMD Stock Price: Stock market experts said that AMD stock price has been driven by rising demand for AI infrastructure and solid business growth. AMD shares are listed on the Nasdaq.",
-       "when": "2026-12-23T16:21+05:30"
-      }
-     ],
-     "topic": "economy",
-     "headline": "AMD stock drops 6% amid AI infrastructure demand.",
-     "summary": "AMD stock fell 6% on the Nasdaq, despite experts noting its price has been driven by rising demand for AI infrastructure and solid business growth.",
-     "why_it_matters": "Stock price movements in major technology companies can influence investor sentiment across global markets.",
-     "how_it_spreads": "A significant drop in a major tech stock like AMD could cause investors to reassess risk appetite in technology sectors globally. This reassessment may lead to broader selling pressure in related stocks.",
-     "india_effect": "The movement in US tech stocks could affect Indian IT sector stocks, potentially pushing prices down if investor sentiment turns cautious.",
-     "place": "United States",
-     "affected": [
-      "US",
-      "India"
+      "Europe"
      ],
      "sectors": [
       "IT"
@@ -222,147 +235,57 @@
     {
      "sources": [
       {
-       "source": "NYT World",
-       "title": "Russian Intelligence Troops Creep Toward a Ukrainian City in the Kremlin\u2019s Sights",
-       "link": "https://www.nytimes.com/2026/12/23/world/europe/ukraine-zaporizhzhia-russia.html",
-       "blurb": "The presence of members of Russia\u2019s military intelligence signals that Russia is turning its attention to Zaporizhzhia.",
-       "when": "2026-12-23T20:02+05:30"
-      },
-      {
-       "source": "NYT World",
-       "title": "Russia Attacks Ukraine Ahead of Christmas Truce",
-       "link": "https://www.nytimes.com/2026/12/23/world/europe/ukraine-kyiv-zaporizhzhia-russia-ceasefire.html",
-       "blurb": "The attack, which hit Kyiv and other cities, killed a number of people and knocked out electricity in the capital.",
-       "when": "2026-12-23T22:13+05:30"
-      },
-      {
-       "source": "BBC World",
-       "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
-       "link": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
-       "blurb": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
-       "when": "2026-12-23T19:07+05:30"
-      },
-      {
-       "source": "FT",
-       "title": "Russian strikes pummel Ukraine ahead of Trump\u2019s Christmas truce",
-       "link": "https://www.ft.com/content/e9095e5c-0624-4aa4-88cc-e4b207265b6f?syn-25a6b1a6=1",
-       "blurb": "Local authorities said at least 16 people killed shortly before start of two-day ceasefire on Christmas Eve",
-       "when": "2026-12-23T20:07+05:30"
-      }
-     ],
-     "topic": "politics and conflict",
-     "headline": "Russia attacks Ukraine ahead of Christmas truce.",
-     "summary": "Russian strikes hit Kyiv and other cities in Ukraine, resulting in at least 14 to 16 deaths and power outages in the capital.",
-     "why_it_matters": "Geopolitical conflicts can create uncertainty, which markets react to by adjusting risk assessments.",
-     "how_it_spreads": "Geopolitical tension could cause shifts in investor sentiment globally. This sentiment change may influence the risk appetite of investors in different markets.",
-     "india_effect": "The impact on Indian markets is likely to be small because the news is focused on a regional conflict and does not directly affect India's trade or energy.",
-     "place": "Ukraine",
-     "affected": [
-      "Europe"
-     ],
-     "sectors": [],
-     "impact": 2,
-     "severity": "watch",
-     "is_new": true,
-     "region": "Ukraine",
-     "lon": 32,
-     "lat": 49,
-     "links": []
-    },
-    {
-     "sources": [
-      {
-       "source": "NYT World",
-       "title": "India Bars Foreigners From Protests Deemed Against \u2018Interests of the State\u2019",
-       "link": "https://www.nytimes.com/2026/12/22/world/asia/india-foreigner-protests.html",
-       "blurb": "The new rules, which also cover speech, strikes and other activities, come months after youth-led protests challenged the governing party\u2019s grip on power.",
-       "when": "2026-12-22T21:18+05:30"
-      },
-      {
-       "source": "Mint",
-       "title": "Sebi bars 12 entities, orders deposit of  \u20b947.59 crore over unregistered investment advice",
-       "link": "https://www.livemint.com/market/sebi-bars-12-entities-orders-deposit-of-47-59-crore-over-unregistered-investment-advice-11798031772951.html",
-       "blurb": "The regulator received 55 complaints alleging false profit assurances and promises to recover trading losses; its probe found \u20b947.59 crore in credits across 18 bank accounts.",
-       "when": "2026-12-23T20:03+05:30"
-      },
-      {
-       "source": "Mint",
-       "title": "SEBI bans Infinite Intelligence, Infinix Infotech, Winwealth Algos and 9 others, impounds  \u20b947.59 crore",
-       "link": "https://www.livemint.com/market/sebi-bans-infinite-intelligence-infinix-infotech-winwealth-algos-and-9-others-impounds-rs-47-59-crore-11798033960587.html",
-       "blurb": "SEBI bars 12 entities and individuals over alleged unregistered stock market advice disguised as trading software and orders impounding of \u20b947.59 crore.",
-       "when": "2026-12-23T19:54+05:30"
-      },
-      {
        "source": "BusinessLine Markets",
-       "title": "SEBI chief calls for evidence-led regulation, stronger AI safeguards in financial markets",
-       "link": "https://www.thehindubusinessline.com/markets/sebi-chief-calls-for-evidence-led-regulation-stronger-ai-safeguards-in-financial-markets/article71849708.ece",
-       "blurb": "Addressing the India Finance Conference, Pandey highlighted regulatory reforms, expanding investor participation and emerging priorities for India\u2019s financial markets",
-       "when": "2026-12-23T22:25+05:30"
+       "title": "Crude oil price today: Brent futures fall after Trump announces Russia-Ukraine Christmas ceasefire",
+       "link": "https://www.thehindubusinessline.com/markets/commodities/crude-oil-price-today-brent-futures-fall-after-trump-announces-russia-ukraine-christmas-ceasefire/article71851457.ece",
+       "blurb": "Brent drops to $89.98 and WTI to $80.88, while US commercial crude inventories rise by 0.8 million barrels in the week ended December 18.",
+       "when": "2026-12-24T10:10+05:30"
       }
      ],
      "topic": "economy",
-     "headline": "SEBI bars entities over unregistered investment advice; chief calls for AI safeguards.",
-     "summary": "The regulator barred 12 entities and individuals for providing unregistered stock market advice, leading to the impoundment of \u20b947.59 crore. The SEBI chief also called for evidence-led regulation and stronger AI safeguards in financial markets.",
-     "why_it_matters": "These actions highlight regulatory scrutiny over financial advice and the evolving risks associated with technology in markets.",
-     "how_it_spreads": "Regulatory actions like this could influence investor sentiment regarding the safety of investment platforms. This sentiment may affect the willingness of investors to participate in the market. Consequently, this could impact the prices of stocks and related financial instruments.",
-     "india_effect": "This news could have a small effect on Indian markets because it is a regulatory action rather than a broad economic indicator. It primarily relates to compliance and investor protection.",
-     "place": "India",
+     "headline": "Brent futures fall after Trump announces Russia-Ukraine Christmas ceasefire.",
+     "summary": "Brent futures fell following an announcement by Trump regarding a Christmas ceasefire in Russia-Ukraine. US commercial crude inventories also increased by 0.8 million barrels for the week ending December 18.",
+     "why_it_matters": "Changes in crude oil prices directly affect the cost of energy globally, which influences production and consumer spending across markets.",
+     "how_it_spreads": "The fall in Brent oil prices reduces the cost of energy inputs for businesses. This lower input cost may put downward pressure on the prices of goods and services. This could lead to adjustments in corporate earnings expectations.",
+     "india_effect": "The fall in Brent oil prices, which is reflected in the Brent oil falling 3.01%, could push prices in the Energy sector lower due to reduced input costs.",
+     "place": "Russia",
      "affected": [
-      "India"
+      "China",
+      "Europe"
      ],
      "sectors": [
-      "Financial services"
+      "Energy"
      ],
      "impact": 2,
      "severity": "none",
      "is_new": true,
-     "region": "India",
-     "lon": 78,
-     "lat": 22,
+     "region": "Russia",
+     "lon": 38,
+     "lat": 56,
      "links": []
     },
     {
      "sources": [
       {
-       "source": "Mint Companies",
-       "title": "Hyundai Motor India's engineering arm gets 408 acres in Telangana, weeks after  \u20b98,250 crore R&D centre launch",
-       "link": "https://www.livemint.com/companies/news/hyundai-motor-indias-engineering-arm-gets-408-acres-in-telangana-weeks-after-rs-8-250-crore-r-d-centre-launch-11798044128619.html",
-       "blurb": "The combination of new land, an existing R&D setup and rising sales gives Hyundai Motor India a stronger platform as it scales operations in the country.",
-       "when": "2026-12-23T23:00+05:30"
-      },
-      {
-       "source": "Mint Companies",
-       "title": "Encompass Design India PAT jumps 83% to  \u20b99.3 crore in H1 FY27 as consumer brands drive earnings",
-       "link": "https://www.livemint.com/companies/news/encompass-design-india-pat-jumps-83-to-rs-9-3-crore-in-h1-fy27-as-consumer-brands-drive-earnings-11798040279818.html",
-       "blurb": "For Encompass Design, potential strategic partnerships, acquisitions and brand monetisation could offer additional avenues for value creation. However, the company has not indicated any specific monetisation transaction involving its existing brands.",
-       "when": "2026-12-23T22:05+05:30"
-      },
-      {
-       "source": "Mint Companies",
-       "title": "Tata to build cybersecurity platform as AI threats increase",
-       "link": "https://www.livemint.com/companies/news/tata-cybersecurity-platform-ai-jlr-cyberattack-11798042759570.html",
-       "blurb": "The plan for a Tata cybersecurity platform comes a little over a year after a cyberattack crippled production at Tata Motors PV's British unit Jaguar Land Rover.",
-       "when": "2026-12-23T22:04+05:30"
-      },
-      {
-       "source": "Mint Companies",
-       "title": "L&T to buy Mitsubishi's 49% stakes in two power equipment joint ventures for  \u20b9661.5 crore",
-       "link": "https://www.livemint.com/companies/news/lt-to-buy-mitsubishis-49-stakes-in-two-power-equipment-joint-ventures-for-661-5-crore-11798042408162.html",
-       "blurb": "Larsen & Toubro will acquire Mitsubishi's remaining 49% stakes in two power equipment joint ventures for \u20b9661.50 crore, taking full ownership of its boiler and turbine-generator businesses. The deals are expected to close by March 2027.",
-       "when": "2026-12-23T21:48+05:30"
+       "source": "Nikkei Asia",
+       "title": "India scores 3 trade deals with US, EU and Canada, but what's in store now?",
+       "link": "https://asia.nikkei.com/economy/trade/india-scores-3-trade-deals-with-us-eu-and-canada-but-what-s-in-store-now",
+       "blurb": "",
+       "when": ""
       }
      ],
      "topic": "economy",
-     "headline": "L&T to acquire Mitsubishi stakes in power equipment ventures.",
-     "summary": "Larsen & Toubro (L&T) is set to buy Mitsubishi's 49% stakes in two power equipment joint ventures for \u20b9661.5 crore. This acquisition will give L&T full ownership of its boiler and turbine-generator businesses.",
-     "why_it_matters": "This deal represents a significant expansion of L&T's operational control in the power equipment sector.",
-     "how_it_spreads": "The acquisition could boost investor confidence in L&T's strategic moves. This increased confidence may lead to positive sentiment across related industrial stocks. This sentiment could influence the broader market's perception of infrastructure plays.",
-     "india_effect": "This news could push the Autos sector prices up slightly due to increased industrial activity, as L&T is a major player in infrastructure.",
+     "headline": "India secures three trade deals with US, EU, and Canada.",
+     "summary": "India has successfully signed three trade agreements with the United States, the European Union, and Canada.",
+     "why_it_matters": "Trade deals can influence the flow of goods and capital between nations, which affects market sentiment.",
+     "how_it_spreads": "Positive trade news may lead to increased investor confidence in the Indian economy. This confidence could potentially boost the stock market indices. Higher investor confidence could also encourage foreign investment.",
+     "india_effect": "This news could push exports higher, which would positively affect sectors involved in international trade.",
      "place": "India",
      "affected": [
       "India"
      ],
      "sectors": [
+      "IT",
       "Autos"
      ],
      "impact": 2,
@@ -372,102 +295,126 @@
      "lon": 78,
      "lat": 22,
      "links": []
+    },
+    {
+     "sources": [
+      {
+       "source": "BusinessLine Economy",
+       "title": "Fertilizer stocks increased by more than 27% in FY27, says FM Sitharaman",
+       "link": "https://www.thehindubusinessline.com/economy/fertilizer-stocks-increased-by-more-than-27-in-fy27-says-fm-sitharaman/article71849034.ece",
+       "blurb": "Govt ensured adequate urea supplies despite West Asia war, says Sitharaman",
+       "when": "2026-12-23T18:51+05:30"
+      }
+     ],
+     "topic": "economy",
+     "headline": "Fertilizer stocks surged; government ensured urea supplies despite war.",
+     "summary": "The Finance Minister stated that fertilizer stocks increased by over 27% in the current fiscal year. Furthermore, the government confirmed it ensured sufficient urea supplies despite the war in West Asia.",
+     "why_it_matters": "This news relates to agricultural inputs and government policy support, which can influence related market sentiment.",
+     "how_it_spreads": "The positive outlook on fertilizer stocks could lead to increased investor interest in related sectors. This increased interest may affect the prices of companies involved in the fertilizer supply chain.",
+     "india_effect": "This could push the prices of the Indian sector Metals upwards, as fertilizer production often involves metal inputs. The effect is likely to be small as this is a specific sector announcement.",
+     "place": "West Africa",
+     "affected": [
+      "India"
+     ],
+     "sectors": [
+      "Metals"
+     ],
+     "impact": 2,
+     "severity": "none",
+     "is_new": true,
+     "region": "West Africa",
+     "lon": 0,
+     "lat": 9,
+     "links": []
     }
    ],
    "levels": {
     "https://www.nytimes.com/2026/12/23/business/economy/inflation-pce-interest-rates.html": "market",
-    "https://www.nytimes.com/2026/12/22/business/americans-splurged-holiday-shopping.html": "market",
+    "https://www.nytimes.com/2026/12/22/business/economy/chip-export-trade-markets-retaliation.html": "watch",
+    "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss": "market",
     "https://www.bbc.co.uk/news/articles/cm200p74pq3eo?at_medium=RSS&at_campaign=rss": "market",
     "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss": "market",
-    "https://www.bbc.co.uk/news/articles/cmdxxrky7xpeo?at_medium=RSS&at_campaign=rss": "market",
     "https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss": "market",
-    "https://www.bbc.co.uk/news/articles/ckg558lj0m70o?at_medium=RSS&at_campaign=rss": "market",
+    "https://www.nytimes.com/2026/12/23/business/us-manufacturers-rare-earths-china.html": "watch",
     "https://www.nytimes.com/2026/12/23/business/iran-oil-exports-blockade.html": "watch",
-    "https://www.nytimes.com/2026/12/22/business/economy/chip-export-trade-markets-retaliation.html": "watch",
-    "https://www.nytimes.com/2026/12/23/world/middleeast/syria-population-ethnic-religious-groups.html": "watch",
     "https://www.nytimes.com/2026/12/23/world/middleeast/lebanon-beirut-protests-hezbollah.html": "watch",
-    "https://www.nytimes.com/2026/12/22/world/europe/serbia-explosions-russia-drones.html": "watch",
-    "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss": "watch",
     "https://www.nytimes.com/2026/12/23/world/europe/ukraine-zaporizhzhia-russia.html": "major",
     "https://www.nytimes.com/2026/12/23/world/europe/ukraine-kyiv-zaporizhzhia-russia-ceasefire.html": "major",
-    "https://www.bbc.co.uk/news/articles/cxm224ey379lo?at_medium=RSS&at_campaign=rss": "market",
-    "https://www.cnbc.com/2026/12/23/pce-inflation-november.html": "market",
-    "https://www.cnbc.com/2026/12/23/republicans-economy-confidence-trump.html": "market",
-    "https://www.cnbc.com/2026/12/23/states-home-energy-rebates-rollout.html": "market",
-    "https://www.cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html": "market",
-    "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html": "market",
-    "https://www.cnbc.com/2026/12/22/irs-treasury-cuts-tax-credits-immigrants.html": "market",
-    "https://www.ft.com/content/59e770d3-5796-426e-8d5a-384eb91b2446": "market",
-    "https://www.ft.com/content/8d077fa2-434a-4299-801a-f5de8c48f4f5": "market",
-    "https://www.ft.com/content/564fb416-f3cd-4a58-bb9c-b5724c8bea23?syn-25a6b1a6=1": "market",
-    "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss": "watch",
-    "https://www.bbc.co.uk/news/articles/cx622r8r0mqqo?at_medium=RSS&at_campaign=rss": "watch",
-    "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss": "major",
-    "https://www.ft.com/content/e9095e5c-0624-4aa4-88cc-e4b207265b6f?syn-25a6b1a6=1": "major",
-    "https://www.ft.com/content/4ce136a0-2c9f-4519-9ffa-b7156afd94d0?syn-25a6b1a6=1": "major",
-    "https://www.ft.com/content/3c6ab2ff-3239-46b0-8071-4d15968aff02?syn-25a6b1a6=1": "market",
-    "https://asia.nikkei.com/business/retail/japan-underwear-brand-wacoal-taps-bollywood-star-lower-prices-for-india-market": "market",
-    "https://asia.nikkei.com/business/business-deals/japan-tobacco-altria-sweeten-imperial-bid-to-38bn-in-final-offer": "market",
-    "https://asia.nikkei.com/business/markets/bonds/japan-eyes-more-retail-government-bond-buyers-with-6-minimum-higher-rates": "market",
-    "https://asia.nikkei.com/politics/international-relations/japan-china-tensions/china-fines-japanese-rare-earth-companies-over-export-violations": "market",
-    "https://asia.nikkei.com/business/business-deals/toyota-nissan-in-talks-on-engine-supply-and-capital-tie-up2": "market",
-    "https://asia.nikkei.com/business/automobiles/thailand-auto-sales-rise-17-on-year-in-november-on-strong-ev-demand": "market",
-    "https://asia.nikkei.com/spotlight/cybersecurity/cyberattacks-disrupt-bangladesh-banks-amid-digital-finance-boom": "market",
-    "https://asia.nikkei.com/economy/japan-s-fiscal-2027-budget-to-jump-a-quarter-to-record-938bn": "market",
-    "https://asia.nikkei.com/business/markets/wealth-management/singapore-s-dbs-targets-china-philippines-in-wealth-management-push": "market",
-    "https://asia.nikkei.com/economy/central-banks/south-korean-government-says-central-bank-to-leave-seoul": "market",
-    "https://asia.nikkei.com/business/food-beverage/japan-s-mercian-to-export-affordable-domestically-produced-wine-to-taiwan": "market",
-    "https://asia.nikkei.com/business/markets/ipo/london-bets-on-kazakh-and-uzbek-state-giants-to-end-ipo-drought": "market",
-    "https://asia.nikkei.com/business/technology/artificial-intelligence/lg-sk-vie-to-lead-south-korea-s-sovereign-ai-effort": "market",
-    "https://www.livemint.com/market/stock-market-news/indias-rooftop-solar-sector-could-subsidy-and-billing-changes-trigger-a-slowdown-after-march-2027-bernstein-explains-11798033824073.html": "market",
-    "https://www.livemint.com/market/sebi-bars-12-entities-orders-deposit-of-47-59-crore-over-unregistered-investment-advice-11798031772951.html": "market",
-    "https://www.ft.com/content/fcbfc36b-b574-4803-b7f5-20d927a76b93?syn-25a6b1a6=1": "watch",
-    "https://www.ft.com/content/2d65f671-24d0-4da1-8c87-6622fef0db52?syn-25a6b1a6=1": "watch",
-    "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/23/is-nato-still-fit-for-purpose-military-chief-on-a-changing-threat?traffic_source=rss": "watch",
-    "https://www.aljazeera.com/news/2026/12/23/settler-raids-and-demolitions-mount-as-israel-pushes-greater-jerusalem?traffic_source=rss": "watch",
-    "https://www.ft.com/content/25dc66ad-2f89-4e09-b119-9bf270186318?syn-25a6b1a6=1": "major",
-    "https://www.aljazeera.com/opinions/2026/12/23/irans-strategy-for-a-wider-war-and-building-economic-resilience?traffic_source=rss": "major",
-    "https://www.livemint.com/market/sebi-bans-infinite-intelligence-infinix-infotech-winwealth-algos-and-9-others-impounds-rs-47-59-crore-11798033960587.html": "market",
-    "https://www.livemint.com/market/up-70-per-cent-ai-stock-frenzy-puts-asia-neck-and-neck-with-the-americas-for-wall-street-s-hedge-fund-riches-11798032030414.html": "market",
-    "https://www.livemint.com/market/stock-market-news/tcs-q3-results-dividend-announcement-date-and-time-quarterly-earnings-schedule-declared-in-exchange-filing-details-11798031166007.html": "market",
-    "https://www.livemint.com/market/stock-market-news/stock-up-25550-in-5-years-bonus-share-interim-dividend-announced-what-shareholders-should-know-11798027409014.html": "market",
-    "https://www.livemint.com/market/stock-market-news/chemical-stock-under-rs-200-shalimar-paints-denies-ed-raid-rumours-multibagger-stock-soars-227-from-52-week-low-11798027132485.html": "market",
-    "https://www.livemint.com/market/stock-market-news/us-markets-today-amd-stock-drops-6-still-up-113-ytd-should-you-buy-after-multibagger-return-in-2026-experts-advise-11798022107089.html": "market",
-    "https://www.livemint.com/market/stock-market-news/bank-of-maharashtra-shares-up-50-in-2026-stock-rises-5-after-long-term-consolidation-do-you-own-11798013630760.html": "market",
-    "https://www.livemint.com/market/stock-market-news/icici-bank-q3-results-date-board-meeting-dividend-earnings-call-share-price-history-11798018910610.html": "market",
+    "https://www.cnbc.com/2026/12/23/trump-farm-bill.html": "market",
+    "https://www.cnbc.com/2026/12/24/inside-india-meta-openai-children-restriction.html": "market",
+    "https://www.ft.com/content/d65ad505-c790-424c-9769-9a9c6ffa8fc4?syn-25a6b1a6=1": "market",
+    "https://www.ft.com/content/dc06fb37-a001-4710-bc43-ad726bc495ae?syn-25a6b1a6=1": "market",
+    "https://www.ft.com/content/3e01818c-77a3-499f-b30b-a23d62842be0?syn-25a6b1a6=1": "market",
+    "https://www.ft.com/content/3a95a04c-bdda-468f-ac54-5a979b1890d5": "market",
+    "https://www.ft.com/content/a9ea9800-4b1d-4699-aa2f-f788aea577a4?syn-25a6b1a6=1": "market",
+    "https://www.cnbc.com/2026/12/24/ai-cyberattacks-hackers-defense-2027-outlook.html": "watch",
+    "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html": "watch",
+    "https://www.cnbc.com/2026/12/24/rosebank-oil-field-uk-approval-north-sea.html": "watch",
+    "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html": "watch",
+    "https://www.ft.com/content/07d20f82-4e8e-45da-98a8-cd3a722f23c5?syn-25a6b1a6=1": "watch",
+    "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss": "major",
+    "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss": "major",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/24/trump-signs-1-4-trillion-farm-bill-into-law?traffic_source=rss": "market",
+    "https://asia.nikkei.com/business/business-deals/japan-post-insurance-to-raise-daiwa-asset-manager-stake-to-35": "market",
+    "https://asia.nikkei.com/economy/trade/india-scores-3-trade-deals-with-us-eu-and-canada-but-what-s-in-store-now": "market",
+    "https://asia.nikkei.com/politics/international-relations/us-china-tensions/us-and-china-extend-trade-truce-by-6-months-to-july-10": "market",
+    "https://asia.nikkei.com/business/markets/nissan-shares-jump-14-on-report-of-engine-tie-up-talks-with-toyota": "market",
+    "https://asia.nikkei.com/spotlight/most-read-in-2026/nvidia-in-crisis-ai-fears-outweigh-fervor-top-tech-stories-of-2026": "market",
+    "https://asia.nikkei.com/spotlight/supply-chain/hd-hyundai-targets-30-ships-a-year-in-100mn-vietnamese-expansion": "market",
+    "https://asia.nikkei.com/business/travel-leisure/hong-kong-airport-lounge-operator-eyes-demand-beyond-just-flights-in-asia": "market",
+    "https://asia.nikkei.com/business/markets/china-debt-crunch/china-s-local-state-owned-enterprises-scrap-18bn-in-bond-sales": "market",
+    "https://asia.nikkei.com/business/automobiles/china-s-ev-threat-pushes-toyota-and-nissan-to-look-past-70-year-rivalry": "market",
+    "https://asia.nikkei.com/editor-s-picks/interview/crowdstrike-sees-japan-as-key-market-amid-ai-cyberattacks-surge-ceo": "market",
+    "https://asia.nikkei.com/business/markets/equities/foreign-buying-of-japan-stocks-hits-13-year-high-as-focus-shifts-from-ai": "market",
+    "https://www.livemint.com/market/mark-to-market/india-steel-aluminium-stocks-outlook-2027-11798091327133.html": "market",
+    "https://www.livemint.com/market/stock-market-news/irctc-dividend-2026-board-meeting-soon-to-announce-cash-reward-for-shareholders-record-date-fixed-11798096172697.html": "market",
+    "https://www.livemint.com/market/stock-market-news/merger-news-infosys-subsidiary-optimum-achieve-holdings-approves-amalgamation-of-these-3-companies-details-of-firms-11798096560212.html": "market",
+    "https://www.livemint.com/market/stock-market-news/q3-results-preview-tcs-infosys-hcltech-techm-what-does-motilal-oswal-expects-in-q3-amid-rupee-appreciation-11798096168412.html": "market",
+    "https://www.livemint.com/market/stock-market-news/muthoot-fincorp-bond-issue-get-fixed-return-of-9-10-annually-minimum-investment-rs-1-000-check-rating-maturity-11798095411918.html": "market",
+    "https://www.livemint.com/market/mark-to-market/tata-capital-margin-recovery-profit-growth-outlook-11798091714841.html": "market",
+    "https://www.ft.com/content/fd7ce2be-d82f-4cf4-8257-104afb831021?syn-25a6b1a6=1": "watch",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/24/chilean-police-clash-with-protestors-over-copper-mine-spill?traffic_source=rss": "watch",
+    "https://www.aljazeera.com/news/2026/12/24/can-west-africa-stay-economically-united-after-the-sahel-split?traffic_source=rss": "watch",
+    "https://asia.nikkei.com/editor-s-picks/china-up-close/analysis-xi-trump-honeymoon-tests-taiwan-s-diplomatic-resolve": "watch",
+    "https://www.ft.com/content/54a70def-fd70-4950-bea6-4cfa0bd42def?syn-25a6b1a6=1": "major",
+    "https://www.aljazeera.com/news/2026/12/24/saudi-forces-down-missile-drones-as-houthis-claim-hits-on-energy-sites?traffic_source=rss": "major",
+    "https://www.livemint.com/market/stock-market-news/sudarshan-chemical-buyback-board-approves-rs-210-crore-share-repurchase-check-price-other-key-details-11798094511652.html": "market",
+    "https://www.livemint.com/market/stock-market-news/why-is-tvs-supply-chains-share-price-falling-today-stock-crashes-6-after-large-trade-expert-decodes-technical-outlook-11798092881787.html": "market",
+    "https://www.livemint.com/market/carlsberg-india-shares-extend-gain-after-listing-at-a-bumper-20-premium-against-ipo-price-buy-sell-or-hold-11798092740919.html": "market",
+    "https://www.livemint.com/market/stock-market-news/shares-of-gmdc-rally-over-10-on-the-news-that-gnfc-signs-mou-with-it-to-explore-coal-to-chemicals-value-chain-11798091038908.html": "market",
+    "https://www.livemint.com/market/commodities/gold-price-forecast-bullion-heads-for-weekly-loss-is-the-worst-over-or-another-crash-coming-before-2026-ends-outlook-11798090869414.html": "market",
+    "https://www.livemint.com/market/stock-market-news/smallcap-metal-stock-kiocl-rallies-16-today-defying-stock-market-trend-more-steam-left-expert-views-11798089437898.html": "market",
+    "https://www.livemint.com/market/stock-market-news/adani-group-stocks-on-fire-why-have-adani-enterprises-adani-ports-and-adani-power-jumped-today-expert-shares-top-pick-11798090489265.html": "market",
+    "https://www.livemint.com/market/stock-market-news/ipo-listings-today-carlsberg-india-vs-ujin-pharma-vs-hotel-polo-towers-vs-appl-containers-check-debut-price-gains-11798087735970.html": "market",
+    "https://www.livemint.com/companies/pe-firms-1-billion-plus-funds-ramp-up-india-bets-11798082616493.html": "market",
+    "https://www.livemint.com/companies/naveen-jindal-bids-for-romanian-mill-in-third-hunt-for-european-steel-bargain-11798029770466.html": "market",
+    "https://www.livemint.com/companies/tata-groups-biggest-philanthropic-backer-some-relief-tata-sons-tata-trusts-noel-chandra-11798029376384.html": "market",
+    "https://www.livemint.com/companies/news/hyundai-motor-indias-engineering-arm-gets-408-acres-in-telangana-weeks-after-rs-8-250-crore-r-d-centre-launch-11798044128619.html": "market",
+    "https://www.livemint.com/companies/news/delhi-hc-allows-spicejet-lessor-to-inspect-leased-aircraft-assets-11798043475797.html": "market",
+    "https://www.livemint.com/companies/news/tvs-ends-norton-s-dual-leadership-taps-ducati-veteran-to-lead-global-push-11798041748286.html": "market",
     "https://www.livemint.com/companies/news/encompass-design-india-pat-jumps-83-to-rs-9-3-crore-in-h1-fy27-as-consumer-brands-drive-earnings-11798040279818.html": "market",
     "https://www.livemint.com/companies/news/tata-cybersecurity-platform-ai-jlr-cyberattack-11798042759570.html": "market",
     "https://www.livemint.com/companies/news/lt-to-buy-mitsubishis-49-stakes-in-two-power-equipment-joint-ventures-for-661-5-crore-11798042408162.html": "market",
     "https://www.livemint.com/companies/abu-dhabi-s-irh-to-invest-1-25-billion-in-essar-groups-energy-business-11798039030079.html": "market",
-    "https://www.livemint.com/companies/people/steel-lifts-lakshmi-mittal-to-biggest-percentage-jump-on-forbes-india-list-his-wealth-up-74-per-cent-to-34-7-billion-11798038138608.html": "market",
-    "https://www.livemint.com/companies/news/tata-chair-chandra-strikes-caution-skips-projection-in-annual-employee-letter-11798028503024.html": "market",
-    "https://www.livemint.com/companies/news/instability-is-new-normal-n-chandrasekaran-says-in-letter-to-tata-employees-for-ny-2027-flags-ai-driven-cyber-threat-11798023164852.html": "market",
-    "https://www.thehindubusinessline.com/markets/india-tech-funding-reaches-119-billion-in-2026-tracxn-report/article71848507.ece": "market",
+    "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-24th-december-2026/article71849509.ece": "market",
+    "https://www.thehindubusinessline.com/markets/nifty-at-2700036556-in-2027-earnings-key/article71852037.ece": "market",
+    "https://www.thehindubusinessline.com/markets/ionic-wealth-sees-profits-powering-markets-in-2027/article71852004.ece": "market",
+    "https://www.thehindubusinessline.com/markets/stock-markets/four-ipos-list-today-carlsberg-india-jumps-20-ujin-pharma-and-appl-containers-gain-hotel-polo-falls-10/article71851515.ece": "market",
+    "https://www.thehindubusinessline.com/markets/stock-markets/fintech-stocks-decline-as-govt-says-proposed-upi-mdr-rollout-remains-deferred/article71851948.ece": "market",
+    "https://www.thehindubusinessline.com/markets/sensex-slumps-over-600-points-as-it-fmcg-stocks-drag-nifty-near-25300/article71851997.ece": "market",
+    "https://www.thehindubusinessline.com/markets/carlsberg-share-price-carlsberg-ipo-listing-live-updates-dec-24/article71848268.ece": "market",
+    "https://www.thehindubusinessline.com/markets/sensex-falls-248-points-nifty-slips-below-25450-ahead-of-christmas/article71851460.ece": "market",
+    "https://www.thehindubusinessline.com/markets/forex/rupee-rises-8-paise-to-9271-against-us-dollar-in-early-trade/article71851511.ece": "market",
+    "https://www.thehindubusinessline.com/markets/commodities/crude-oil-price-today-brent-futures-fall-after-trump-announces-russia-ukraine-christmas-ceasefire/article71851457.ece": "market",
+    "https://www.thehindubusinessline.com/companies/carlsberg-india-debut-to-set-tone-for-liquor-makers-ipo-wave/article71851396.ece": "market",
+    "https://www.livemint.com/companies/luxuryneeds-to-shrink-or-die-in-new-china-11798050902343.html": "watch",
+    "https://www.thehindubusinessline.com/economy/logistics/airlines-cancel-70-flights-as-dense-fog-disrupts-delhi-airport-operations/article71851947.ece": "watch",
+    "https://www.thehindubusinessline.com/markets/commodities/rare-earth-stocks-retreat-after-us-china-trade-truce-extension/article71851393.ece": "major",
+    "https://www.thehindubusinessline.com/economy/logistics/dhl-express-doubles-saf-offtake-agreement-with-saf-one-securing-500000-metric-tonnes-from-india/article71851453.ece": "market",
+    "https://www.thehindubusinessline.com/economy/govt-imposes-antidumping-duty-on-mobile-covers-from-china/article71851451.ece": "market",
     "https://www.thehindubusinessline.com/economy/agri-business/india-notifies-separate-monthly-quota-norms-for-domestic-sale-of-imported-sugar/article71849608.ece": "market",
-    "https://www.thehindubusinessline.com/markets/sebi-plans-project-drishti-to-make-securities-market-data-more-accessible/article71849879.ece": "market",
-    "https://www.thehindubusinessline.com/markets/investors-need-to-be-very-stock-specific-in-small-caps/article71847838.ece": "market",
-    "https://www.thehindubusinessline.com/markets/sebi-widens-investment-options-for-clearing-corporations-allows-gilt-funds-and-psu-bonds/article71849486.ece": "market",
-    "https://www.thehindubusinessline.com/markets/india-set-to-account-for-25-of-global-ipo-volumes-in-2026-as-listing-activity-broadens-redseer/article71848398.ece": "market",
-    "https://www.thehindubusinessline.com/markets/equities-rebound-on-easing-crude-prices-snapping-two-session-losing-streak/article71849309.ece": "market",
-    "https://www.thehindubusinessline.com/markets/brokers-call-archean-chemical-buy/article71848494.ece": "market",
-    "https://www.livemint.com/companies/news/oracle-weighs-cutting-over-41-000-jobs-to-shrink-workforce-below-100-000-amid-95-billion-ai-bet-report-11798032082725.html": "watch",
-    "https://www.thehindubusinessline.com/markets/sebi-chief-calls-for-evidence-led-regulation-stronger-ai-safeguards-in-financial-markets/article71849708.ece": "watch",
-    "https://www.livemint.com/companies/news/cabs-seized-refunds-stuck-ev-startup-shoffr-reportedly-halts-bengaluru-delhi-rides-amid-fund-crunch-11798035140612.html": "watch",
-    "https://www.thehindubusinessline.com/markets/franklin-templeton-gets-major-relief-as-sat-overturns-sebis-5125-crore-fee-refund-order/article71848583.ece": "major",
-    "https://www.livemint.com/companies/news/oracles-300-billion-openai-deal-faces-fresh-scrutiny-as-chatgpt-maker-struggles-with-cash-burn-and-revenue-growth-11798022210504.html": "major",
-    "https://www.thehindubusinessline.com/markets/commodities/india-extends-countervailing-duty-on-malaysian-aluminium-wire-imports-till-june-2027/article71848299.ece": "market",
     "https://www.thehindubusinessline.com/economy/amendments-in-gst-laws-to-reduce-cost-of-compliance-disputes-says-sitharaman/article71849110.ece": "market",
-    "https://www.thehindubusinessline.com/economy/fertilizer-stocks-increased-by-more-than-27-in-fy27-says-fm-sitharaman/article71849034.ece": "market",
-    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64246": "market",
-    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64245": "market",
-    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64244": "market",
-    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64243": "market",
-    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64242": "market",
-    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64241": "market",
-    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64240": "market",
-    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64239": "market",
-    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64238": "market",
-    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64237": "market"
+    "https://www.thehindubusinessline.com/economy/fertilizer-stocks-increased-by-more-than-27-in-fy27-says-fm-sitharaman/article71849034.ece": "market"
    }
   }
  },
@@ -483,10 +430,14 @@
   "returns": {
    "day": "2026-12-23",
    "text": "The Nifty 50 fell 0.14% on Wednesday, while the Bank Nifty rose 0.13% on Wednesday. This shows that even with a small overall market move, different sectors can move in opposing directions."
+  },
+  "what-moves-an-index": {
+   "day": "2026-12-24",
+   "text": "The Nifty 50 fell 0.76% on Thursday, an ordinary move. This price change reflects the market's current mood, as indicated by the benchmark index extending its losses."
   }
  },
  "featured": {
-  "day": "2026-12-23",
-  "slug": "returns"
+  "day": "2026-12-24",
+  "slug": "what-moves-an-index"
  }
 }
