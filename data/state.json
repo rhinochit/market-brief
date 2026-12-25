@@ -2,48 +2,96 @@
  "alerted": [],
  "brief": {
   "day": "2026-12-25",
-  "time": "19:52",
+  "time": "22:54",
   "content": {
-   "overview": "The S&P 500 rose 0.71% on Thursday, while the Shanghai Composite fell 0.73% on Friday. The STOXX 600 rose 0.23% on Thursday, and the Nikkei 225 fell 0.61% on Friday. The Hang Seng rose 0.46% on Thursday.",
-   "whats_new": "The rupee weakened 0.09% to 92.93 per US dollar on Friday, which was different from earlier today.",
+   "overview": "Global markets saw mixed movement on Thursday. The S&P 500 rose 0.71%, while the STOXX 600 rose 0.23%. The Nifty 50 fell 0.96%. The US and China extended their trade truce by six months, which could positively affect foreign investors, while geopolitical tensions around chip supply chains are increasing.",
+   "whats_new": "The rupee weakened 0.09% to 92.93 per US dollar on Friday, a small move, which is different from earlier today's news.",
    "india": {
-    "summary": "The focus on data centres and nuclear projects driving half of India's capital expenditure could positively affect infrastructure and technology sectors. The caution from Indian exporters regarding US tariff relief may create some uncertainty in textiles and apparel sectors. The rupee could weaken against the US dollar because higher US interest rates typically attract foreign capital away from emerging markets.",
+    "summary": "The cyber attacks hitting several banks could push the prices of Indian sector Government banks downwards, as the sector is directly involved in the banking system. Furthermore, the caution among Indian exporters regarding US tariff relief could push the prices of Indian sector IT and Indian sector Autos downwards. The stability in US-China trade could positively affect foreign investors, potentially pushing prices higher as global risk appetite improves.",
     "watch": [
-     "The impact of cyber attacks on banks: This could push the prices of Indian sector Government banks down due to specific operational issues.",
-     "The outlook on export growth: This could positively push prices for sectors involved in textiles and apparel.",
-     "Foreign fund flows: The net short position held by foreign funds could change based on global risk perception."
+     "The impact of cyber attacks on banks: This is because the attacks target a core financial segment, which could affect banking stocks.",
+     "The clarity on US tariff relief: This is because the terms for duty-free access for specific products are still unclear.",
+     "Global risk appetite: This is because the US-China trade truce stability could influence foreign investor sentiment."
     ]
    },
-   "interactions": "The US and China trade truce extension could push foreign investors towards Indian markets. The US consumer prices rising could cause the rupee to weaken against the US dollar. Global risk perception, influenced by events like Russian threats in Europe, may push capital flows towards or away from India.",
-   "lesson_example": "The US consumer prices rose 3.8% in November, which is a measure of inflation. This rise could cause the rupee to weaken against the US dollar because higher US interest rates typically attract foreign capital away from emerging markets.",
+   "interactions": "The US and China extending their trade truce could positively affect foreign investors, which may influence the movement of other markets. The geopolitical tension surrounding chip supply chains could affect the IT sector, which is a key component of global trade. The stability in US-China trade is a broad geopolitical development that could influence global risk appetite, affecting how different markets interact.",
+   "lesson_example": "The news of cyber attacks hitting several banks could push the prices of Indian sector Government banks downwards. This illustrates how a specific event within the financial system can affect the pricing of shares in that sector.",
    "events": [
     {
      "sources": [
       {
-       "source": "BusinessLine Economy",
-       "title": "Data centres, nuclear projects drive nearly half of India's capex pipeline, raise concentration risks: UBI",
-       "link": "https://www.thehindubusinessline.com/economy/data-centres-nuclear-projects-drive-nearly-half-of-indias-capex-pipeline-raise-concentration-risks-ubi/article71855791.ece",
-       "blurb": "Two sectors attract \u20b920.6 lakh crore or 47% of \u20b943.6 lakh crore total during April-November 2026, says the report",
-       "when": "2026-12-25T12:45+05:30"
+       "source": "NYT Business",
+       "title": "How Super Micro, Nvidia\u2019s Oldest Ally, Became a Back Door For Chinese Chip Smuggling",
+       "link": "https://www.nytimes.com/2026/12/24/technology/nvidia-supermicro-chip-smuggling.html",
+       "blurb": "Super Micro has become a liability for Nvidia, pulling it deeper into investigations of $2.5 billion in sales of servers and restricted chips to Chinese buyers.",
+       "when": "2026-12-24T17:57+05:30"
+      },
+      {
+       "source": "NYT World",
+       "title": "China Uses Spies, Front Companies and Smugglers in Its Hunt for Taiwan\u2019s Chips",
+       "link": "https://www.nytimes.com/2026/12/25/world/asia/taiwan-chips-spies-smuggling-china-nvidia.html",
+       "blurb": "To lure Taiwan\u2019s engineers and steal its chips, China uses a playbook of poaching, smuggling and spying.",
+       "when": "2026-12-25T10:31+05:30"
+      },
+      {
+       "source": "Al Jazeera",
+       "title": "Supply chain \u2018chaos\u2019: China warns US against signing export bill",
+       "link": "https://www.aljazeera.com/economy/2026/12/25/supply-chain-chaos-china-warns-us-against-signing-export-bill?traffic_source=rss",
+       "blurb": "Beijing says the US export control bill risks creating chaos in international industrial and supply chains.",
+       "when": "2026-12-25T20:32+05:30"
+      }
+     ],
+     "topic": "politics and conflict",
+     "headline": "China uses smuggling and spies to acquire Taiwan's chips.",
+     "summary": "China is reportedly using spies, front companies, and smugglers to try and obtain chips from Taiwan. This effort is aimed at luring Taiwan's engineers and stealing its chips.",
+     "why_it_matters": "This situation matters because it points to significant geopolitical tensions surrounding advanced chip technology and supply chains.",
+     "how_it_spreads": "These actions could lead to increased scrutiny of international technology transfers. This heightened scrutiny may affect the flow of high-tech components globally. This could impact the production capabilities of companies reliant on these chips.",
+     "india_effect": "The increased geopolitical tension surrounding chip supply chains could affect the IT sector, potentially impacting export demand.",
+     "place": "China",
+     "affected": [
+      "US",
+      "China",
+      "Japan"
+     ],
+     "sectors": [
+      "IT"
+     ],
+     "impact": 3,
+     "severity": "watch",
+     "is_new": true,
+     "region": "China",
+     "lon": 108,
+     "lat": 34,
+     "links": []
+    },
+    {
+     "sources": [
+      {
+       "source": "Mint",
+       "title": "Banking cyber attack: Bank of Maharashtra, Indian Bank, CSB, Bank of India; stocks to watch when market opens on Monday",
+       "link": "https://www.livemint.com/market/stock-market-news/banking-cyber-attack-bank-of-maharashtra-indian-bank-csb-bank-of-india-stocks-to-watch-when-market-opens-on-monday-11798197675883.html",
+       "blurb": "Banking cyber attack: Banking stocks are expected to feel the heat of serial cyber attacks, which began last week from the Bank of Maharashtra",
+       "when": "2026-12-25T17:50+05:30"
       }
      ],
      "topic": "economy",
-     "headline": "Data centres, nuclear projects drive half of India's capex pipeline.",
-     "summary": "Data centres and nuclear projects are responsible for nearly half of India's capital expenditure (capex) pipeline between April and November 2026. These two sectors account for \u20b920.6 lakh crore out of a total of \u20b943.6 lakh crore.",
-     "why_it_matters": "This indicates a significant focus on specific infrastructure areas within India's investment plans. The concentration of investment in these two sectors raises concerns about risk distribution.",
-     "how_it_spreads": "Increased investment in data centres and nuclear projects could boost the demand for related materials and services. This heightened activity may lead to higher valuations for companies involved in these infrastructure plays.",
-     "india_effect": "This news directly relates to domestic investment trends, which could positively affect the sectors involved in infrastructure and technology. The effect is likely to be noticeable in those specific sectors.",
+     "headline": "Cyber attacks hit several banks; banking stocks face scrutiny.",
+     "summary": "A series of cyber attacks targeted several banks, including Bank of Maharashtra, Indian Bank, CSB, and Bank of India. Banking stocks are anticipated to be affected by these serial attacks.",
+     "why_it_matters": "Market participants pay attention to security breaches in financial institutions because they can impact investor confidence and the stability of the banking sector.",
+     "how_it_spreads": "The news of cyber attacks on major banks could cause investors to reassess the risk associated with banking stocks. This reassessment may lead to selling pressure on these specific stocks. Consequently, the prices of banking stocks could move.",
+     "india_effect": "This news could push the prices of Indian sector Government banks downwards, as the sector is directly involved in the banking system. The effect is likely to be noticeable because it targets a core financial segment.",
      "place": "India",
      "affected": [
+      "Hong Kong",
       "India"
      ],
      "sectors": [
-      "IT",
-      "Energy"
+      "Government banks",
+      "Financial services"
      ],
      "impact": 3,
-     "severity": "none",
-     "is_new": true,
+     "severity": "watch",
+     "is_new": false,
      "region": "India",
      "lon": 78,
      "lat": 22,
@@ -67,12 +115,12 @@
       }
      ],
      "topic": "economy",
-     "headline": "US and China extend trade truce to July.",
-     "summary": "The United States and China have agreed to extend their trade truce by six months. This follows discussions amid concerns about potential Chinese retaliation to new US restrictions on chips.",
-     "why_it_matters": "This agreement eases fears regarding potential trade conflicts between the two major economies. Trade stability can influence global business sentiment.",
-     "how_it_spreads": "Easing trade tensions could lead to a reduction in uncertainty across global markets. This reduction in risk appetite may cause indices like the S&P 500 to rise, as seen with the 0.71% rise.",
-     "india_effect": "This could push foreign investors towards Indian markets, potentially increasing capital inflows. The effect is likely to be small as the news is related to distant trade policy.",
-     "place": "Ukraine",
+     "headline": "US and China extend trade truce by six months.",
+     "summary": "The US and China have agreed to extend their trade truce for another six months. This follows discussions amid concerns about potential Chinese retaliation to new US restrictions on chips.",
+     "why_it_matters": "This agreement eases fears regarding potential trade disputes between the two major economies. Trade stability can influence global business sentiment and investment flows.",
+     "how_it_spreads": "Easing trade tensions could lead to a reduction in uncertainty across global markets. This reduced uncertainty may cause investors to re-evaluate risk, potentially leading to higher valuations in various asset classes. This positive sentiment could then influence the movement of stock prices.",
+     "india_effect": "The stability in US-China trade could positively affect foreign investors, potentially pushing prices higher as global risk appetite improves. The effect is likely to be small as this is a broad geopolitical development.",
+     "place": "United States",
      "affected": [
       "US",
       "China"
@@ -81,70 +129,38 @@
      "impact": 2,
      "severity": "none",
      "is_new": true,
-     "region": "Ukraine",
-     "lon": 32,
-     "lat": 49,
+     "region": "United States",
+     "lon": -98,
+     "lat": 39,
      "links": []
     },
     {
      "sources": [
       {
-       "source": "NYT Business",
-       "title": "How Super Micro, Nvidia\u2019s Oldest Ally, Became a Back Door For Chinese Chip Smuggling",
-       "link": "https://www.nytimes.com/2026/12/24/technology/nvidia-supermicro-chip-smuggling.html",
-       "blurb": "Super Micro has become a liability for Nvidia, pulling it deeper into investigations of $2.5 billion in sales of servers and restricted chips to Chinese buyers.",
-       "when": "2026-12-24T17:57+05:30"
+       "source": "BBC World",
+       "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
+       "link": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+       "blurb": "The northeast has been hardest hit, and about 1,500 flights are delayed and 350 others cancelled so far.",
+       "when": "2026-12-25T21:49+05:30"
       },
       {
-       "source": "NYT World",
-       "title": "China Uses Spies, Front Companies and Smugglers in Its Hunt for Taiwan\u2019s Chips",
-       "link": "https://www.nytimes.com/2026/12/25/world/asia/taiwan-chips-spies-smuggling-china-nvidia.html",
-       "blurb": "To lure Taiwan\u2019s engineers and steal its chips, China uses a playbook of poaching, smuggling and spying.",
-       "when": "2026-12-25T10:31+05:30"
+       "source": "Al Jazeera",
+       "title": "Christmas travel disrupted as storms, floods hit US: What\u2019s the latest?",
+       "link": "https://www.aljazeera.com/news/2026/12/25/christmas-travel-disrupted-as-storms-floods-hit-us-whats-the-latest?traffic_source=rss",
+       "blurb": "Winter storms threaten holiday celebrations as heavy rain, snow and winds cause flight disruptions and flood roads.",
+       "when": "2026-12-25T18:08+05:30"
       }
      ],
      "topic": "economy",
-     "headline": "Chinese chip smuggling involves Super Micro and targets Taiwan's chips.",
-     "summary": "Super Micro is reportedly being used as a channel for Chinese chip smuggling, which is linked to investigations involving Nvidia. Furthermore, China is using spies, front companies, and smugglers to acquire chips from Taiwan.",
-     "why_it_matters": "These reports suggest increased geopolitical tensions surrounding advanced semiconductor technology and trade compliance.",
-     "how_it_spreads": "These allegations of illicit trade could lead to stricter international export controls on high-tech components. Such controls could restrict the availability of certain chips globally. This scarcity could impact the technology hardware sector.",
-     "india_effect": "The impact on India could be small because the news focuses on specific international trade violations rather than broad policy changes affecting Indian imports or exports directly.",
-     "place": "China",
-     "affected": [
-      "US",
-      "China"
-     ],
-     "sectors": [
-      "IT"
-     ],
-     "impact": 2,
-     "severity": "watch",
-     "is_new": true,
-     "region": "China",
-     "lon": 108,
-     "lat": 34,
-     "links": []
-    },
-    {
-     "sources": [
-      {
-       "source": "NYT Business",
-       "title": "Price Increases Kept Pressure on U.S. Consumers in November",
-       "link": "https://www.nytimes.com/2026/12/23/business/economy/inflation-pce-interest-rates.html",
-       "blurb": "The Personal Consumption Expenditures index, the Federal Reserve\u2019s preferred inflation gauge, showed a 3.8 percent increase in consumer prices from a year earlier.",
-       "when": "2026-12-24T23:04+05:30"
-      }
-     ],
-     "topic": "economy",
-     "headline": "US consumer prices rose 3.8% in November.",
-     "summary": "The Personal Consumption Expenditures index, which is the Federal Reserve\u2019s preferred measure of inflation, showed that consumer prices increased by 3.8 percent compared to a year ago.",
-     "why_it_matters": "This figure indicates the rate at which the general cost of goods and services is rising, which influences the Federal Reserve's decisions on interest rates.",
-     "how_it_spreads": "Higher inflation readings can lead markets to anticipate that the Federal Reserve may keep interest rates higher for longer. Higher interest rates can make borrowing more expensive for companies and consumers. This increased cost of capital may cause investors to reassess the future earnings potential of stocks.",
-     "india_effect": "The rupee could weaken against the US dollar because higher US interest rates typically attract foreign capital away from emerging markets. This effect is likely to be small because the news is about general inflation, not specific policy changes.",
+     "headline": "US storms cause power outages and travel disruptions.",
+     "summary": "Winter storms in the US have led to over 200,000 people losing power and significant travel disruptions, including flight delays and cancellations.",
+     "why_it_matters": "Disruptions like these can affect economic activity and investor sentiment globally.",
+     "how_it_spreads": "Severe weather events can cause uncertainty in the US economy. This uncertainty may lead to shifts in investor risk appetite across global markets. Consequently, this could influence the movement of international stock indices.",
+     "india_effect": "The effect on India is likely to be small because the news relates to domestic weather events in the US. This could slightly affect foreign investor sentiment.",
      "place": "United States",
      "affected": [
       "US",
-      "Europe"
+      "China"
      ],
      "sectors": [],
      "impact": 2,
@@ -166,18 +182,32 @@
       },
       {
        "source": "NYT World",
+       "title": "Finland Says Downed Object Was \u2018Likely\u2019 a Russian Cruise Missile",
+       "link": "https://www.nytimes.com/2026/12/25/world/europe/finland-russia-stubb-missile.html",
+       "blurb": "President Alexander Stubb said this did not seem to be a deliberate attack. It was not the first time the Russia-Ukraine war has spilled over into other countries.",
+       "when": "2026-12-25T21:47+05:30"
+      },
+      {
+       "source": "NYT World",
        "title": "Blasts in Serbia Send Message to Russia\u2019s Onetime Friends: No One Is Safe",
        "link": "https://www.nytimes.com/2026/12/25/world/europe/serbia-blasts-russia-armenia-moldova.html",
        "blurb": "Like Armenia and Moldova, Serbia is facing uncomfortable questions about the threat posed by its longtime partner.",
        "when": "2026-12-25T10:31+05:30"
+      },
+      {
+       "source": "Al Jazeera",
+       "title": "Finland says it likely shot down an armed Russian cruise missile",
+       "link": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile?traffic_source=rss",
+       "blurb": "Finland summons Russia\u2019s ambassador as its president says there is no evidence the country was deliberately targeted.",
+       "when": "2026-12-25T20:40+05:30"
       }
      ],
      "topic": "politics and conflict",
-     "headline": "Russian threats in Europe rise; companies worry about energy and defense.",
-     "summary": "Worries are increasing across Europe regarding energy, defense, and transport infrastructure following a failed attack in Germany and a deadly blast in Serbia.",
-     "why_it_matters": "Geopolitical tensions can affect the stability of global trade and energy supplies, which influences market sentiment.",
-     "how_it_spreads": "Increased geopolitical uncertainty may cause investors to reassess risk across different asset classes. This could lead to shifts in capital flows as investors seek safer investments.",
-     "india_effect": "This news could affect foreign investors by increasing global risk perception, which may push capital flows towards or away from India.",
+     "headline": "Russian threats in Europe are rising; companies seek defense.",
+     "summary": "Worries are increasing across Europe regarding energy, defense, and transport infrastructure following recent incidents in Germany and Serbia.",
+     "why_it_matters": "These geopolitical tensions could affect market stability by increasing uncertainty about global operations and supply chains.",
+     "how_it_spreads": "Rising geopolitical risks can cause investors to become cautious, leading to a general pullback in asset prices. This uncertainty may cause investors to reduce risk exposure across various markets.",
+     "india_effect": "The effect on India could be small because the news relates to specific European geopolitical conflicts, but it could potentially affect energy costs if global oil supply is disrupted.",
      "place": "Germany",
      "affected": [
       "Europe"
@@ -194,32 +224,32 @@
     {
      "sources": [
       {
-       "source": "Mint",
-       "title": "Banking cyber attack: Bank of Maharashtra, Indian Bank, CSB, Bank of India; stocks to watch when market opens on Monday",
-       "link": "https://www.livemint.com/market/stock-market-news/banking-cyber-attack-bank-of-maharashtra-indian-bank-csb-bank-of-india-stocks-to-watch-when-market-opens-on-monday-11798197675883.html",
-       "blurb": "Banking cyber attack: Banking stocks are expected to feel the heat of serial cyber attacks, which began last week from the Bank of Maharashtra",
-       "when": "2026-12-25T17:50+05:30"
+       "source": "BusinessLine Markets",
+       "title": "India\u2019s oil demand likely to grow by 410,000 barrels/day in 2027: OPEC",
+       "link": "https://www.thehindubusinessline.com/markets/commodities/indias-oil-demand-likely-to-grow-by-410000-barrelsday-in-2027-opec/article71856712.ece",
+       "blurb": "Driven by diesel demand, private consumption and infrastructure growth",
+       "when": "2026-12-25T20:38+05:30"
       }
      ],
      "topic": "economy",
-     "headline": "Cyber attacks hit several banks; banking stocks may feel pressure.",
-     "summary": "A series of cyber attacks began last week, affecting Bank of Maharashtra, Indian Bank, CSB, and Bank of India.",
-     "why_it_matters": "Markets pay attention to security breaches, especially in the banking sector, as it can affect investor confidence.",
-     "how_it_spreads": "The news of serial cyber attacks could cause investors to become cautious about banking stocks. This caution may lead to selling pressure on these specific stocks. This selling pressure could result in a price decrease for banking stocks.",
-     "india_effect": "This news could push the prices of Indian sector Government banks down, as the affected banks are part of this segment. The effect is likely to be small as it is a specific operational issue.",
-     "place": "India",
+     "headline": "OPEC projects India's oil demand to grow by 410,000 barrels/day in 2027.",
+     "summary": "OPEC anticipates that India's oil demand will increase by 410,000 barrels per day in 2027. This growth is expected to be driven by diesel demand, private consumption, and infrastructure expansion.",
+     "why_it_matters": "This projection relates to future energy consumption, which influences the global supply and pricing of crude oil.",
+     "how_it_spreads": "Increased projected demand suggests a higher need for oil in the future. This could put upward pressure on global oil prices. Higher oil prices are a key input cost for many industries.",
+     "india_effect": "Oil costs are a direct input cost for the Indian economy, and rising oil prices could push inflation higher, which may affect consumer goods prices.",
+     "place": "Other Europe",
      "affected": [
-      "Hong Kong"
+      "India"
      ],
      "sectors": [
-      "Government banks"
+      "Consumer goods"
      ],
      "impact": 2,
-     "severity": "watch",
+     "severity": "none",
      "is_new": true,
-     "region": "India",
-     "lon": 78,
-     "lat": 22,
+     "region": "Other Europe",
+     "lon": 15,
+     "lat": 48,
      "links": []
     },
     {
@@ -230,31 +260,25 @@
        "link": "https://www.thehindubusinessline.com/economy/indian-exporters-cautious-on-us-tariff-relief-for-silk-apparel-carpets/article71856003.ece",
        "blurb": "Duty-free access for goods made with US inputs also on the table; product coverage and terms remain unclear",
        "when": "2026-12-25T16:01+05:30"
-      },
-      {
-       "source": "BusinessLine Economy",
-       "title": "Tiruppur exports to US, EU markets may grow 15-20% in three years: TEA President KM Subramanian",
-       "link": "https://www.thehindubusinessline.com/economy/tiruppur-exports-to-us-eu-markets-may-grow-15-20-in-three-years-tea-president-km-subramanian/article71855709.ece",
-       "blurb": "Labour availability is one of the biggest challenges facing the industry",
-       "when": "2026-12-25T15:34+05:30"
       }
      ],
      "topic": "economy",
-     "headline": "Exporters cautious on US tariff relief; growth expected in three years.",
-     "summary": "Indian exporters are cautious regarding potential US tariff relief for goods like silk, apparel, and carpets. Separately, a TEA President noted that Tiruppur exports to the US and EU could grow by 15-20% over three years.",
-     "why_it_matters": "These developments relate to international trade policies and export potential, which can influence the profitability of Indian companies.",
-     "how_it_spreads": "Uncertainty about US tariff relief could cause businesses to pause investment decisions. Positive outlooks on export growth may encourage companies to increase production plans.",
-     "india_effect": "The outlook on export growth could positively push prices for sectors involved in textiles and apparel. The caution regarding tariffs may create some uncertainty in these sectors.",
+     "headline": "Exporters cautious on US tariff relief for silk, apparel, carpets.",
+     "summary": "Indian exporters are cautious regarding potential US tariff relief for goods like silk, apparel, and carpets. The terms for duty-free access for products using US inputs are still unclear.",
+     "why_it_matters": "Tariff relief from the US could significantly impact the cost and competitiveness of Indian exports to that market.",
+     "how_it_spreads": "Uncertainty about the final terms of tariff relief could cause investors to reassess the future profitability of export-oriented companies. This reassessment may lead to changes in the stock prices of these companies.",
+     "india_effect": "This news could push the prices of Indian sector IT and Indian sector Autos downwards because these sectors are involved in exports. The effect is likely to be small because the news is about specific product categories and the terms are not yet clear.",
      "place": "United States",
      "affected": [
       "India"
      ],
      "sectors": [
-      "Consumer goods"
+      "IT",
+      "Autos"
      ],
      "impact": 2,
      "severity": "none",
-     "is_new": false,
+     "is_new": true,
      "region": "United States",
      "lon": -98,
      "lat": 39,
@@ -263,114 +287,104 @@
     {
      "sources": [
       {
-       "source": "NYT World",
-       "title": "Japan Will Pay 50 Percent More for U.S. Troop Presence",
-       "link": "https://www.nytimes.com/2026/12/25/world/asia/japan-us-american-military-troops.html",
-       "blurb": "Under heavy pressure from the Trump administration, Japan committed to a record payment increase over the next five years, despite a heavy debt load.",
-       "when": "2026-12-25T12:18+05:30"
+       "source": "BusinessLine Markets",
+       "title": "Today\u2019s Gold Rate in India December 25: Gold prices up in Delhi, Mumbai, Kolkata, Chennai, Bengaluru",
+       "link": "https://www.thehindubusinessline.com/gold-rate-today/gold-price-today-in-delhi-mumbai-kolkata-chennai-bengaluru-hyderabad-pune-gold-rates-metro-cities-december-25-2026/article71855890.ece",
+       "blurb": "22, 24 carat Gold prices up across metro cities on December 25",
+       "when": "2026-12-25T13:42+05:30"
+      },
+      {
+       "source": "BusinessLine Markets",
+       "title": "Today\u2019s Gold Rate in India December 25: Gold prices up in Coimbatore, Nagpur, Visakhapatnam, Surat, Jaipur",
+       "link": "https://www.thehindubusinessline.com/gold-rate-today/gold-price-today-in-coimbatore-nagpur-visakhapatnam-surat-jaipur-lucknow-chandigarh-gold-rates-other-cities-december-25-2026/article71855891.ece",
+       "blurb": "22, 24 carat Gold prices up across other cities on December 25",
+       "when": "2026-12-25T13:41+05:30"
       }
      ],
-     "topic": "politics and conflict",
-     "headline": "Japan commits to record payment increase for U.S. troop presence.",
-     "summary": "Japan agreed to pay 50% more for the presence of U.S. troops over the next five years. This decision was made under pressure from the Trump administration.",
-     "why_it_matters": "This commitment relates to international defense spending, which can influence global economic sentiment.",
-     "how_it_spreads": "Increased defense spending commitments can affect the perceived stability of international relations. This might influence investor confidence across global markets. Such confidence shifts can then impact stock valuations.",
-     "india_effect": "The effect on India is likely to be small because this news is specific to bilateral defense agreements between Japan and the U.S.",
-     "place": "Japan",
+     "topic": "economy",
+     "headline": "Gold prices rise across major Indian metro cities on December 25.",
+     "summary": "Gold prices have increased in various cities across India, including Delhi, Mumbai, Kolkata, Chennai, Bengaluru, Coimbatore, Nagpur, Visakhapatnam, Surat, and Jaipur.",
+     "why_it_matters": "Changes in gold prices can reflect shifts in global investment sentiment or local economic expectations.",
+     "how_it_spreads": "Rising gold prices may indicate increased investor demand for safe-haven assets. This increased demand could affect the perceived risk appetite in financial markets. Consequently, this could influence the movement of other asset classes.",
+     "india_effect": "This news is likely to have a small effect on Indian markets as it relates to commodity pricing rather than broad economic data.",
+     "place": "India",
      "affected": [
-      "Hong Kong"
+      "India"
      ],
      "sectors": [],
      "impact": 1,
      "severity": "none",
      "is_new": true,
-     "region": "Japan",
-     "lon": 138,
-     "lat": 36,
+     "region": "India",
+     "lon": 78,
+     "lat": 22,
      "links": []
     }
    ],
    "levels": {
     "https://www.nytimes.com/2026/12/24/business/diesel-prices-5-dollars.html": "market",
-    "https://www.nytimes.com/2026/12/23/business/economy/inflation-pce-interest-rates.html": "market",
+    "https://www.nytimes.com/2026/12/23/business/economy/us-china-trade-truce-extended.html": "market",
+    "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss": "market",
     "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss": "market",
-    "https://www.nytimes.com/2026/12/24/technology/nvidia-supermicro-chip-smuggling.html": "watch",
-    "https://www.nytimes.com/2026/12/23/business/economy/us-china-trade-truce-extended.html": "watch",
-    "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss": "watch",
-    "https://www.nytimes.com/2026/12/25/business/russia-drones-europe-companies-defense.html": "major",
+    "https://www.nytimes.com/2026/12/25/business/russia-drones-europe-companies-defense.html": "watch",
+    "https://www.nytimes.com/2026/12/25/world/europe/finland-russia-stubb-missile.html": "watch",
     "https://www.nytimes.com/2026/12/25/world/europe/serbia-blasts-russia-armenia-moldova.html": "major",
     "https://www.nytimes.com/2026/12/25/world/asia/taiwan-chips-spies-smuggling-china-nvidia.html": "major",
     "https://www.cnbc.com/2026/12/25/copper-prices-supply-mining.html": "market",
+    "https://www.cnbc.com/2026/12/24/rosebank-oil-field-uk-approval-north-sea.html": "market",
+    "https://www.cnbc.com/investingclub/2026/12/24/christmas-eve-rally-lifts-our-stocks-and-why-were-not-sweating-metas-glasses-setback.html": "market",
+    "https://www.ft.com/content/6489947b-c3c4-41b2-a175-f8d1b5427191?syn-25a6b1a6=1": "market",
+    "https://www.ft.com/content/9b2d18ba-b173-4bb6-9609-c71bb02b536b?syn-25a6b1a6=1": "market",
     "https://www.ft.com/content/b86bd5f9-5c82-4830-8ddb-cb3d2fc12723?syn-25a6b1a6=1": "market",
     "https://www.ft.com/content/28b534e2-cd13-4618-a6a2-113a9ec8f872?syn-25a6b1a6=1": "market",
-    "https://www.ft.com/content/a1c420b6-a0a0-48f5-8b28-5b22ade35aa2?syn-25a6b1a6=1": "major",
-    "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss": "watch",
-    "https://www.cnbc.com/2026/12/24/rosebank-oil-field-uk-approval-north-sea.html": "watch",
-    "https://www.ft.com/content/c2af9c85-6309-4352-8c4b-81d9dcb165a7?syn-25a6b1a6=1": "watch",
-    "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss": "major",
     "https://www.ft.com/content/d9e9a6e2-b926-411e-8000-9e6131fdb5e5?syn-25a6b1a6=1": "market",
+    "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss": "watch",
+    "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss": "watch",
+    "https://www.ft.com/content/c2af9c85-6309-4352-8c4b-81d9dcb165a7?syn-25a6b1a6=1": "watch",
+    "https://www.ft.com/content/e5a8e822-bb6e-4d04-86f9-109d4770797e?syn-25a6b1a6=1": "watch",
+    "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss": "major",
+    "https://www.ft.com/content/a1c420b6-a0a0-48f5-8b28-5b22ade35aa2?syn-25a6b1a6=1": "major",
     "https://asia.nikkei.com/business/electronics/china-robot-vacuum-maker-dreame-catches-lifeline-from-jd.com-after-ev-u-turn": "market",
     "https://asia.nikkei.com/business/markets/equities/japan-stock-buybacks-surpass-dividends-as-toyota-leads-surge": "market",
-    "https://asia.nikkei.com/opinion/japan-s-oil-stockpiling-deals-are-a-building-block-for-asia-energy-security": "market",
-    "https://www.livemint.com/market/stock-market-news/banking-cyber-attack-bank-of-maharashtra-indian-bank-csb-bank-of-india-stocks-to-watch-when-market-opens-on-monday-11798197675883.html": "market",
+    "https://www.livemint.com/market/stock-market-news/upcoming-psu-dividend-record-dates-next-week-dec-28-jan-1-indian-oil-ircon-rvnl-and-irctc-amount-stock-returns-11798213348877.html": "market",
+    "https://www.livemint.com/market/big-short-investor-michael-burry-is-buying-broadcom-betting-it-will-thrive-as-nvidias-ai-dominance-fades-11798211420574.html": "market",
     "https://www.livemint.com/market/stock-market-news/456-return-in-1-year-sterlite-tech-bags-rs-906-cr-hyperscaler-order-will-optical-fibre-demand-drive-growth-in-2027-11798197852374.html": "market",
     "https://www.livemint.com/market/ipo/kkrbacked-vertis-invit-files-draft-papers-for-public-offer-11798191125122.html": "market",
-    "https://www.aljazeera.com/news/2026/12/25/russia-says-ceasefire-holding-as-both-sides-report-thousands-of-violations?traffic_source=rss": "watch",
     "https://www.aljazeera.com/video/newsfeed/2026/12/25/sudan-accuses-rsf-of-launching-attacks-from-ethiopia?traffic_source=rss": "watch",
-    "https://www.aljazeera.com/news/2026/12/25/sudan-says-army-clashing-with-rsf-fighters-who-crossed-border-from-ethiopia?traffic_source=rss": "watch",
-    "https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know?traffic_source=rss": "major",
-    "https://www.livemint.com/market/stock-market-news/groww-shares-up-22-up-in-3-months-becomes-1st-investment-platform-in-india-to-cross-massive-5-crore-demat-accounts-11798188397956.html": "market",
-    "https://www.livemint.com/market/stock-market-news/tata-sons-shareholding-tata-steel-tata-chemicals-tmpv-tata-power-tata-investment-and-2-others-own-11-9-stake-11798183539991.html": "market",
-    "https://www.livemint.com/market/mark-to-market/weak-demand-overshadows-ramco-cements-calibrated-expansion-plans-11798173252458.html": "market",
-    "https://www.livemint.com/companies/news/unacademy-co-founders-roman-saini-sumit-jain-launch-longshot-capital-rs-700-cr-fund-to-back-ai-and-deeptech-startups-11798203187162.html": "market",
+    "https://asia.nikkei.com/business/automobiles/mazda-seeks-new-sea-routes-to-southeast-asia-as-china-crowds-ports": "watch",
+    "https://asia.nikkei.com/business/automobiles/japan-automakers-log-record-china-investment-deficit-as-sales-drop": "watch",
+    "https://asia.nikkei.com/editor-s-picks/interview/israeli-president-herzog-looks-to-reset-ties-with-europe-arab-states": "watch",
+    "https://www.aljazeera.com/economy/2026/12/25/supply-chain-chaos-china-warns-us-against-signing-export-bill?traffic_source=rss": "major",
+    "https://www.livemint.com/market/stock-market-news/banking-cyber-attack-bank-of-maharashtra-indian-bank-csb-bank-of-india-stocks-to-watch-when-market-opens-on-monday-11798197675883.html": "major",
+    "https://www.livemint.com/companies/news/new-e-commerce-rules-from-january-1-2027-online-platforms-face-tighter-checks-on-misleading-ads-and-discounts-11798208867104.html": "market",
+    "https://www.livemint.com/companies/company-results/sarvam-ai-fy26-results-net-loss-widens-to-rs-366-crore-as-gpu-and-infrastructure-spending-surges-sixfold-11798206186911.html": "market",
     "https://www.livemint.com/companies/news/eqtbacked-straive-files-drhp-for-rs-3-000-crore-ipo-entire-issue-to-be-ofs-check-details-11798201224079.html": "market",
     "https://www.livemint.com/companies/news/aditya-birla-group-completes-sprng-energy-acquisition-from-shell-inside-the-17-200-cr-deal-what-did-leadership-say-11798194802230.html": "market",
-    "https://www.livemint.com/companies/news/it-services-industry-is-not-disappearing-anand-mahindra-on-ai-road-reading-evs-in-2027-new-year-letter-11798193203779.html": "market",
     "https://www.livemint.com/companies/news/flipkart-minutes-dark-stores-quick-commerce-india-eternal-swiggy-11798190106841.html": "market",
     "https://www.livemint.com/companies/news/infosys-employees-remain-on-bench-for-months-after-training-says-report-it-giant-makes-60-office-hours-mandatory-11798187739484.html": "market",
-    "https://www.livemint.com/companies/news/tcs-tpg-step-up-ai-data-centre-investment-india-it-services-company-hcl-tech-11798173168872.html": "market",
-    "https://www.livemint.com/companies/news/maruti-suzuki-sees-production-impact-of-up-to-35-000-units-in-fy27-due-to-fire-incident-at-supplier-11798183106878.html": "market",
     "https://www.thehindubusinessline.com/markets/commodities/indias-oil-demand-likely-to-grow-by-410000-barrelsday-in-2027-opec/article71856712.ece": "market",
+    "https://www.thehindubusinessline.com/markets/stock-markets/sebis-sme-ipo-overhaul-to-ease-fundraising-but-liquidity-concerns-remain/article71856590.ece": "market",
     "https://www.thehindubusinessline.com/markets/stock-markets/vertis-infrastructure-trust-files-draft-papers-with-sebi-for-public-invit-ipo/article71856236.ece": "market",
-    "https://www.thehindubusinessline.com/markets/corporate-bond-issuances-may-not-be-met-with-adequate-demand/article71855872.ece": "market",
     "https://www.thehindubusinessline.com/markets/straive-files-draft-papers-for-3000-cr-ipo/article71855862.ece": "market",
     "https://www.thehindubusinessline.com/gold-rate-today/gold-price-today-in-delhi-mumbai-kolkata-chennai-bengaluru-hyderabad-pune-gold-rates-metro-cities-december-25-2026/article71855890.ece": "market",
     "https://www.thehindubusinessline.com/gold-rate-today/gold-price-today-in-coimbatore-nagpur-visakhapatnam-surat-jaipur-lucknow-chandigarh-gold-rates-other-cities-december-25-2026/article71855891.ece": "market",
     "https://www.thehindubusinessline.com/markets/commodities/oil-industry-seeks-removal-of-windfall-tax-on-fuel-exports/article71855657.ece": "market",
     "https://www.thehindubusinessline.com/markets/global-investors-return-to-indian-financial-stocks-favour-banks-over-nbfcs-nuvama/article71855619.ece": "market",
-    "https://www.thehindubusinessline.com/markets/commodities/natural-diamonds-witnessing-an-uptrend-after-slowdown-in-recent-years-says-igi/article71853147.ece": "market",
-    "https://www.thehindubusinessline.com/markets/forex/rupee-may-trade-at-92-94-per-dollar-as-strong-dollar-year-end-demand-weigh-ubi/article71855490.ece": "market",
-    "https://www.thehindubusinessline.com/markets/forex/rbi-sells-238-billion-net-in-spot-forex-market-in-october/article71854138.ece": "market",
-    "https://www.thehindubusinessline.com/economy/agri-business/south-india-tea-output-set-for-a-sharper-decline-in-q1-2027-amid-dry-spell/article71853372.ece": "market",
-    "https://www.thehindubusinessline.com/markets/supreet-chemicals-ipo-leads-subscription-bids-on-closing-day-krishna-buildspace-over-3x-sagar-defence-sails-through/article71852176.ece": "market",
-    "https://www.thehindubusinessline.com/economy/logistics/centre-mulls-cap-on-airlines-bilateral-flying-rights/article71856603.ece": "market",
-    "https://www.thehindubusinessline.com/economy/logistics/drdo-asks-bharat-forge-led-consortium-to-form-spv-for-15000-cr-amca-prototype-deal/article71856587.ece": "market",
-    "https://www.thehindubusinessline.com/economy/agri-business/ubiqedge-eyes-west-asia-africa-to-expand-operations/article71856354.ece": "market",
-    "https://www.livemint.com/market/china-stocks-erase-rally-sparked-by-authorities-rare-midday-vow-11798177918086.html": "watch",
     "https://www.livemint.com/companies/news/why-nvidia-s-70-billion-ai-spending-spree-could-slow-in-2027-after-s-p-downgrade-chip-probe-11798201874054.html": "watch",
+    "https://www.thehindubusinessline.com/markets/corporate-bond-issuances-may-not-be-met-with-adequate-demand/article71855872.ece": "watch",
+    "https://www.thehindubusinessline.com/markets/forex/rupee-may-trade-at-92-94-per-dollar-as-strong-dollar-year-end-demand-weigh-ubi/article71855490.ece": "watch",
+    "https://www.thehindubusinessline.com/economy/indias-msmes-face-292-lakh-crore-credit-gap-despite-growing-digital-and-technological-capabilities-sidbi/article71856634.ece": "watch",
     "https://www.thehindubusinessline.com/markets/commodities/trump-announces-100-tariff-on-anthracite-coal-imports/article71855434.ece": "major",
-    "https://www.thehindubusinessline.com/economy/logistics/ncrtc-signs-10-year-contract-for-unified-system-covering-10000-e-buses-across-100-cities/article71856200.ece": "market",
-    "https://www.thehindubusinessline.com/economy/tiruppur-exports-to-us-eu-markets-may-grow-15-20-in-three-years-tea-president-km-subramanian/article71855709.ece": "market",
-    "https://www.thehindubusinessline.com/economy/digital-transformation-helped-to-bridge-gender-gap-in-financial-inclusion-says-cea-nageswaran/article71855950.ece": "market",
-    "https://www.thehindubusinessline.com/economy/pm-surya-ghar-registrations-to-reopen-on-january-4/article71855944.ece": "market",
-    "https://www.thehindubusinessline.com/economy/logistics/hcc-bags-234-crore-contract-from-ircon-for-sivok-rangpo-railway-project/article71855852.ece": "market",
-    "https://www.thehindubusinessline.com/economy/govt-says-ai-creating-new-job-opportunities-no-data-maintained-on-ai-related-job-losses/article71855793.ece": "market",
-    "https://www.thehindubusinessline.com/economy/gstat-allows-itc-to-bharti-airtel-for-goods-and-services-used-at-cell-sites/article71855683.ece": "market",
-    "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261224~e2c981aef6.en.html": "market",
     "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64256": "market",
     "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64255": "market",
     "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64254": "market",
     "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64253": "market",
     "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64252": "market",
-    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64251": "market",
     "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64250": "market",
     "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64249": "market",
     "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64248": "market",
     "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64247": "market",
-    "https://www.thehindubusinessline.com/economy/indian-exporters-cautious-on-us-tariff-relief-for-silk-apparel-carpets/article71856003.ece": "watch",
-    "https://www.thehindubusinessline.com/economy/india-us-trade-deal-iift-chief-seeks-10-tariff-parity-for-labour-intensive-sectors/article71855735.ece": "watch",
-    "https://www.thehindubusinessline.com/economy/data-centres-nuclear-projects-drive-nearly-half-of-indias-capex-pipeline-raise-concentration-risks-ubi/article71855791.ece": "watch",
-    "https://www.thehindubusinessline.com/economy/logistics/all-flights-at-srinagar-airport-cancelled-due-to-fresh-snowfall/article71855741.ece": "watch"
+    "https://www.thehindubusinessline.com/economy/indian-exporters-cautious-on-us-tariff-relief-for-silk-apparel-carpets/article71856003.ece": "watch"
    }
   }
  },
@@ -393,7 +407,7 @@
   },
   "rates-and-inflation": {
    "day": "2026-12-25",
-   "text": "The US consumer prices rose 3.8% in November, which is a measure of inflation. This rise could cause the rupee to weaken against the US dollar because higher US interest rates typically attract foreign capital away from emerging markets."
+   "text": "The news of cyber attacks hitting several banks could push the prices of Indian sector Government banks downwards. This illustrates how a specific event within the financial system can affect the pricing of shares in that sector."
   }
  },
  "featured": {
