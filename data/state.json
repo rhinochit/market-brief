@@ -1,87 +1,38 @@
 {
  "alerted": [],
  "brief": {
-  "day": "2026-12-26",
-  "time": "13:22",
+  "day": "2026-12-27",
+  "time": "13:21",
   "content": {
-   "overview": "The S&P 500 rose 0.71% on Thursday, while the Shanghai Composite fell 0.73% on Friday. China warned of potential global economic chaos due to US chip legislation. In contrast, the Nikkei 225 fell 0.61% on Friday, and the Hang Seng rose 0.46% on Thursday.",
+   "overview": "The S&P 500 rose 0.71% on Thursday, while the Shanghai Composite fell 0.73% on Friday. The STOXX 600 rose 0.23% on Thursday, and the Nikkei 225 fell 0.61% on Friday. Brent oil fell 2.99% on Thursday due to attacks in the Hormuz region.",
    "whats_new": "",
    "india": {
-    "summary": "The net selling by Foreign Portfolio Investors (FPIs) of \u20b92 trillion could push Nifty prices lower, while the investment of \u20b993,882 crore could push prices higher. The reliance on Chinese goods for Christmas could put downward pressure on the rupee.",
+    "summary": "The decline in India's foreign exchange reserves could push the rupee to weaken, as foreign investors might adjust their risk exposure. The news about Skyroot building a rocket campus could positively affect the IT and Metals sectors. The performance of US tech stocks could affect foreign investors, potentially leading to increased inflows into the Indian IT sector.",
     "watch": [
-     "US tech stock movements: This could affect Indian IT sector prices based on global investor sentiment.",
-     "Global trade uncertainty: This could affect foreign investors, potentially leading to reduced inflows into Indian markets.",
-     "Rupee movement: This could be affected by increased import demand due to reliance on Chinese goods."
+     "The rupee's movement: This will show how foreign investors are adjusting their risk exposure.",
+     "The IT and Metals sectors: These could see positive movement due to the news of a major domestic manufacturing expansion.",
+     "US tech stock performance: This could signal changes in foreign investment flows into the Indian IT sector."
     ]
    },
-   "interactions": "The movement in US tech stocks could affect Indian IT sector prices. Global uncertainty from US chip legislation could affect foreign investors, which in turn influences Indian markets. The rupee's movement is influenced by import demand related to Chinese goods.",
-   "lesson_example": "The rupee weakened 0.09% to 92.93 per US dollar on Saturday, a small move. This reflects the influence of outside forces, as the reliance on Chinese goods could increase import demand, putting downward pressure on the rupee.",
+   "interactions": "The US markets and European markets often move in the same direction. The US has a smaller influence on the movements seen in China, Hong Kong, and India.",
+   "lesson_example": "The Nifty 50 fell 0.96% on Thursday, while the S&P 500 rose 0.71% on Thursday, illustrating how a US market move does not necessarily dictate the Indian market's performance.",
    "events": [
     {
      "sources": [
       {
-       "source": "BBC Business",
-       "title": "China warns of global economic chaos over US chip law",
-       "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
-       "blurb": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
-       "when": "2026-12-25T19:31+05:30"
+       "source": "Mint",
+       "title": "US markets today: NVIDIA, Meta to Tesla \u2014 how Magnificent seven stocks performed in 2026 amid AI scrutiny",
+       "link": "https://www.livemint.com/market/stock-market-news/us-markets-today-nvidia-meta-to-tesla-how-magnificent-seven-stocks-performed-in-2026-amid-ai-scrutiny-11798294896688.html",
+       "blurb": "US markets today: Apple emerged as the group's best performer, gaining around 27.6% in 2026, followed by Amazon and Meta Platforms.",
+       "when": "2026-12-27T10:17+05:30"
       }
      ],
      "topic": "economy",
-     "headline": "China warns of global economic chaos over US chip law.",
-     "summary": "China has issued a warning regarding potential global economic chaos stemming from US chip legislation. This warning follows a comment from Trump acknowledging the legislation could cause a large-scale trade war.",
-     "why_it_matters": "Trade wars and global economic chaos introduce uncertainty, which generally causes investors to reassess risk across different markets.",
-     "how_it_spreads": "Concerns over a large-scale trade war could lead to reduced business confidence globally. This uncertainty may cause investors to pull back capital from riskier assets. Consequently, stock market indices could see downward pressure.",
-     "india_effect": "The uncertainty surrounding global trade could affect foreign investors, potentially leading to reduced inflows into Indian markets.",
-     "place": "China",
-     "affected": [
-      "China",
-      "US"
-     ],
-     "sectors": [],
-     "impact": 3,
-     "severity": "watch",
-     "is_new": true,
-     "region": "China",
-     "lon": 108,
-     "lat": 34,
-     "links": [
-      {
-       "to": 4,
-       "reason": "Both stories relate to geopolitical actions involving China and US chip technology."
-      }
-     ]
-    },
-    {
-     "sources": [
-      {
-       "source": "Mint",
-       "title": "US Markets: Could slowing down AI make Anthropic billions? Why its 2027 safety bet could be a major business opportunity",
-       "link": "https://www.livemint.com/market/stock-market-news/us-markets-could-slowing-down-ai-make-anthropic-billions-why-its-2027-safety-bet-could-be-a-major-business-opportunity-11798251440932.html",
-       "blurb": "Anthropic is testing safeguards to slow AI self-improvement as researchers warn that increasingly capable systems could emerge by 2027.",
-       "when": "2026-12-26T08:41+05:30"
-      },
-      {
-       "source": "Mint",
-       "title": "US markets today: Anthropic vs Nvidia vs Broadcom vs AMD: Which AI chip stock to buy amid Santa rally? Experts' views",
-       "link": "https://www.livemint.com/market/stock-market-news/us-markets-today-anthropic-vs-nvidia-vs-broadcom-vs-amd-which-ai-chip-stock-to-buy-amid-santa-rally-experts-views-11798184828695.html",
-       "blurb": "US markets: AI stocks have experienced heightened volatility in December as investors reassess semiconductor valuations, AI infrastructure spending, geopolitical risks and the sustainability of demand for advanced computing chips.",
-       "when": "2026-12-26T06:30+05:30"
-      },
-      {
-       "source": "Mint",
-       "title": "AI skeptic Michael Burry has found a chip stock to love, and it's his wager on what comes after Nvidia's reign",
-       "link": "https://www.livemint.com/market/big-short-investor-michael-burry-is-buying-broadcom-betting-it-will-thrive-as-nvidias-ai-dominance-fades-11798211420574.html",
-       "blurb": "Big Short investor Michael Burry is buying Broadcom, betting the chipmaker will gain as Nvidia's dominance in the AI market fades.",
-       "when": "2026-12-25T21:03+05:30"
-      }
-     ],
-     "topic": "economy",
-     "headline": "AI chip stock bets amid volatility and slowing AI concerns.",
-     "summary": "US markets saw heightened volatility in December as investors reassessed semiconductor valuations, AI infrastructure spending, geopolitical risks, and the sustainability of demand for advanced computing chips. This is happening as Anthropic tests safeguards to slow AI self-improvement.",
-     "why_it_matters": "Markets care because the valuation of AI-related stocks is being re-evaluated amid concerns about the pace of AI development.",
-     "how_it_spreads": "Investor reassessment of chip valuations could cause shifts in the prices of semiconductor stocks. This sentiment could then influence broader market movements.",
-     "india_effect": "The movement in US tech stocks could affect Indian IT sector prices, potentially pushing them up or down based on global investor sentiment.",
+     "headline": "Magnificent seven stocks showed varied performance amid AI scrutiny.",
+     "summary": "Apple was the best performer among the Magnificent seven stocks in 2026, gaining around 27.6%, followed by Amazon and Meta Platforms.",
+     "why_it_matters": "The performance of these large, influential stocks can signal investor sentiment towards the technology sector.",
+     "how_it_spreads": "Strong performance in major US tech stocks could boost global investor confidence. This confidence may lead to increased capital flows into international markets. This could affect the valuation of technology-related companies globally.",
+     "india_effect": "The performance of US tech stocks could affect foreign investors, potentially leading to increased inflows into the Indian IT sector.",
      "place": "United States",
      "affected": [
       "US",
@@ -90,8 +41,8 @@
      "sectors": [
       "IT"
      ],
-     "impact": 3,
-     "severity": "watch",
+     "impact": 2,
+     "severity": "none",
      "is_new": true,
      "region": "United States",
      "lon": -98,
@@ -101,123 +52,164 @@
     {
      "sources": [
       {
-       "source": "Al Jazeera",
-       "title": "US warship spotted near Cuba as military tensions escalate",
-       "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-clip-us-warship-cuba-military-tensions?traffic_source=rss",
-       "blurb": "US Navy warship Hershel \"Woody\" Williams was spotted off the Cuban coast as tensions rise amid fears of a US strike.",
-       "when": "2026-12-26T10:46+05:30"
-      }
-     ],
-     "topic": "politics and conflict",
-     "headline": "US warship spotted near Cuba as military tensions escalate.",
-     "summary": "A US Navy warship was seen off the coast of Cuba, which is causing military tensions to increase amid concerns about a potential US strike.",
-     "why_it_matters": "Increased military tensions in a major geopolitical area can cause uncertainty in global markets.",
-     "how_it_spreads": "Geopolitical uncertainty can lead to shifts in investor sentiment across global markets. This sentiment shift may influence the trading activity in major indices.",
-     "india_effect": "The effect on Indian markets is likely to be small because the news is focused on a specific regional military situation.",
-     "place": "Gulf states",
-     "affected": [
-      "US",
-      "Europe"
-     ],
-     "sectors": [],
-     "impact": 2,
-     "severity": "watch",
-     "is_new": true,
-     "region": "Gulf states",
-     "lon": 54,
-     "lat": 24,
-     "links": []
-    },
-    {
-     "sources": [
-      {
-       "source": "NYT World",
-       "title": "Russia Hammers Kyiv Minutes After Cease-Fire Ends",
-       "link": "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html",
-       "blurb": "The truce, negotiated by the Trump administration, was the first of three planned for the holiday season.",
-       "when": "2026-12-26T08:22+05:30"
-      },
-      {
-       "source": "BBC World",
-       "title": "Russia strikes leave much of Kyiv without water after Christmas truce ends, says mayor",
-       "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-       "blurb": "One person was killed and 13 others injured in a strike that damaged a residential building and an educational institution, officials say.",
-       "when": "2026-12-26T13:02+05:30"
-      }
-     ],
-     "topic": "politics and conflict",
-     "headline": "Russia strikes Kyiv after truce ends, causing damage and casualties.",
-     "summary": "After a negotiated truce concluded, Russia conducted strikes against Kyiv, resulting in one fatality and thirteen injuries. These strikes damaged a residential building and an educational institution, leaving much of Kyiv without water.",
-     "why_it_matters": "Geopolitical conflicts can introduce uncertainty into global markets, affecting investor sentiment and economic stability.",
-     "how_it_spreads": "Geopolitical instability can cause investors to become risk-averse, leading to selling in various asset classes. This increased caution can put downward pressure on stock prices globally. The uncertainty may also affect commodity prices.",
-     "india_effect": "The impact on Indian markets is likely to be small because the news relates to a specific regional conflict and does not directly involve trade or energy supply chains.",
-     "place": "Ukraine",
-     "affected": [
-      "Europe",
-      "US"
-     ],
-     "sectors": [],
-     "impact": 2,
-     "severity": "watch",
-     "is_new": true,
-     "region": "Ukraine",
-     "lon": 32,
-     "lat": 49,
-     "links": []
-    },
-    {
-     "sources": [
-      {
-       "source": "NYT World",
-       "title": "China Uses Spies, Front Companies and Smugglers in Its Hunt for Taiwan\u2019s Chips",
-       "link": "https://www.nytimes.com/2026/12/25/world/asia/taiwan-chips-spies-smuggling-china-nvidia.html",
-       "blurb": "To lure Taiwan\u2019s engineers and steal its chips, China uses a playbook of poaching, smuggling and spying.",
-       "when": "2026-12-25T10:31+05:30"
+       "source": "FT",
+       "title": "Hormuz attacks cause \u2018catastrophic\u2019 oil spills",
+       "link": "https://www.ft.com/content/ffeec70b-fe7a-4521-8ae0-766c4924646f",
+       "blurb": "Seabed pollution threatens food chain and commercial fish stocks",
+       "when": "2026-12-27T10:30+05:30"
       }
      ],
      "topic": "economy",
-     "headline": "China uses spies and front companies to hunt for Taiwan's chips.",
-     "summary": "China is reportedly using a combination of poaching, smuggling, and spying to try and lure Taiwan's engineers and steal its semiconductor chips.",
-     "why_it_matters": "This situation matters because it relates to the technology and manufacturing capabilities of a key global player in the semiconductor industry.",
-     "how_it_spreads": "Geopolitical tensions surrounding advanced chip technology could affect investor sentiment globally. This sentiment shift could then influence the trading activity in major stock exchanges.",
-     "india_effect": "The effect on India could be small because the news is focused on specific geopolitical actions rather than immediate economic data. However, increased global uncertainty could affect foreign investors.",
-     "place": "China",
+     "headline": "Hormuz attacks cause 'catastrophic' oil spills.",
+     "summary": "Attacks in the Hormuz region have led to severe oil spills, which threaten the food chain and commercial fish stocks.",
+     "why_it_matters": "Oil spills can disrupt global energy supplies and increase the cost of crude oil.",
+     "how_it_spreads": "The threat to oil supply could cause crude oil prices to rise. This rise in oil prices increases the cost of transportation and production across industries. Higher input costs can then affect the prices of goods and services.",
+     "india_effect": "Brent oil fell 2.99% on Thursday, which suggests that the immediate impact on oil costs might be muted, meaning the effect on India's prices could be small.",
+     "place": "Hong Kong",
      "affected": [
-      "Hong Kong"
+      "China",
+      "Japan"
      ],
-     "sectors": [],
+     "sectors": [
+      "Energy"
+     ],
      "impact": 2,
      "severity": "watch",
      "is_new": true,
-     "region": "China",
-     "lon": 108,
-     "lat": 34,
+     "region": "Hong Kong",
+     "lon": 114,
+     "lat": 22.3,
      "links": []
     },
     {
      "sources": [
       {
        "source": "Mint",
-       "title": "The near 94,000-crore cushion to India's FPI sell-off",
-       "link": "https://www.livemint.com/market/foreign-investors-fpi-stock-exchanges-equity-primary-market-ipo-11798179539536.html",
-       "blurb": "While FPIs sold a net \u20b92 trillion worth of shares on stock exchanges through 24 December, they invested \u20b993,882 crore through the primary market and other routes",
-       "when": "2026-12-26T06:00+05:30"
+       "title": "US markets today: Anti-AI stock Xerox jumps 138%, Kodak rises 25% in 6 straight sessions; will rally continue? Explained",
+       "link": "https://www.livemint.com/market/stock-market-news/us-markets-today-anti-ai-stock-xerox-jumps-138-kodak-rises-25-in-6-straight-sessions-will-rally-continue-explained-11798288984688.html",
+       "blurb": "US markets today: In six straight sessions, Kodak stock prices have appreciated from $8.87 to $11.16 per stock, logging a 25% rise",
+       "when": "2026-12-26T19:03+05:30"
       }
      ],
      "topic": "economy",
-     "headline": "FPIs sold \u20b92 trillion, but invested \u20b993,882 crore.",
-     "summary": "Foreign Portfolio Investors (FPIs) sold a net worth of \u20b92 trillion in shares on stock exchanges on December 24th. However, they also invested \u20b993,882 crore through the primary market and other channels.",
-     "why_it_matters": "This shows a mixed activity from foreign investors, as selling shares is typically seen as negative sentiment, while investing in the primary market is positive.",
-     "how_it_spreads": "The net selling by FPIs could put downward pressure on stock prices. Conversely, the investment through the primary market could provide some support to the market.",
-     "india_effect": "This directly affects foreign investors, and the net selling could push prices lower, while the investment could push prices higher.",
-     "place": "India",
+     "headline": "Kodak stock rises 25% in six straight sessions.",
+     "summary": "Kodak stock prices have appreciated by 25% over six consecutive sessions, moving from $8.87 to $11.16 per stock.",
+     "why_it_matters": "This significant price movement in a single stock could influence investor sentiment in the broader market.",
+     "how_it_spreads": "A large, sustained rise in a specific stock can attract attention from investors looking at similar companies. This increased focus may lead to broader sector interest. Consequently, this could affect related market indices.",
+     "india_effect": "This news is likely to have a small effect on Indian markets because it relates to a single stock in the US.",
+     "place": "United States",
      "affected": [
-      "India"
+      "US",
+      "Hong Kong"
      ],
      "sectors": [],
      "impact": 2,
      "severity": "none",
-     "is_new": false,
+     "is_new": true,
+     "region": "United States",
+     "lon": -98,
+     "lat": 39,
+     "links": []
+    },
+    {
+     "sources": [
+      {
+       "source": "BBC World",
+       "title": "Hezbollah's top military commander killed in Israeli air strike",
+       "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+       "blurb": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+       "when": "2026-12-27T12:18+05:30"
+      },
+      {
+       "source": "Al Jazeera",
+       "title": "Israeli strike targeting Hezbollah commander threatens \u201cfragile\u201d truce",
+       "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/israeli-strike-targeting-hezbollah-commander-threatens-fragile-truce-2?traffic_source=rss",
+       "blurb": "An Israeli strike targeting Hezbollah commander Bilal Abu Issa threatens to break Lebanon\u2019s fragile truce.",
+       "when": "2026-12-27T08:51+05:30"
+      },
+      {
+       "source": "Al Jazeera",
+       "title": "Targeted Israeli strike kills Hezbollah\u2019s chief of staff near Beirut",
+       "link": "https://www.aljazeera.com/news/2026/12/27/israel-says-hezbollahs-chief-of-staff-targeted-in-strike-near-beirut?traffic_source=rss",
+       "blurb": "The attack on Bilal Abu Issa was 'to remove an immediate threat', Israel's military says.",
+       "when": "2026-12-27T08:41+05:30"
+      }
+     ],
+     "topic": "politics and conflict",
+     "headline": "Israeli strike kills Hezbollah commander, threatening truce.",
+     "summary": "An Israeli air strike targeted Hezbollah's chief of staff near Beirut, killing Bilal Abu Issa. Israel stated the attack was to remove an immediate threat.",
+     "why_it_matters": "This targeted strike could threaten the fragile truce in Lebanon.",
+     "how_it_spreads": "Geopolitical tensions rising from the strike could cause uncertainty in regional markets. This uncertainty may lead to shifts in investor sentiment across global exchanges.",
+     "india_effect": "The effect on Indian markets is likely to be small because the news is focused on regional Middle Eastern conflicts.",
+     "place": "Lebanon and Syria",
+     "affected": [
+      "Hong Kong"
+     ],
+     "sectors": [],
+     "impact": 2,
+     "severity": "watch",
+     "is_new": true,
+     "region": "Lebanon and Syria",
+     "lon": 37,
+     "lat": 34.5,
+     "links": []
+    },
+    {
+     "sources": [
+      {
+       "source": "Mint",
+       "title": "India's forex reserves fall by $1.17 billion: Why gold holdings dragged down the RBI's kitty",
+       "link": "https://www.livemint.com/market/commodities/indias-forex-reserves-fall-by-1-17-billion-why-gold-holdings-dragged-down-the-rbis-kitty-11798301626467.html",
+       "blurb": "India's forex reserves fell to $700.87 billion as a $2.1 billion decline in gold holdings outweighed gains in foreign currency assets.",
+       "when": "2026-12-26T21:51+05:30"
+      }
+     ],
+     "topic": "economy",
+     "headline": "India's forex reserves fell by $1.17 billion.",
+     "summary": "India's foreign exchange reserves decreased to $700.87 billion. This decline occurred because a $2.1 billion drop in gold holdings was larger than the increase seen in foreign currency assets.",
+     "why_it_matters": "Forex reserves are a measure of a country's ability to meet its international financial obligations. Changes in these reserves can signal shifts in the nation's external financial stability.",
+     "how_it_spreads": "A fall in forex reserves could potentially affect investor confidence in the nation's financial stability. This reduced confidence may cause investors to re-evaluate their holdings in local assets. Consequently, this could influence the flow of capital into the market.",
+     "india_effect": "This news could push the rupee to weaken, as foreign investors might adjust their risk exposure. The effect is likely to be small as the change is related to gold holdings rather than immediate trade imbalances.",
+     "place": "India",
+     "affected": [
+      "Hong Kong"
+     ],
+     "sectors": [],
+     "impact": 2,
+     "severity": "none",
+     "is_new": true,
+     "region": "India",
+     "lon": 78,
+     "lat": 22,
+     "links": []
+    },
+    {
+     "sources": [
+      {
+       "source": "Mint Companies",
+       "title": "India's first space unicorn Skyroot to build  \u20b9400 crore rocket campus in Andhra Pradesh: What's inside?",
+       "link": "https://www.livemint.com/companies/news/indias-first-space-unicorn-skyroot-to-build-400-crore-rocket-campus-in-andhra-pradesh-whats-inside-11798288832269.html",
+       "blurb": "Spread across 294.67 acres, the proposed facility is expected to become one of the world's largest integrated rocket manufacturing and testing campuses of its kind.",
+       "when": "2026-12-26T18:35+05:30"
+      }
+     ],
+     "topic": "economy",
+     "headline": "Space unicorn Skyroot to build large rocket campus in Andhra Pradesh.",
+     "summary": "Skyroot, India's first space unicorn, plans to construct a \u20b9400 crore rocket campus spanning 294.67 acres in Andhra Pradesh. This facility is anticipated to become a major global integrated rocket manufacturing and testing site.",
+     "why_it_matters": "The establishment of such a large-scale, advanced manufacturing and testing facility in the space sector could signal significant growth and investment in India's high-technology industries.",
+     "how_it_spreads": "Positive news regarding major infrastructure investment in a high-tech sector may increase investor confidence in related industries. This increased confidence could lead to higher valuations for companies involved in aerospace and advanced manufacturing. Consequently, this could influence the stock prices of these sectors.",
+     "india_effect": "This news could positively affect the IT and Metals sectors, as advanced manufacturing often requires specialized technology and materials. The effect is likely to be a small one, as the news is specific to one company's expansion.",
+     "place": "India",
+     "affected": [
+      "India"
+     ],
+     "sectors": [
+      "IT",
+      "Metals"
+     ],
+     "impact": 2,
+     "severity": "none",
+     "is_new": true,
      "region": "India",
      "lon": 78,
      "lat": 22,
@@ -227,99 +219,84 @@
      "sources": [
       {
        "source": "NYT World",
-       "title": "Japan Will Pay 50 Percent More for U.S. Troop Presence",
-       "link": "https://www.nytimes.com/2026/12/25/world/asia/japan-us-american-military-troops.html",
-       "blurb": "Under heavy pressure from the Trump administration, Japan committed to a record payment increase over the next five years, despite a heavy debt load.",
-       "when": "2026-12-25T12:18+05:30"
+       "title": "In Shenzhen\u2019s Electronics Bazaar, a Chinese Dream and a U.S. Headache",
+       "link": "https://www.nytimes.com/2026/12/27/world/asia/china-russia-shenzhen-chips.html",
+       "blurb": "The city\u2019s hardware market celebrates grit and self-made fortunes. It is also where parts for Russia\u2019s war machine can change hands.",
+       "when": "2026-12-27T10:31+05:30"
       }
      ],
      "topic": "politics and conflict",
-     "headline": "Japan commits to record payment increase for U.S. troop presence.",
-     "summary": "Japan agreed to increase its payments to the U.S. by 50 percent over the next five years. This commitment comes under pressure from the Trump administration.",
-     "why_it_matters": "This news relates to international financial commitments, which could affect global investor sentiment.",
-     "how_it_spreads": "Increased international financial commitments can affect the perceived stability of global economies. This could influence the flow of foreign investment across markets. Such shifts in capital flows can impact stock valuations.",
-     "india_effect": "The effect on India is likely to be small because this is a bilateral agreement between Japan and the US, and there is no direct link to Indian trade or finance.",
-     "place": "Japan",
+     "headline": "Chinese hardware market shows grit; parts for Russia's war machine trade.",
+     "summary": "The electronics bazaar in Shenzhen is noted for celebrating self-made fortunes while also being a location where components for Russia's military can be exchanged.",
+     "why_it_matters": "The trading of components for a military machine could affect global trade dynamics and sanctions compliance.",
+     "how_it_spreads": "News about the trade of military components may cause uncertainty regarding international trade regulations. This uncertainty could lead to shifts in investor sentiment across global markets. Such shifts could then influence the valuation of stocks.",
+     "india_effect": "This news may have a small effect on Indian markets because the direct link to Indian trade or sectors is not specified.",
+     "place": "China",
      "affected": [
       "Hong Kong"
      ],
      "sectors": [],
-     "impact": 2,
+     "impact": 1,
      "severity": "none",
      "is_new": true,
-     "region": "Japan",
-     "lon": 138,
-     "lat": 36,
-     "links": []
-    },
-    {
-     "sources": [
-      {
-       "source": "Nikkei Asia",
-       "title": "India's Christmas shaped by artisans, interfaith shoppers and Chinese goods",
-       "link": "https://asia.nikkei.com/spotlight/society/india-s-christmas-shaped-by-artisans-interfaith-shoppers-and-chinese-goods",
-       "blurb": "",
-       "when": ""
-      }
-     ],
-     "topic": "economy",
-     "headline": "Artisans, shoppers, and Chinese goods shape India's Christmas.",
-     "summary": "The Christmas period in India is being influenced by local artisans, shoppers, and goods imported from China.",
-     "why_it_matters": "This news could suggest shifts in consumer spending patterns and import dependencies within the Indian economy.",
-     "how_it_spreads": "Changes in consumer spending habits could affect demand across various retail sectors. Increased reliance on imports could influence trade balances. This could subsequently impact the currency's value.",
-     "india_effect": "The reliance on Chinese goods could affect the rupee by increasing import demand, potentially putting downward pressure on the rupee.",
-     "place": "India",
-     "affected": [
-      "India"
-     ],
-     "sectors": [
-      "Consumer goods"
-     ],
-     "impact": 2,
-     "severity": "none",
-     "is_new": true,
-     "region": "India",
-     "lon": 78,
-     "lat": 22,
+     "region": "China",
+     "lon": 108,
+     "lat": 34,
      "links": []
     }
    ],
    "levels": {
     "https://www.nytimes.com/2026/12/25/business/qatar-lng-us-iran-war.html": "market",
-    "https://www.nytimes.com/2026/12/25/world/asia/japan-us-american-military-troops.html": "market",
-    "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss": "market",
-    "https://www.nytimes.com/2026/12/25/business/russia-drones-europe-companies-defense.html": "watch",
-    "https://www.nytimes.com/2026/12/25/world/europe/serbia-blasts-russia-armenia-moldova.html": "watch",
-    "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss": "watch",
-    "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss": "watch",
-    "https://www.nytimes.com/2026/12/25/business/persian-gulf-ai-export-controls.html": "major",
-    "https://www.nytimes.com/2026/12/25/world/asia/taiwan-chips-spies-smuggling-china-nvidia.html": "major",
+    "https://www.nytimes.com/2026/12/24/technology/nvidia-supermicro-chip-smuggling.html": "market",
+    "https://www.nytimes.com/2026/12/27/world/asia/china-russia-shenzhen-chips.html": "market",
+    "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss": "market",
+    "https://www.bbc.co.uk/news/videos/c39wwl2kqvyqo?at_medium=RSS&at_campaign=rss": "market",
+    "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss": "market",
+    "https://www.nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html": "watch",
+    "https://www.nytimes.com/2026/12/22/world/middleeast/what-to-know-about-the-anti-government-protests-in-israel.html": "watch",
+    "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss": "watch",
+    "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss": "watch",
+    "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss": "watch",
+    "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss": "watch",
+    "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss": "watch",
+    "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss": "watch",
+    "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss": "watch",
     "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html": "major",
-    "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss": "major",
-    "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss": "major",
-    "https://www.cnbc.com/2026/12/25/copper-prices-supply-mining.html": "market",
-    "https://www.ft.com/content/9e6def1b-13f7-42bb-899a-a4dd7c20beda?syn-25a6b1a6=1": "market",
-    "https://www.ft.com/content/394c81c5-5f26-4f86-a682-5a9c3c519cee?syn-25a6b1a6=1": "market",
-    "https://www.ft.com/content/07765ca9-1f3a-4a12-be50-782b84ca906e?syn-25a6b1a6=1": "market",
-    "https://www.aljazeera.com/video/newsfeed/2026/12/26/hezbollah-supporters-clash-with-security-forces-in-beirut-after-christmas?traffic_source=rss": "watch",
-    "https://www.aljazeera.com/news-analysis/2026/12/26/war-and-inflation-define-uncertain-future-prospects-for-iranians?traffic_source=rss": "watch",
-    "https://www.aljazeera.com/news/2026/12/26/government-versus-hezbollah-can-lebanons-political-system-change?traffic_source=rss": "watch",
-    "https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-clip-us-warship-cuba-military-tensions?traffic_source=rss": "major",
-    "https://www.livemint.com/companies/company-results/sarvam-ai-fy26-results-net-loss-widens-to-rs-366-crore-as-gpu-and-infrastructure-spending-surges-sixfold-11798206186911.html": "market",
-    "https://www.thehindubusinessline.com/markets/commodities/indias-oil-demand-likely-to-grow-by-410000-barrelsday-in-2027-opec/article71856712.ece": "market",
-    "https://www.thehindubusinessline.com/markets/stock-markets/sebis-sme-ipo-overhaul-to-ease-fundraising-but-liquidity-concerns-remain/article71856590.ece": "market",
-    "https://www.thehindubusinessline.com/markets/stock-markets/vertis-infrastructure-trust-files-draft-papers-with-sebi-for-public-invit-ipo/article71856236.ece": "market",
-    "https://www.thehindubusinessline.com/markets/straive-files-draft-papers-for-3000-cr-ipo/article71855862.ece": "market",
-    "https://www.thehindubusinessline.com/gold-rate-today/gold-price-today-in-delhi-mumbai-kolkata-chennai-bengaluru-hyderabad-pune-gold-rates-metro-cities-december-25-2026/article71855890.ece": "market",
-    "https://www.thehindubusinessline.com/gold-rate-today/gold-price-today-in-coimbatore-nagpur-visakhapatnam-surat-jaipur-lucknow-chandigarh-gold-rates-other-cities-december-25-2026/article71855891.ece": "market",
-    "https://www.thehindubusinessline.com/markets/commodities/oil-industry-seeks-removal-of-windfall-tax-on-fuel-exports/article71855657.ece": "market",
-    "https://www.thehindubusinessline.com/markets/global-investors-return-to-indian-financial-stocks-favour-banks-over-nbfcs-nuvama/article71855619.ece": "market",
-    "https://www.thehindubusinessline.com/markets/forex/rupee-may-trade-at-92-94-per-dollar-as-strong-dollar-year-end-demand-weigh-ubi/article71855490.ece": "market",
-    "https://www.thehindubusinessline.com/economy/indias-msmes-face-292-lakh-crore-credit-gap-despite-growing-digital-and-technological-capabilities-sidbi/article71856634.ece": "market",
-    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64256": "market",
-    "https://www.thehindubusinessline.com/markets/corporate-bond-issuances-may-not-be-met-with-adequate-demand/article71855872.ece": "watch",
-    "https://www.thehindubusinessline.com/economy/logistics/all-flights-suspended-at-srinagar-airport-for-2nd-consecutive-day-amid-snowfall/article71858397.ece": "watch",
-    "https://www.thehindubusinessline.com/markets/commodities/trump-announces-100-tariff-on-anthracite-coal-imports/article71855434.ece": "major"
+    "https://www.nytimes.com/2026/12/26/world/middleeast/iran-allied-militia-warns-residents-near-us-embassy-in-iraq-to-evacuate.html": "major",
+    "https://www.nytimes.com/2026/12/26/world/europe/russia-siberia-village-ukraine-war-dead.html": "major",
+    "https://www.nytimes.com/2026/12/26/world/middleeast/christians-have-lived-in-gaza-for-about-2000-years-they-wonder-how-much-longer.html": "major",
+    "https://www.nytimes.com/2026/12/26/world/middleeast/israel-hezbollah-lebanon.html": "major",
+    "https://www.nytimes.com/2026/12/26/world/middleeast/houthi-attack-deaths-saudi-arabia.html": "major",
+    "https://www.ft.com/content/688da54d-66e7-4abe-8309-915ecbc58cbc?syn-25a6b1a6=1": "market",
+    "https://www.ft.com/content/b309b210-a415-445e-aaf2-13923d47ec46?syn-25a6b1a6=1": "market",
+    "https://www.ft.com/content/62fbc01d-3731-4501-a279-90d833a1917b?syn-25a6b1a6=1": "market",
+    "https://www.ft.com/content/c2084863-c2c0-41ab-b0be-40e166a62491?syn-25a6b1a6=1": "market",
+    "https://www.ft.com/content/ffeec70b-fe7a-4521-8ae0-766c4924646f": "market",
+    "https://www.ft.com/content/66f35b8f-34dd-437b-bbd6-c31f81150dd5?syn-25a6b1a6=1": "market",
+    "https://asia.nikkei.com/business/automobiles/japan-automakers-double-lineup-of-foreign-built-cars-sold-at-home": "market",
+    "https://www.cnbc.com/2026/12/26/us-cuba-navy-warship.html": "watch",
+    "https://www.cnbc.com/2026/12/27/autos-china-copycat-cars-byd-jlr-evs.html": "watch",
+    "https://www.ft.com/content/c33093f5-6156-467f-97ab-842d99cb154c?syn-25a6b1a6=1": "watch",
+    "https://www.ft.com/content/7112a3c2-2f12-4a49-8ab3-18fa58577363?syn-25a6b1a6=1": "watch",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/27/israel-releases-footage-of-deadly-airstrike-in-southern-syria?traffic_source=rss": "watch",
+    "https://www.aljazeera.com/news/2026/12/27/could-sudans-eastern-front-trigger-a-wider-regional-conflict?traffic_source=rss": "watch",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/27/clashes-erupt-at-anti-government-protests-in-israel?traffic_source=rss": "watch",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/27/israeli-strike-targeting-hezbollah-commander-threatens-fragile-truce-2?traffic_source=rss": "major",
+    "https://www.aljazeera.com/news/2026/12/27/israel-says-hezbollahs-chief-of-staff-targeted-in-strike-near-beirut?traffic_source=rss": "major",
+    "https://www.livemint.com/market/stock-market-news/fpis-turn-cautious-after-record-november-buying-what-will-drive-2027-flows-as-nifty-falls-3-2-in-2026-11798352460156.html": "market",
+    "https://www.livemint.com/market/stock-market-news/us-markets-today-nvidia-meta-to-tesla-how-magnificent-seven-stocks-performed-in-2026-amid-ai-scrutiny-11798294896688.html": "market",
+    "https://www.livemint.com/market/stock-market-news/micron-sk-hynix-sandisk-after-a-2026-27-rally-why-memory-stocks-could-face-a-tough-year-in-2028-11798336474312.html": "market",
+    "https://www.livemint.com/market/stock-market-news/us-markets-nvidia-stock-has-fallen-27-in-2026-but-wall-street-sees-69-upside-why-are-40-analysts-still-bullish-11798333713768.html": "market",
+    "https://www.livemint.com/market/commodities/indias-forex-reserves-fall-by-1-17-billion-why-gold-holdings-dragged-down-the-rbis-kitty-11798301626467.html": "market",
+    "https://www.livemint.com/market/stock-market-news/us-markets-today-anti-ai-stock-xerox-jumps-138-kodak-rises-25-in-6-straight-sessions-will-rally-continue-explained-11798288984688.html": "market",
+    "https://www.livemint.com/companies/news/oracles-ai-growth-is-strong-but-can-it-overcome-rising-debt-and-negative-cash-flow-11798344227707.html": "market",
+    "https://www.livemint.com/companies/merger-news-tata-steel-receives-nclt-order-copy-approving-neelachal-ispat-merger-with-itself-11798341247023.html": "market",
+    "https://www.livemint.com/companies/news/cred-gets-rbi-approval-to-acquire-100-stake-in-nbfc-newtap-finance-heres-what-it-means-11798338211842.html": "market",
+    "https://www.livemint.com/companies/news/drdo-asks-bharat-forge-led-consortium-to-form-spv-for-15-000-crore-amca-fighter-prototype-project-11798306826447.html": "market",
+    "https://asia.nikkei.com/business/energy/middle-east-lng-shipping-recovers-to-50-of-precrisis-level": "watch",
+    "https://asia.nikkei.com/business/markets/property/myanmar-property-boom-at-crossroads-as-construction-delays-sap-confidence": "watch",
+    "https://asia.nikkei.com/business/transportation/japan-eyes-3.7bn-in-investment-to-revive-lng-carrier-construction": "watch",
+    "https://www.livemint.com/companies/news/it-giants-infosys-tcs-see-over-90-fall-in-new-h-1b-registrations-after-trump-imposed-100-000-fee-what-data-reveal-11798338518450.html": "major"
    }
   }
  },
@@ -347,10 +324,14 @@
   "rupee-oil-foreign-money": {
    "day": "2026-12-26",
    "text": "The rupee weakened 0.09% to 92.93 per US dollar on Saturday, a small move. This reflects the influence of outside forces, as the reliance on Chinese goods could increase import demand, putting downward pressure on the rupee."
+  },
+  "overnight-moves": {
+   "day": "2026-12-27",
+   "text": "The Nifty 50 fell 0.96% on Thursday, while the S&P 500 rose 0.71% on Thursday, illustrating how a US market move does not necessarily dictate the Indian market's performance."
   }
  },
  "featured": {
-  "day": "2026-12-26",
-  "slug": "rupee-oil-foreign-money"
+  "day": "2026-12-27",
+  "slug": "overnight-moves"
  }
 }
