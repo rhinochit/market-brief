@@ -2,56 +2,56 @@
  "alerted": [],
  "brief": {
   "day": "2026-12-29",
-  "time": "21:00",
+  "time": "23:48",
   "content": {
-   "overview": "Global markets saw mixed movement as the S&P 500 fell 0.19% and the STOXX 600 fell 0.03% on Tuesday. The Shanghai Composite rose 0.25% and the Hang Seng rose 0.50% on Tuesday. The Nifty 50 fell 0.46% on Tuesday, influenced by rising crude oil prices, the weakening rupee, and climbing US Treasury yields.",
-   "whats_new": "The rupee weakened 0.79% to 93.57 per US dollar on Tuesday, which is different from earlier today when the rupee was mentioned in relation to gold price rises.",
+   "overview": "Global markets saw mixed movement as the S&P 500 fell 0.42% and the STOXX 600 rose 0.07%. The Nifty 50 fell 0.46%, while the rupee weakened 0.78% to 93.57 per US dollar. These movements were influenced by factors including rising crude oil prices, rupee depreciation, and elevated US Treasury yields.",
+   "whats_new": "The Nifty 50 fell 0.46% on Tuesday, while the Sensex and Nifty fell on Tuesday, with the rupee weakening to a six-week low.",
    "india": {
-    "summary": "The Nifty 50 fell 0.46% on Tuesday, and the Bank Nifty fell 0.86% on Tuesday, which could suggest investor caution. The rupee weakening by 0.79% to 93.57 per US dollar could push the cost of imported goods higher, potentially affecting the Energy sector. Furthermore, the higher US Treasury yields could cause foreign funds to remain net short in Indian index futures.",
+    "summary": "The fall in the Nifty 50 by 0.46% shows a direct negative pressure on domestic equity prices, which could be amplified by the weakening rupee. The weakening rupee could push prices higher for imports, and the fall in the Nifty 50 suggests caution for domestic equity investors. The news of Solar Industries securing defence export orders could positively affect the Metals sector.",
     "watch": [
-     "The India VIX rose 1.14% on Tuesday, which indicates increased market uncertainty.",
-     "Foreign funds (FII) being net short in Indian index futures suggests continued selling pressure from international investors.",
-     "The Nifty options put-call ratio of 0.71 suggests that market participants are currently more bullish than bearish."
+     "The RBI's Variable Rate Repo auction on December 30, 2026, as it may affect the cost of borrowing for banks.",
+     "The direction of Brent oil prices, as the fall in oil prices could push down the cost of energy inputs for Indian businesses.",
+     "The performance of Indian sector Government banks, as the RBI auction may influence their borrowing costs."
     ]
    },
-   "interactions": "The US markets' performance often influences foreign investors, which in turn can affect the flow of capital into India. The weakening rupee is influenced by global factors, and this depreciation can push the cost of imports higher for Indian sectors. Generally, the US and European markets tend to move in tandem.",
-   "lesson_example": "The decline in the Nifty 50 and the Sensex was influenced by rising crude oil prices, the depreciation of the rupee, and higher US Treasury yields, demonstrating how multiple channels of a global event impact local prices.",
+   "interactions": "The weakening rupee is influenced by global risk sentiment, which could affect foreign investors' decisions. The fall in Brent oil prices could push down the cost of energy inputs for Indian businesses. The US strikes on Cuba may increase shipping costs, which could push energy prices higher in India.",
+   "lesson_example": "The weakening rupee by 0.78% to 93.57 per US dollar on Tuesday suggests that capital flows are sensitive to global risk sentiment, which is one of the channels that carry a conflict into market prices.",
    "events": [
     {
      "sources": [
-      {
-       "source": "BusinessLine Markets",
-       "title": "Sensex today | Stock Market Highlights: Sensex closed at 0.41%, Nifty down at 0.46% due to rising crude prices, rupee depreciation, elevated US Treasury yields",
-       "link": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-29th-december-2026/article71865352.ece",
-       "blurb": "Sensex, Nifty, Share Prices HIGHLIGHTS: Market benchmark indices Sensex and Nifty close in red on Tuesday as rising crude oil prices, rupee depreciation, and elevated US Treasury yields weigh investor sentiments",
-       "when": "2026-12-29T16:23+05:30"
-      },
       {
        "source": "BusinessLine Markets",
        "title": "Sensex, Nifty fall on F&O expiry; rupee weakens to six-week low",
        "link": "https://www.thehindubusinessline.com/markets/sensex-nifty-fall-on-fo-expiry-rupee-weakens-to-six-week-low/article71868474.ece",
        "blurb": "Sell-off in banking stocks, rising crude oil prices and rupee depreciation also weigh on markets",
        "when": "2026-12-29T20:50+05:30"
+      },
+      {
+       "source": "BusinessLine Markets",
+       "title": "Sensex today | Stock Market Highlights: Sensex closed at 0.41%, Nifty down at 0.46% due to rising crude prices, rupee depreciation, elevated US Treasury yields",
+       "link": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-29th-december-2026/article71865352.ece",
+       "blurb": "Sensex, Nifty, Share Prices HIGHLIGHTS: Market benchmark indices Sensex and Nifty close in red on Tuesday as rising crude oil prices, rupee depreciation, and elevated US Treasury yields weigh investor sentiments",
+       "when": "2026-12-29T16:23+05:30"
       }
      ],
      "topic": "economy",
-     "headline": "Sensex and Nifty fall as crude prices rise, rupee weakens, and US yields climb.",
-     "summary": "The Sensex closed at 0.41% and the Nifty fell 0.46% on Tuesday. This decline was influenced by rising crude oil prices, the depreciation of the rupee, and higher US Treasury yields.",
-     "why_it_matters": "These factors affect the cost of energy, the value of the rupee against the dollar, and global interest rate expectations, which influence investor sentiment.",
-     "how_it_spreads": "Rising crude oil prices increase operational costs for businesses. The rupee weakening means that imports become more expensive in rupee terms. Elevated US Treasury yields can draw foreign investment away from emerging markets.",
-     "india_effect": "The rupee weakening by 0.79% to 93.57 per US dollar could push prices higher for imports, which may affect the Energy sector. The higher US Treasury yields could cause foreign funds to remain net short in Indian index futures.",
+     "headline": "Sensex, Nifty fall; rupee weakens on F&O expiry, crude, and yields.",
+     "summary": "The Sensex and Nifty fell on Tuesday, with the rupee weakening to a six-week low. This movement was influenced by factors including rising crude oil prices, rupee depreciation, and elevated US Treasury yields.",
+     "why_it_matters": "Markets react to these factors because changes in oil prices affect production costs, rupee strength affects import/export competitiveness, and US yields influence global capital flows.",
+     "how_it_spreads": "Rising crude oil prices increase operational costs for businesses, which can put downward pressure on company earnings. The weakening rupee makes imports more expensive, while higher US yields can pull foreign investment out of emerging markets.",
+     "india_effect": "The weakening rupee could push prices higher for imports, and the fall in the Nifty 50 by 0.46% shows a direct negative pressure on domestic equity prices.",
      "place": "India",
      "affected": [
       "Hong Kong",
       "India"
      ],
      "sectors": [
-      "Energy",
+      "Government banks",
       "Financial services"
      ],
      "impact": 3,
      "severity": "none",
-     "is_new": true,
+     "is_new": false,
      "region": "India",
      "lon": 78,
      "lat": 22,
@@ -59,6 +59,117 @@
     },
     {
      "sources": [
+      {
+       "source": "NYT Business",
+       "title": "Cuba Strike Threatens Key U.S. Oil and Gas Shipping Route",
+       "link": "https://www.nytimes.com/2026/12/29/business/trump-cuba-strikes-us-oil-gas-shipping.html",
+       "blurb": "Rising tensions in the waterways around Cuba, which carry a large share of U.S. energy shipments, could increase insurance and freight costs, according to analysts.",
+       "when": "2026-12-29T23:01+05:30"
+      },
+      {
+       "source": "NYT World",
+       "title": "Live Updates: U.S. and Cuba Spar at U.N. Meeting",
+       "link": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump",
+       "blurb": "The U.S. ambassador defended the internationally condemned strikes in Havana, while the representative from Cuba said it was a peaceful country with no intention or ability to attack the U.S.",
+       "when": "2026-12-29T23:27+05:30"
+      },
+      {
+       "source": "NYT World",
+       "title": "Trump\u2019s Strike on Cuba Could Embolden China on Taiwan",
+       "link": "https://www.nytimes.com/2026/12/29/world/asia/trump-cuba-taiwan-china.html",
+       "blurb": "Xi Jinping could use President Trump\u2019s claim to dominance over the Western Hemisphere to assert Chinese power in Asia.",
+       "when": "2026-12-29T22:17+05:30"
+      },
+      {
+       "source": "NYT World",
+       "title": "Strikes on Cuba Highlight Latin America\u2019s Split Over U.S. Policy",
+       "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-attack-trump-latin-america.html",
+       "blurb": "On Monday, several right-wing American allies \u2014 joining left-wing critics \u2014 expressed concern over U.S. military action in Havana.",
+       "when": "2026-12-29T13:03+05:30"
+      }
+     ],
+     "topic": "economy",
+     "headline": "Cuba strike threat could raise U.S. oil and gas shipping costs.",
+     "summary": "Rising tensions around Cuba, which is a key route for U.S. energy shipments, may increase the costs associated with insurance and freight.",
+     "why_it_matters": "Increased shipping and insurance costs for energy commodities could affect global commodity prices.",
+     "how_it_spreads": "The threat of strikes could lead to higher insurance premiums for shipping vessels. This increased cost is then passed on to the price of transported goods, including oil.",
+     "india_effect": "Brent oil fell 2.98% on Tuesday, but any future increase in oil costs due to this situation would push energy prices higher in India.",
+     "place": "Hong Kong",
+     "affected": [
+      "US",
+      "China"
+     ],
+     "sectors": [
+      "Energy"
+     ],
+     "impact": 3,
+     "severity": "watch",
+     "is_new": true,
+     "region": "Hong Kong",
+     "lon": 114,
+     "lat": 22.3,
+     "links": []
+    },
+    {
+     "sources": [
+      {
+       "source": "BBC World",
+       "title": "Democrats push war powers measure after Trump's strikes on Cuba",
+       "link": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
+       "blurb": "Top Democrats say they are unsatisfied with the Trump administration's justification for the strikes and threatened to curb military funding.",
+       "when": "2026-12-29T07:11+05:30"
+      },
+      {
+       "source": "CNBC",
+       "title": "Cuba posed \u2018direct threat to our homeland\u2019, says Trump after U.S. attacks island",
+       "link": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html",
+       "blurb": "Trump called the strike on Cuba a \"complete success,\" but suggested that further U.S. military action was still on the table.",
+       "when": "2026-12-29T18:41+05:30"
+      },
+      {
+       "source": "FT",
+       "title": "Why did the US really attack Cuba?",
+       "link": "https://www.ft.com/content/e2148a65-1d10-4fa3-b307-3aa721a56f18?syn-25a6b1a6=1",
+       "blurb": "Washington says Havana posed a security threat. Experts aren\u2019t so sure.",
+       "when": "2026-12-29T23:19+05:30"
+      },
+      {
+       "source": "Nikkei Asia",
+       "title": "US strike on Cuba tests China's support, raises Taiwan questions",
+       "link": "https://asia.nikkei.com/politics/international-relations/us-china-tensions/us-strike-on-cuba-tests-china-s-support-raises-taiwan-questions",
+       "blurb": "",
+       "when": ""
+      }
+     ],
+     "topic": "economy",
+     "headline": "US strikes on Cuba spark political debate and regional questions.",
+     "summary": "The US conducted strikes on Cuba, with the Trump administration stating Cuba posed a direct threat. However, some experts question the justification for the attack.",
+     "why_it_matters": "The military action raises questions about regional security and tests international support, which can affect market sentiment.",
+     "how_it_spreads": "Geopolitical tensions arising from the US action could cause shifts in investor confidence. This could lead to changes in the perceived risk associated with global markets.",
+     "india_effect": "The effect on India is likely to be small because the news is focused on a specific regional conflict.",
+     "place": "United States",
+     "affected": [
+      "US",
+      "China"
+     ],
+     "sectors": [],
+     "impact": 2,
+     "severity": "watch",
+     "is_new": true,
+     "region": "United States",
+     "lon": -98,
+     "lat": 39,
+     "links": []
+    },
+    {
+     "sources": [
+      {
+       "source": "Mint",
+       "title": "US Markets Today: Nvidia shares struggle to stage year-end rebound, down 24% in 2026; what's weighing on the chip stock?",
+       "link": "https://www.livemint.com/market/stock-market-news/us-markets-today-nvidia-shares-struggle-to-stage-year-end-rebound-down-24-in-2026-whats-weighing-on-the-chip-stock-11798556064935.html",
+       "blurb": "Nvidia shares were flat on December 29 and are down about 24% in 2026, putting their three-year winning streak at risk. Higher Treasury yields, uncertainty over US-China chip restrictions and doubts about AI spending returns have weighed on the stock.",
+       "when": "2026-12-29T21:49+05:30"
+      },
       {
        "source": "Mint",
        "title": "US markets: Xerox shares fly 245% in 8 days, Eastman Kodak rises 45%; what's behind big jump? Can it last? Experts speak",
@@ -82,11 +193,11 @@
       }
      ],
      "topic": "economy",
-     "headline": "Xerox, Kodak surge; Meta falls amid AI spending and layoffs.",
-     "summary": "Xerox shares jumped 245% in eight days, and Eastman Kodak rose 45% over two weeks. Meanwhile, Meta shares continued to fall in the pre-market session as the company increased its AI investment while implementing layoffs.",
-     "why_it_matters": "These movements highlight differing investor sentiment towards traditional tech stocks versus those heavily invested in Artificial Intelligence (AI).",
-     "how_it_spreads": "The performance of major US tech stocks can influence global investor confidence. If sentiment shifts in US tech, it may affect the appetite for risk in other global markets.",
-     "india_effect": "The overall sentiment from US markets could affect foreign investors, potentially influencing the flow of capital into India.",
+     "headline": "Nvidia shares struggle, down 24% in 2026 amid concerns.",
+     "summary": "Nvidia shares are down about 24% in 2026, and the stock was flat on December 29. This decline is being weighed down by higher Treasury yields, uncertainty regarding US-China chip restrictions, and doubts about the return on AI spending.",
+     "why_it_matters": "The performance of major chip stocks like Nvidia influences investor sentiment across global technology markets.",
+     "how_it_spreads": "A decline in a major tech stock like Nvidia could cause broader market indices to fall. This general market weakness may then influence the performance of other global equities.",
+     "india_effect": "The weakening of the rupee by 0.78% to 93.57 per US dollar on Tuesday suggests that capital flows are sensitive to global risk sentiment, which could affect foreign investors' decisions.",
      "place": "United States",
      "affected": [
       "US",
@@ -106,51 +217,34 @@
     {
      "sources": [
       {
-       "source": "NYT World",
-       "title": "Live Updates: World Leaders Question U.S. Rationale in Cuba Attack",
-       "link": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump",
-       "blurb": "Britain\u2019s prime minister said his nation \u201ccan\u2019t support\u201d the strikes but did not directly criticize the United States. The U.N. Security Council was holding an emergency session to discuss the U.S. attack in Havana.",
-       "when": "2026-12-29T20:59+05:30"
-      },
-      {
-       "source": "NYT World",
-       "title": "Trump\u2019s Strike on Cuba Could Embolden China on Taiwan",
-       "link": "https://www.nytimes.com/2026/12/29/world/asia/trump-cuba-taiwan-china.html",
-       "blurb": "Xi Jinping could use President Trump\u2019s claim to dominance over the Western Hemisphere to assert Chinese power in Asia.",
-       "when": "2026-12-29T17:25+05:30"
-      },
-      {
-       "source": "BBC World",
-       "title": "Bombs and severed ties: What's next after US strikes on Cuba?",
-       "link": "https://www.bbc.co.uk/news/videos/c6n88rgk1e30o?at_medium=RSS&at_campaign=rss",
-       "blurb": "The BBC's Tom Bateman explains what happens next after the US hit a Cuban military base in the early hours of Monday morning.",
-       "when": "2026-12-29T06:31+05:30"
-      },
-      {
        "source": "Nikkei Asia",
-       "title": "US strike on Cuba tests China's support, raises Taiwan questions",
-       "link": "https://asia.nikkei.com/politics/international-relations/us-china-tensions/us-strike-on-cuba-tests-china-s-support-raises-taiwan-questions",
+       "title": "Where will oil prices go? Asia could determine 2027 direction",
+       "link": "https://asia.nikkei.com/business/markets/commodities/where-will-oil-prices-go-asia-could-determine-2027-direction",
        "blurb": "",
        "when": ""
       }
      ],
-     "topic": "politics and conflict",
-     "headline": "US strike on Cuba raises questions about China's stance.",
-     "summary": "A US strike on Cuba has led to world leaders questioning the US rationale, while also raising questions about China's support.",
-     "why_it_matters": "Geopolitical events like this can affect global trade sentiment and investor confidence.",
-     "how_it_spreads": "International tensions can cause uncertainty in global markets. This uncertainty may lead to shifts in investor risk appetite across different asset classes. Consequently, this could influence the movement of stock prices.",
-     "india_effect": "This news may have a small effect on Indian markets because the event is geographically distant and does not directly impact key Indian trade flows or commodity prices.",
-     "place": "Hong Kong",
+     "topic": "economy",
+     "headline": "Asia could determine 2027 direction via oil prices.",
+     "summary": "The Nikkei Asia report suggests that oil prices could influence the direction of markets in 2027. Brent oil fell 2.98% on Tuesday.",
+     "why_it_matters": "Oil prices are a key factor because they affect the cost of energy across global economies. Changes in oil prices can signal shifts in economic health and future growth expectations.",
+     "how_it_spreads": "A change in Brent oil prices could affect the cost of production for various industries. This change in input costs may then influence corporate earnings expectations. These expectations can subsequently affect stock prices.",
+     "india_effect": "The fall in Brent oil prices could push down the cost of energy inputs for Indian businesses, which may support corporate profitability. This could positively influence sectors like Energy and Autos.",
+     "place": "North Korea",
      "affected": [
-      "Hong Kong"
+      "Hong Kong",
+      "Japan"
      ],
-     "sectors": [],
+     "sectors": [
+      "Energy",
+      "Autos"
+     ],
      "impact": 2,
-     "severity": "watch",
+     "severity": "none",
      "is_new": true,
-     "region": "Hong Kong",
-     "lon": 114,
-     "lat": 22.3,
+     "region": "North Korea",
+     "lon": 127,
+     "lat": 40,
      "links": []
     },
     {
@@ -160,14 +254,7 @@
        "title": "How Megaspeed Became a Conduit for Nvidia Chips to China",
        "link": "https://www.nytimes.com/2026/12/29/technology/nvidia-jensen-huang-megaspeed-china-ai-chips.html",
        "blurb": "Internal documents show how the Megaspeed executive Alice Huang, with help from Mr. Huang and others, turned her obscure Singaporean company into a conduit for American A.I. chips to China.",
-       "when": "2026-12-29T15:31+05:30"
-      },
-      {
-       "source": "FT",
-       "title": "China has a trade advantage \u2014 but not because of subsidies",
-       "link": "https://www.ft.com/content/784413d1-e8fd-468d-b311-1e4c989b4384?syn-25a6b1a6=1",
-       "blurb": "A system devoted to providing cheap labour, land and capital does not need preferential loans",
-       "when": "2026-12-29T10:30+05:30"
+       "when": "2026-12-29T22:18+05:30"
       },
       {
        "source": "Nikkei Asia",
@@ -175,24 +262,17 @@
        "link": "https://asia.nikkei.com/business/china-tech/china-s-moore-threads-unveil-new-chips-for-ai-model-training",
        "blurb": "",
        "when": ""
-      },
-      {
-       "source": "Nikkei Asia",
-       "title": "China's tighter in-flight power bank rules seen buoying charger maker Anker",
-       "link": "https://asia.nikkei.com/business/electronics/china-s-tighter-in-flight-power-bank-rules-seen-buoying-charger-maker-anker",
-       "blurb": "",
-       "when": ""
       }
      ],
      "topic": "economy",
-     "headline": "China's chip advancements and trade structure are in focus.",
-     "summary": "China's Moore Threads has revealed new chips for AI model training, and there is discussion about China's trade advantage stemming from its labor, land, and capital system.",
-     "why_it_matters": "These developments relate to technological competition and the underlying economic structure of China, which influences global trade flows.",
-     "how_it_spreads": "News about technological advancements in China may affect the perceived competitiveness of Chinese industries. This could influence investor sentiment regarding global technology supply chains. Changes in trade dynamics could then impact the valuation of related stocks.",
-     "india_effect": "This news may have a small effect on Indian sectors because the focus is on specific technological and trade dynamics within China, which are not directly linked to Indian exports or imports in a clear way.",
+     "headline": "China's Moore Threads unveils new chips for AI model training.",
+     "summary": "China's Moore Threads has revealed new chips designed for training Artificial Intelligence (AI) models.",
+     "why_it_matters": "This development could affect the global supply and demand dynamics for AI hardware.",
+     "how_it_spreads": "The unveiling of new domestic chip technology could alter the competitive landscape in the AI hardware market. This shift may influence the perceived need for imported chips.",
+     "india_effect": "This news may have a small effect on Indian markets as it relates to global technology competition.",
      "place": "China",
      "affected": [
-      "China"
+      "Hong Kong"
      ],
      "sectors": [],
      "impact": 2,
@@ -206,105 +286,26 @@
     {
      "sources": [
       {
-       "source": "NYT World",
-       "title": "Hezbollah Rebuilt With Aid of Ousted Assad\u2019s Regime\u2019s Arms in Syria",
-       "link": "https://www.nytimes.com/2026/12/29/world/middleeast/hezbollah-rebuilding-syria.html",
-       "blurb": "Bashar al-Assad\u2019s fall in Syria was seen as a blow for the Lebanese militants and their backer, Iran. A Times investigation found that Hezbollah used the wreckage of the regime to rebuild.",
-       "when": "2026-12-29T20:34+05:30"
-      },
-      {
-       "source": "NYT World",
-       "title": "\u2018Make It Impossible\u2019: How Ukraine\u2019s Strikes Isolated Russian-Held Crimea",
-       "link": "https://www.nytimes.com/2026/12/29/world/europe/crimea-isolation-bridge-strikes.html",
-       "blurb": "As Russia pummels Ukraine, Kyiv has fought back by striking transport links to the occupied Crimean Peninsula, destabilizing its residents.",
-       "when": "2026-12-29T15:31+05:30"
-      },
-      {
-       "source": "NYT World",
-       "title": "Hezbollah Has New Arms Smugglers. Here\u2019s How We Met Them.",
-       "link": "https://www.nytimes.com/2026/12/29/world/middleeast/hezbollah-syria-reporting.html",
-       "blurb": "We spent months meeting with jumpy weapons traders and bitter soldiers from Syria\u2019s ousted Assad regime. They described a clandestine world of arms stashes, cash shipments and dreams of insurgency.",
-       "when": "2026-12-29T19:26+05:30"
-      },
-      {
-       "source": "BBC World",
-       "title": "Putin admits Russian cruise missile entered Finnish airspace",
-       "link": "https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss",
-       "blurb": "The Russian president claimed a technical error was responsible for the incursion after a phone call with Finnish President Alexander Stubb.",
-       "when": "2026-12-29T01:33+05:30"
-      }
-     ],
-     "topic": "politics and conflict",
-     "headline": "Hezbollah rebuilt using arms from ousted Syrian regime.",
-     "summary": "An investigation found that Hezbollah utilized the remnants of the ousted Assad regime's arms to rebuild its capabilities in Syria. This suggests a continuation of military support despite the regime's fall.",
-     "why_it_matters": "The rebuilding of a militant group with external arms supply can signal ongoing regional instability. This affects perceptions of geopolitical risk.",
-     "how_it_spreads": "Geopolitical instability can cause uncertainty in global markets. Uncertainty may lead to shifts in investor sentiment across various asset classes. This could influence the perceived risk premium in financial markets.",
-     "india_effect": "The effect on India is likely to be small as the news relates to regional conflicts far from Indian trade routes. This could only influence the rupee slightly.",
-     "place": "Lebanon and Syria",
-     "affected": [
-      "Hong Kong"
-     ],
-     "sectors": [],
-     "impact": 2,
-     "severity": "watch",
-     "is_new": true,
-     "region": "Lebanon and Syria",
-     "lon": 37,
-     "lat": 34.5,
-     "links": []
-    },
-    {
-     "sources": [
-      {
-       "source": "Mint",
-       "title": "Gold, silver rate forecast: Will US Fed minutes trigger fresh rally or extend correction? Price prediction, levels",
-       "link": "https://www.livemint.com/market/stock-market-news/gold-silver-rate-forecast-will-us-fed-minutes-trigger-fresh-rally-or-extend-correction-price-prediction-levels-11798542708346.html",
-       "blurb": "MCX gold rose \u20b91,098 to \u20b91,25,689 per 10 grams, while silver gained \u20b93,376 to \u20b91,51,990 per kg. A slight dollar retreat and a weaker rupee supported domestic prices, but traders remain cautious ahead of Federal Reserve minutes and possible further rate increases.",
-       "when": "2026-12-29T18:08+05:30"
-      },
-      {
-       "source": "RBI",
-       "title": "RBI to conduct 14-day Variable Rate Repo (VRR) auction under LAF on December 30, 2026",
-       "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64283",
-       "blurb": "On a review of current and evolving liquidity conditions, it has been decided to conduct a Variable Rate Repo (VRR) auction on Wednesday, December 30, 2026, as under: Sl. No. Notified Amount (\u20b9 crore) Tenor (day) Window Timing Date of Reversal 1 1,50,000 14 09:30 AM to 10:00 AM January 13, 2027 (Wed",
-       "when": "2026-12-30T00:40+05:30"
-      }
-     ],
-     "topic": "economy",
-     "headline": "Gold and silver rates rise; caution ahead of US Fed minutes.",
-     "summary": "MCX gold rose to \u20b91,25,689 per 10 grams, and silver gained to \u20b91,51,990 per kg. This rise was supported by a slight dollar retreat and a weaker rupee.",
-     "why_it_matters": "The movement in gold and silver prices is important because traders are watching the Federal Reserve minutes for clues on future interest rate decisions.",
-     "how_it_spreads": "A weaker rupee makes foreign assets, like gold priced in dollars, more expensive in rupee terms. This increased cost, combined with the dollar retreat, pushed up domestic metal prices. Traders are now waiting for the Fed minutes to see if this trend continues or reverses.",
-     "india_effect": "The weaker rupee (which moved 0.79% to 93.57 per US dollar) pushes the cost of imported gold and silver higher for Indian consumers and investors.",
-     "place": "India",
-     "affected": [
-      "India"
-     ],
-     "sectors": [],
-     "impact": 2,
-     "severity": "none",
-     "is_new": true,
-     "region": "India",
-     "lon": 78,
-     "lat": 22,
-     "links": []
-    },
-    {
-     "sources": [
-      {
        "source": "BusinessLine Markets",
        "title": "Solar Industries bags \u20b93,400-crore defence export orders",
        "link": "https://www.thehindubusinessline.com/markets/stock-markets/solar-industries-bags-3400-crore-defence-export-orders/article71868498.ece",
        "blurb": "The company says that the orders are from international clients and it did not name them",
        "when": "2026-12-29T16:53+05:30"
+      },
+      {
+       "source": "BusinessLine Economy",
+       "title": "India\u2019s automotive sector to reach \u20b923.65 trillion by FY28: Report",
+       "link": "https://www.thehindubusinessline.com/economy/indias-automotive-sector-to-reach-2365-trillion-by-fy28-report/article71869435.ece",
+       "blurb": "The industry\u2019s healthy balance sheets, low leverage and strong internal cash generation-supplemented by foreign investment-are expected to support ongoing investments in capacity expansion, electrification and advanced automotive technologies",
+       "when": "2026-12-29T20:46+05:30"
       }
      ],
      "topic": "economy",
      "headline": "Solar Industries secures \u20b93,400-crore defence export orders.",
-     "summary": "Solar Industries has won defence export orders worth \u20b93,400 crore from international clients.",
-     "why_it_matters": "This news could suggest increased international demand for Indian defence-related products.",
-     "how_it_spreads": "Positive news about large export orders could boost investor confidence in the company and related sectors. This confidence may lead to increased buying interest in the stock.",
-     "india_effect": "This could positively push the Metals sector prices due to the nature of defence manufacturing, though the effect may be small as it is specific to one company.",
+     "summary": "Solar Industries has received defence export orders totaling \u20b93,400 crore from international clients. The company did not disclose the names of these clients.",
+     "why_it_matters": "This news indicates strong international demand for the company's products in the defence sector. Strong export orders can boost a company's revenue and future outlook.",
+     "how_it_spreads": "Positive news about a company's export orders could lead to increased investor confidence in that company. This confidence may cause the company's stock price to rise. If the sector is seen as a whole, it could affect related industry stocks.",
+     "india_effect": "This news could positively affect the Metals sector, as defence manufacturing often requires various raw materials. This could push prices upwards.",
      "place": "India",
      "affected": [
       "India"
@@ -323,32 +324,25 @@
     {
      "sources": [
       {
-       "source": "Mint Companies",
-       "title": "Jio Allianz General Insurance gets IRDAI approval, prepares to enter India\u2019s non-life insurance market",
-       "link": "https://www.livemint.com/companies/news/jio-allianz-general-insurance-gets-irdai-approval-prepares-to-enter-india-s-non-life-insurance-market-11798553373609.html",
-       "blurb": "The General insurance covers non-life insurance products, including motor, property and travel insurance, offering financial protection to individuals and businesses against various risks.",
-       "when": "2026-12-29T19:55+05:30"
-      },
-      {
        "source": "RBI",
-       "title": "RBI invites public comments on the Reserve Bank of India (Non-Banking Financial Companies \u2013 Branch Authorisation) Second Amendment Directions",
-       "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64278",
-       "blurb": "The Reserve Bank had issued the Reserve Bank of India (Non-Banking Financial Companies \u2013 Branch Authorisation) Directions, 2025 (hereafter referred as the \u2018Master Directions\u2019), on November 28, 2025 (updated as on April 15, 2026), which inter alia prescribes regulations on opening and closure of bran",
-       "when": "2026-12-29T22:40+05:30"
+       "title": "RBI to conduct 14-day Variable Rate Repo (VRR) auction under LAF on December 30, 2026",
+       "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64283",
+       "blurb": "On a review of current and evolving liquidity conditions, it has been decided to conduct a Variable Rate Repo (VRR) auction on Wednesday, December 30, 2026, as under: Sl. No. Notified Amount (\u20b9 crore) Tenor (day) Window Timing Date of Reversal 1 1,50,000 14 09:30 AM to 10:00 AM January 13, 2027 (Wed",
+       "when": "2026-12-30T00:40+05:30"
       }
      ],
      "topic": "economy",
-     "headline": "Jio Allianz General Insurance seeks approval for India's non-life insurance market.",
-     "summary": "Jio Allianz General Insurance is seeking approval from IRDAI to enter India's non-life insurance market. This market covers non-life insurance products like motor, property, and travel insurance.",
-     "why_it_matters": "The entry of a major player into a specific insurance sector could signal changes in competition and market dynamics.",
-     "how_it_spreads": "This regulatory approval could lead to increased investment interest in the insurance sector. This increased interest may affect the valuations of companies operating in or related to the insurance space.",
-     "india_effect": "This news may affect the Indian Financial services sector, potentially influencing its stock prices.",
+     "headline": "RBI to hold 14-day Variable Rate Repo auction on December 30, 2026.",
+     "summary": "The Reserve Bank of India (RBI) has decided to conduct a Variable Rate Repo (VRR) auction for a 14-day tenor on Wednesday, December 30, 2026.",
+     "why_it_matters": "This action relates to how the RBI manages the money supply (liquidity) in the financial system.",
+     "how_it_spreads": "The VRR auction is a tool used by the RBI to influence the short-term interest rates in the market. Changes in these rates can affect the cost of borrowing for banks. This, in turn, can influence the lending rates across the economy.",
+     "india_effect": "This event may affect the cost of borrowing for banks, which could influence the performance of Indian sector Government banks. The effect is likely to be small as it is a routine liquidity management action.",
      "place": "India",
      "affected": [
       "India"
      ],
      "sectors": [
-      "Financial services"
+      "Government banks"
      ],
      "impact": 2,
      "severity": "none",
@@ -360,57 +354,91 @@
     }
    ],
    "levels": {
-    "https://www.nytimes.com/2026/12/29/technology/nvidia-jensen-huang-megaspeed-china-ai-chips.html": "market",
-    "https://www.nytimes.com/2026/12/28/business/singapore-megaspeed-charges.html": "market",
+    "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss": "market",
     "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss": "market",
-    "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss": "market",
     "https://www.bbc.co.uk/news/articles/cwkgg05kpddmo?at_medium=RSS&at_campaign=rss": "market",
-    "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump": "watch",
+    "https://www.nytimes.com/2026/12/29/world/middleeast/hezbollah-rebuilding-syria.html": "watch",
+    "https://www.nytimes.com/2026/12/29/world/europe/crimea-isolation-bridge-strikes.html": "watch",
     "https://www.nytimes.com/2026/12/29/world/middleeast/hezbollah-syria-reporting.html": "watch",
     "https://www.nytimes.com/2026/12/28/world/middleeast/arab-citizen-attacks-israeli-protesters.html": "watch",
     "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-attack-trump-latin-america.html": "watch",
-    "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump/europes-far-right-parties-not-quite-unified-on-us-strike-in-cuba": "watch",
     "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss": "watch",
-    "https://www.bbc.co.uk/news/videos/cmkggngw9n96o?at_medium=RSS&at_campaign=rss": "watch",
-    "https://www.nytimes.com/2026/12/29/world/middleeast/hezbollah-rebuilding-syria.html": "major",
-    "https://www.nytimes.com/2026/12/29/world/europe/crimea-isolation-bridge-strikes.html": "major",
+    "https://www.nytimes.com/2026/12/29/business/trump-cuba-strikes-us-oil-gas-shipping.html": "major",
+    "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump": "major",
+    "https://www.nytimes.com/2026/12/29/world/middleeast/saudi-strikes-mokha-yemen-houthis.html": "major",
     "https://www.nytimes.com/2026/12/29/world/asia/trump-cuba-taiwan-china.html": "major",
     "https://www.nytimes.com/2026/12/29/world/americas/cuba-strikes-blackouts-food-economy.html": "major",
     "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss": "major",
-    "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html": "market",
-    "https://www.cnbc.com/2026/12/28/trump-canada-auto-tariffs-jan-1.html": "market",
+    "https://www.cnbc.com/2026/12/29/starbucks-2027-food-menu-tests.html": "market",
+    "https://www.cnbc.com/2026/12/29/amazon-shares-are-doing-something-unusual.html": "market",
+    "https://www.cnbc.com/2026/12/28/the-housing-market-is-still-struggling-but-prices-keep-rising-heres-why.html": "market",
+    "https://www.ft.com/content/98d1ac2a-1195-48ec-a2e2-8180fc6a2ab8?syn-25a6b1a6=1": "market",
     "https://www.ft.com/content/ae8d8fb4-2900-4a9e-9b3c-f12cb0bc8a08?syn-25a6b1a6=1": "market",
     "https://www.ft.com/content/42597b8f-3f5a-413d-ab12-3b95c2cda3ad?syn-25a6b1a6=1": "market",
     "https://www.ft.com/content/0b200d1e-268f-41bc-ac08-eb90c0356588?syn-25a6b1a6=1": "market",
     "https://www.ft.com/content/e8cc4d48-c9f2-4b89-bcbe-70c8c79df759?syn-25a6b1a6=1": "market",
-    "https://www.ft.com/content/784413d1-e8fd-468d-b311-1e4c989b4384?syn-25a6b1a6=1": "market",
-    "https://www.bbc.co.uk/news/videos/c6n88rgk1e30o?at_medium=RSS&at_campaign=rss": "watch",
-    "https://www.cnbc.com/2026/12/29/us-trump-iran-war-oil.html": "watch",
-    "https://www.ft.com/content/7443e82f-cae5-4f8d-ab7a-cc03ed3fe6cd?syn-25a6b1a6=1": "watch",
-    "https://www.aljazeera.com/news/2026/12/29/trump-snubs-ai-chip-curbs-calls-taiwan-part-of-china-whats-behind-it?traffic_source=rss": "major",
-    "https://asia.nikkei.com/business/markets/china-debt-crunch/china-vanke-shares-hit-record-low-on-1.9bn-debt-restructuring-plan": "market",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/29/russian-attack-on-ukraine-kills-three-people?traffic_source=rss": "market",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/29/10-year-old-palestinian-girl-killed-by-israeli-gunfire-in-gaza?traffic_source=rss": "market",
+    "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html": "watch",
+    "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html": "watch",
+    "https://www.ft.com/content/95cdc2e7-8a9b-42e8-a7fa-c4ef2da41c7c?syn-25a6b1a6=1": "watch",
+    "https://www.ft.com/content/7cd8d8f7-c5e3-4e42-93fa-480dce840b23?syn-25a6b1a6=1": "watch",
+    "https://www.ft.com/content/1035e3b4-ccd9-4142-8207-c4dd5ef2b038?syn-25a6b1a6=1": "watch",
+    "https://www.bbc.co.uk/news/videos/c6n88rgk1e30o?at_medium=RSS&at_campaign=rss": "major",
+    "https://www.cnbc.com/2026/12/29/us-trump-iran-war-oil.html": "major",
+    "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html": "major",
+    "https://www.ft.com/content/7443e82f-cae5-4f8d-ab7a-cc03ed3fe6cd?syn-25a6b1a6=1": "major",
+    "https://www.aljazeera.com/news/2026/12/29/brazil-canada-and-mexico-issue-joint-condemnation-of-us-attack-on-cuba?traffic_source=rss": "major",
+    "https://www.aljazeera.com/news/2026/12/29/uk-pm-cant-support-but-avoids-condemning-us-attack-on-cuba?traffic_source=rss": "major",
+    "https://asia.nikkei.com/business/markets/commodities/where-will-oil-prices-go-asia-could-determine-2027-direction": "market",
+    "https://asia.nikkei.com/business/retail/thailand-raises-barriers-to-cheap-imports-in-e-commerce-shake-up": "market",
+    "https://www.livemint.com/market/stock-market-news/gold-silver-rate-forecast-will-us-fed-minutes-trigger-fresh-rally-or-extend-correction-price-prediction-levels-11798542708346.html": "market",
+    "https://www.livemint.com/market/commodities/india-gold-rate-forecast-2027-after-33-correction-from-peak-is-gold-set-for-a-rebound-next-year-experts-weigh-in-11798544945172.html": "market",
+    "https://www.livemint.com/market/stock-market-news/tata-groups-2026-roller-coaster-rs-3-lakh-crore-market-cap-loss-tcs-selloff-and-10-defining-events-experts-decode-11798540573395.html": "market",
+    "https://www.livemint.com/market/saudi-prince-alwaleed-s-kingdom-holding-sells-2-billion-in-global-stocks-trims-stakes-in-meta-uber-citigroup-11798540623946.html": "market",
+    "https://www.livemint.com/market/stock-market-news/us-markets-not-any-ai-stock-but-this-covid-19-winner-is-2026-best-performing-stock-up-661-is-more-steam-left-11798536466820.html": "market",
+    "https://www.livemint.com/market/stock-market-news/bse-vs-nse-vs-groww-vs-angel-one-motilal-oswal-shares-target-prices-after-earnings-upgrade-for-capital-market-stocks-11798537455985.html": "market",
+    "https://www.livemint.com/market/stock-market-news/nifty-50-prediction-for-tomorrow-wednesday-december-30-a-break-below-this-level-could-trigger-more-selling-11798547462329.html": "market",
+    "https://www.livemint.com/market/stock-market-news/vedanta-aluminium-vs-nalco-which-stock-could-gain-as-experts-see-aluminium-prices-stabilising-in-2027-target-price-11798545042787.html": "market",
     "https://asia.nikkei.com/business/retail/ito-yokado-to-sell-90-stake-in-china-business-to-local-retailer": "market",
     "https://asia.nikkei.com/business/china-tech/china-s-moore-threads-unveil-new-chips-for-ai-model-training": "market",
-    "https://asia.nikkei.com/business/retail/thailand-raises-barriers-to-cheap-imports-in-e-commerce-shake-up": "market",
-    "https://asia.nikkei.com/business/electronics/china-s-tighter-in-flight-power-bank-rules-seen-buoying-charger-maker-anker": "market",
-    "https://www.livemint.com/market/us-markets-today-meta-shares-fall-continues-in-pre-market-session-facebook-parent-doubles-ai-investment-opting-layoffs-11798537174823.html": "market",
-    "https://www.livemint.com/market/stock-market-news/hudco-share-price-jumps-7-still-down-32-in-2026-relief-rally-or-fresh-uptrend-check-support-and-resistance-levels-11798533667978.html": "market",
-    "https://www.livemint.com/market/saudi-prince-alwaleed-s-kingdom-holding-sells-2-billion-in-global-stocks-trims-stakes-in-meta-uber-citigroup-11798540623946.html": "market",
-    "https://asia.nikkei.com/politics/international-relations/us-china-tensions/us-strike-on-cuba-tests-china-s-support-raises-taiwan-questions": "watch",
+    "https://asia.nikkei.com/editor-s-picks/interview/berkshire-backed-mitsui-bets-on-asia-healthcare-and-nutrition-needs": "market",
+    "https://asia.nikkei.com/spotlight/gender/japan-tech-s-corporate-gender-balance-trails-south-korea-and-taiwan": "market",
+    "https://asia.nikkei.com/politics/thailand-eyes-temporary-ramadan-truce-with-malay-muslim-insurgents": "market",
+    "https://asia.nikkei.com/spotlight/electric-cars-in-china/byd-takes-drivers-off-road-to-stand-out-in-china-s-crowded-car-market": "market",
+    "https://www.livemint.com/companies/people/reliances-new-strategy-leader-has-21-years-of-army-experience-who-is-colonel-ashutosh-sharma-11798554896853.html": "market",
+    "https://www.aljazeera.com/news-analysis/2026/12/29/rival-leaders-manoeuvre-for-power-as-libya-unity-talks-falter?traffic_source=rss": "watch",
+    "https://www.aljazeera.com/news/2026/12/29/iran-sees-misunderstandings-with-baghdad-on-militia-control?traffic_source=rss": "watch",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/29/protests-erupt-across-us-against-attack-on-cuba?traffic_source=rss": "watch",
+    "https://www.aljazeera.com/news/2026/12/29/whats-driving-marco-rubio-mastermind-behind-us-strike-on-cuba?traffic_source=rss": "watch",
+    "https://www.aljazeera.com/opinions/2026/12/29/sudans-army-should-choose-dialogue-over-confrontation-with-ethiopia?traffic_source=rss": "watch",
+    "https://asia.nikkei.com/politics/international-relations/japan-china-tensions/japan-holds-up-approval-of-new-chinese-envoy-in-diplomatic-standoff": "watch",
     "https://asia.nikkei.com/politics/international-relations/taiwan-s-europe-diplomacy-faces-test-as-lithuania-ties-sour": "watch",
-    "https://www.aljazeera.com/news/2026/12/29/why-has-sudans-army-accused-ethiopia-of-supporting-rebel-rsf?traffic_source=rss": "watch",
     "https://asia.nikkei.com/spotlight/society/crime/sri-lankan-navy-confirms-island-s-rise-as-indian-ocean-drug-hub": "watch",
-    "https://www.aljazeera.com/news/2026/12/29/avalanche-kills-four-soldiers-in-indian-administered-kashmir?traffic_source=rss": "major",
-    "https://www.aljazeera.com/news/2026/12/29/russian-attacks-kill-three-in-ukraines-zaporizhzhia-before-prisoner-swap?traffic_source=rss": "major",
-    "https://www.thehindubusinessline.com/markets/sensex-nifty-fall-on-fo-expiry-rupee-weakens-to-six-week-low/article71868474.ece": "market",
+    "https://asia.nikkei.com/business/markets/china-debt-crunch/china-vanke-shares-hit-record-low-on-1.9bn-debt-restructuring-plan": "major",
+    "https://asia.nikkei.com/politics/international-relations/us-china-tensions/us-strike-on-cuba-tests-china-s-support-raises-taiwan-questions": "major",
+    "https://www.livemint.com/market/stock-market-news/us-markets-today-nvidia-shares-struggle-to-stage-year-end-rebound-down-24-in-2026-whats-weighing-on-the-chip-stock-11798556064935.html": "major",
+    "https://www.livemint.com/market/stock-market-news/why-xerox-shares-rally-245-in-8-days-eastman-kodak-stock-rises-45-experts-weigh-in-11798550508382.html": "major",
+    "https://www.livemint.com/market/us-markets-today-meta-shares-fall-continues-in-pre-market-session-facebook-parent-doubles-ai-investment-opting-layoffs-11798537174823.html": "major",
+    "https://www.livemint.com/companies/news/jio-financial-gets-irdai-nod-to-start-general-insurance-business-with-allianz-11798554500103.html": "market",
+    "https://www.livemint.com/companies/news/hdfc-banks-alleged-msrdc-deal-under-us-scrutiny-dutch-fund-to-lead-investor-class-action-11798554173580.html": "market",
+    "https://www.livemint.com/companies/news/jio-allianz-general-insurance-gets-irdai-approval-prepares-to-enter-india-s-non-life-insurance-market-11798553373609.html": "market",
+    "https://www.livemint.com/companies/news/tata-trusts-to-meet-on-january-4-after-maharashtra-charity-commissioner-sets-deadline-to-resolve-disputes-11798527920984.html": "market",
+    "https://www.livemint.com/companies/news/platinum-equity-difgen-pharmaceuticals-175-million-deal-11798519256473.html": "market",
+    "https://www.thehindubusinessline.com/markets/commodities/india-extends-sugar-stockholding-limits-for-bulk-consumers-till-march-2027-eases-norms-for-imports/article71869304.ece": "market",
+    "https://www.thehindubusinessline.com/markets/bse-to-levy-15-additional-margin-on-22-fo-stocks-from-january-1/article71868928.ece": "market",
+    "https://www.thehindubusinessline.com/markets/stock-markets/solar-industries-bags-3400-crore-defence-export-orders/article71868498.ece": "market",
     "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-29th-december-2026/article71865352.ece": "market",
     "https://www.thehindubusinessline.com/markets/forex/rupee-edges-closer-to-94-against-us-dollar-as-oil-prices-corporate-demand-weigh/article71868306.ece": "market",
-    "https://www.thehindubusinessline.com/economy/agri-business/rabi-onion-acreage-dips-3-amid-drought-moisture-stress-in-key-producing-states/article71869080.ece": "market",
-    "https://www.thehindubusinessline.com/economy/agri-business/key-rabi-zaid-crops-at-stake-as-413-indian-reservoirs-are-half-empty/article71869016.ece": "market",
-    "https://www.thehindubusinessline.com/markets/bse-to-levy-15-additional-margin-on-22-fo-stocks-from-january-1/article71868928.ece": "market",
     "https://www.thehindubusinessline.com/markets/bse-to-levy-15-additional-margin-on-select-equity-derivatives-from-january-1/article71868173.ece": "market",
-    "https://www.thehindubusinessline.com/economy/logistics/spicejet-extends-flight-suspension-until-at-least-january-20-sources-say/article71869226.ece": "market",
-    "https://www.thehindubusinessline.com/companies/monthly-lpg-under-recovery-rises-32-to-339-per-cylinder-in-november-may-hit-370-in-december-2026/article71867900.ece": "market",
+    "https://www.thehindubusinessline.com/economy/policy/mhi-sanctions-proposals-worth-1177-crore-for-ev-chargers-under-pm-e-drive-scheme/article71869640.ece": "market",
+    "https://www.thehindubusinessline.com/economy/gi-amendment-bill-seeks-to-leverage-ftas-strengthen-protection-for-indian-products/article71869495.ece": "market",
+    "https://www.thehindubusinessline.com/economy/14-out-of-22-services-sub-sectors-log-double-digit-growth-in-october/article71869238.ece": "market",
+    "https://www.thehindubusinessline.com/economy/industrial-inputs-capital-goods-dominate-indias-imports-from-china-as-economy-grows-govt/article71869042.ece": "market",
+    "https://www.thehindubusinessline.com/economy/agri-business/govts-move-on-extending-duty-free-imports-to-set-price-trend-for-cotton-in-the-new-year/article71869145.ece": "market",
+    "https://www.thehindubusinessline.com/economy/agri-business/rabi-onion-acreage-dips-3-amid-drought-moisture-stress-in-key-producing-states/article71869080.ece": "watch",
+    "https://www.thehindubusinessline.com/economy/agri-business/key-rabi-zaid-crops-at-stake-as-413-indian-reservoirs-are-half-empty/article71869016.ece": "watch",
+    "https://www.thehindubusinessline.com/markets/sensex-nifty-fall-on-fo-expiry-rupee-weakens-to-six-week-low/article71868474.ece": "major",
     "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64283": "market",
     "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64282": "market",
     "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64281": "market",
@@ -458,7 +486,7 @@
   },
   "war-and-sanctions": {
    "day": "2026-12-29",
-   "text": "The decline in the Nifty 50 and the Sensex was influenced by rising crude oil prices, the depreciation of the rupee, and higher US Treasury yields, demonstrating how multiple channels of a global event impact local prices."
+   "text": "The weakening rupee by 0.78% to 93.57 per US dollar on Tuesday suggests that capital flows are sensitive to global risk sentiment, which is one of the channels that carry a conflict into market prices."
   }
  },
  "featured": {
