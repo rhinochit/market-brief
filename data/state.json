@@ -2,62 +2,58 @@
  "alerted": [],
  "brief": {
   "day": "2027-01-02",
-  "time": "00:00",
+  "time": "14:07",
   "content": {
-   "overview": "Global markets saw mixed movements overnight. The S&P 500 fell 0.90% on Thursday, while the Shanghai Composite rose 0.76% on Thursday. The Nikkei 225 rose 0.50% on Wednesday, and the Hang Seng rose 0.22% on Thursday. Brent oil rose 3.79% on Thursday due to spiking tensions in Iran.",
-   "whats_new": "",
+   "overview": "Global markets showed mixed movement on Thursday. The S&P 500 fell 0.90%, while the Shanghai Composite rose 0.76%. The Nikkei 225 rose 0.50%, and the Hang Seng rose 0.22%. Brent oil rose 3.79% on Thursday, and the US VIX fear gauge rose 5.17% on Thursday.",
+   "whats_new": "Earlier today, Iran tensions caused oil prices to jump over 6% amid strike talk, and Indian equities fell, which is different from the current data.",
    "india": {
-    "summary": "The rise in Brent oil by 3.79% could push inflation higher in India due to increased fuel and logistics costs, which may put downward pressure on the rupee. The notification of the PM Surya Sarovar Yojana could push the prices of Indian sector Energy and Indian sector Metals upwards due to increased demand in the solar sector. Furthermore, the net selling by Foreign Portfolio Investors (FPIs) could push prices downwards through foreign investor activity.",
+    "summary": "The rise in Brent oil by 3.79% could push prices higher for Indian consumers and businesses due to increased fuel costs. The expansion plans by the Adani Group into nuclear energy and AI infrastructure could boost demand in the Energy and IT sectors, potentially pushing their prices higher. Increased investor interest from IPO activity could positively push prices in sectors like Financial services and IT.",
     "watch": [
-     "The rupee's movement: This will show how the currency is reacting to the rising oil prices.",
-     "Foreign investor activity: Continued net selling by FPIs could exert downward pressure on the Nifty.",
-     "Solar sector stocks: The government's scheme could drive specific sector performance upwards."
+     "The impact of geopolitical tension: Increased tension could cause foreign investors to become cautious, potentially leading to a negative push on the rupee.",
+     "The trend in IT stocks: The rally in Indian sector IT, which rose 1.09% on Thursday, may be influenced by the positive sentiment seen in the cybersecurity space.",
+     "The rupee's movement: The rupee strengthened 0.14% to 93.55 per US dollar on Saturday, a small move, which could be affected by geopolitical caution."
     ]
    },
-   "interactions": "The rise in Brent oil is linked to tensions in West Asia, which could affect Indian equities. The US regulatory changes regarding AI giants may influence foreign investor flows, which in turn affects Indian markets. The general trend of Asian markets often follows the US trading session.",
-   "lesson_example": "The rise in Brent oil by 3.79% is an example of volatility, as a significant price swing in a key commodity can directly influence inflation expectations in the domestic economy.",
+   "interactions": "The rise in Brent oil could affect costs across various sectors. The US-Israeli strikes hitting Iran could cause foreign investors to become cautious, which typically affects global market sentiment. The US has a smaller pull on India compared to other Asian markets.",
+   "lesson_example": "The S&P 500 fell 0.90% on Thursday, an ordinary move, while the US VIX fear gauge rose 5.17% on Thursday, a small move, illustrating how market swings are measured.",
    "events": [
     {
      "sources": [
       {
-       "source": "NYT Business",
-       "title": "Jump in Oil Prices Serves as Reminder of Iran War\u2019s Economic Toll",
-       "link": "https://www.nytimes.com/2026/12/31/business/oil-prices-iran-war.html",
-       "blurb": "Reports that President Trump is considering a resumption of attacks have jolted oil traders.",
-       "when": "2027-01-01T02:36+05:30"
-      },
-      {
        "source": "BBC World",
-       "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
-       "link": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
-       "blurb": "Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday.",
-       "when": "2026-12-31T18:03+05:30"
+       "title": "What we know about US and Israel's latest strikes on Iran",
+       "link": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+       "blurb": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.",
+       "when": "2027-01-02T13:53+05:30"
       },
       {
-       "source": "CNBC",
-       "title": "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes",
-       "link": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
-       "blurb": "Brent and WTI crude futures rose after The New York Times reported that President Donald Trump was considering major new strikes on Iran.",
-       "when": "2027-01-01T01:37+05:30"
+       "source": "Al Jazeera",
+       "title": "US-Israeli strikes hit cities across Iran as casualties mount",
+       "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/us-israeli-strikes-hit-cities-across-iran-as-casualties-mount?traffic_source=rss",
+       "blurb": "US-Israeli strikes hit Iranian cities, including residential areas, triggering explosions and air defence activity.",
+       "when": "2027-01-02T13:43+05:30"
+      },
+      {
+       "source": "Al Jazeera",
+       "title": "Children among the dead as US-Israeli strikes hit Iranian homes",
+       "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/children-among-the-dead-as-us-israeli-strikes-hit-iranian-homes?traffic_source=rss",
+       "blurb": "At least three children have been killed in US-Israeli strikes on Iran, including a 1-year-old boy in Bandar Abbas.",
+       "when": "2027-01-02T13:27+05:30"
       }
      ],
-     "topic": "politics and conflict",
-     "headline": "Iran tensions spike; oil prices jump over 6% amid strike talk.",
-     "summary": "Oil prices increased significantly after reports surfaced that the US President was considering resuming major military strikes against Iran. This news was amplified by Iran warning that it is 'locked and loaded'.",
-     "why_it_matters": "Oil prices are a global benchmark, and sharp movements in them signal changes in global supply expectations. A large jump like this suggests traders anticipate disruptions to oil supply.",
-     "how_it_spreads": "The heightened geopolitical tension in the Middle East directly impacts the perceived stability of global oil supply. This fear of supply disruption causes traders to bid up the price of crude oil. Higher crude oil prices then affect the costs of transportation and production worldwide.",
-     "india_effect": "Brent oil rose 3.79%, which could push inflation higher in India due to increased fuel and logistics costs. This could put downward pressure on the rupee.",
+     "topic": "economy",
+     "headline": "US-Israeli strikes hit Iran, causing casualties.",
+     "summary": "US and Israeli strikes targeted cities across Iran, resulting in explosions and air defence activity. Reports indicate that at least three children have been killed in these strikes.",
+     "why_it_matters": "Geopolitical tensions can influence investor sentiment, which affects market valuations.",
+     "how_it_spreads": "Increased geopolitical uncertainty may cause investors to become risk-averse. This could lead to selling pressure in equity markets as investors seek safer assets. The perception of instability could also impact commodity prices.",
+     "india_effect": "The increased geopolitical tension could cause foreign investors to become cautious, potentially leading to a negative push on the rupee.",
      "place": "Iran",
      "affected": [
-      "China",
       "US",
-      "Europe"
+      "India"
      ],
-     "sectors": [
-      "Energy",
-      "Metals"
-     ],
-     "impact": 4,
+     "sectors": [],
+     "impact": 3,
      "severity": "watch",
      "is_new": true,
      "region": "Iran",
@@ -66,73 +62,119 @@
      "links": [
       {
        "to": 1,
-       "reason": "Tensions in West Asia caused the oil price rise, which in turn led to Indian equities falling."
+       "reason": "US and Israeli strikes hitting Iran caused casualties, and Iran's attacks on tankers changed oil shipping."
       }
      ]
     },
     {
      "sources": [
       {
-       "source": "Mint",
-       "title": "Pulse of the Street: Benchmarks end week flat as West Asia tensions push oil above $90",
-       "link": "https://www.livemint.com/market/stock-market-news/pulse-of-the-street-benchmarks-end-week-flat-as-west-asia-tensions-push-oil-above-90-11798805836611.html",
-       "blurb": "Indian equities fell for a third straight week as West Asia tensions pushed crude oil above $90 a barrel, offsetting renewed foreign investor buying. Auto stocks led gains, while capital goods lagged.",
-       "when": "2027-01-01T18:52+05:30"
+       "source": "NYT Business",
+       "title": "Iran Has Upended How Oil Is Shipped With Attacks on Tankers",
+       "link": "https://www.nytimes.com/2027/01/02/business/iran-war-strait-of-hormuz.html",
+       "blurb": "The war initially stopped exports through the Strait of Hormuz. While crude is flowing again, the region\u2019s energy trade has changed drastically.",
+       "when": "2027-01-02T12:05+05:30"
+      },
+      {
+       "source": "NYT Business",
+       "title": "Jump in Oil Prices Serves as Reminder of Iran War\u2019s Economic Toll",
+       "link": "https://www.nytimes.com/2026/12/31/business/oil-prices-iran-war.html",
+       "blurb": "Reports that President Trump is considering a resumption of attacks have jolted oil traders.",
+       "when": "2027-01-01T02:36+05:30"
       }
      ],
      "topic": "economy",
-     "headline": "West Asia tensions push oil above $90, Indian equities fall.",
-     "summary": "Tensions in West Asia caused crude oil prices to rise above $90 a barrel. This movement led to Indian equities falling for the third consecutive week.",
-     "why_it_matters": "Oil prices are a key input cost for many industries, and geopolitical tensions can cause sudden shifts in energy costs, which affects corporate profits and investor sentiment.",
-     "how_it_spreads": "The rise in crude oil prices increases the operational costs for businesses. This higher cost environment can put downward pressure on company valuations, which is reflected in stock prices.",
-     "india_effect": "The rise in Brent oil by 3.79% could push inflation higher, which may affect the cost of goods for Indian consumers. This effect is likely to be small as the rise is not extreme.",
-     "place": "West Africa",
+     "headline": "Iran attacks change oil shipping, jolting traders.",
+     "summary": "Iran's attacks on tankers have drastically changed the region's energy trade, and reports of potential renewed attacks have jolted oil traders.",
+     "why_it_matters": "Oil prices are a key input cost for many industries, so changes in the oil trade and price can affect overall economic activity.",
+     "how_it_spreads": "The uncertainty surrounding the oil trade and potential renewed attacks could cause crude oil prices to rise. This rise in oil costs can then influence the operating expenses of companies across various sectors.",
+     "india_effect": "The rise in Brent oil by 3.79% could push prices higher for Indian consumers and businesses due to increased fuel costs.",
+     "place": "Iran",
      "affected": [
-      "India"
+      "China",
+      "Europe"
      ],
      "sectors": [
-      "Autos",
-      "Metals",
       "Energy"
      ],
      "impact": 3,
      "severity": "watch",
      "is_new": true,
-     "region": "West Africa",
-     "lon": 0,
-     "lat": 9,
+     "region": "Iran",
+     "lon": 53,
+     "lat": 32,
+     "links": []
+    },
+    {
+     "sources": [
+      {
+       "source": "Mint Companies",
+       "title": "Adani bets  \u20b92.5 lakh cr on nuclear energy, commits $100 bn to AI data centres in 5-pronged expansion: Details here",
+       "link": "https://www.livemint.com/companies/news/adani-bets-rs-2-5-lakh-cr-on-nuclear-energy-commits-100-bn-to-ai-data-centres-in-5-pronged-expansion-details-here-11798852253577.html",
+       "blurb": "Adani Group Chairman Gautam Adani outlined an ambitious expansion into five strategic sectors \u2014 nuclear power, artificial intelligence (AI) infrastructure, renewable energy, aluminium and aircraft manufacturing.",
+       "when": "2027-01-02T06:52+05:30"
+      },
+      {
+       "source": "Mint Companies",
+       "title": "Of a law tweak and Adani\u2019s cement mega merger",
+       "link": "https://www.livemint.com/companies/news/adani-ambuja-acc-cement-holcim-consolidation-ultratech-11798801644229.html",
+       "blurb": "The Adani Group has leveraged a 2021 change in India's mining laws to achieve what Swiss giant Holcim couldn't for years: the merger of Ambuja and ACC. Its wider cement consolidation could unlock significant cost savings and sharpen its competitive edge against UltraTech.",
+       "when": "2027-01-02T05:40+05:30"
+      }
+     ],
+     "topic": "economy",
+     "headline": "Adani bets on nuclear, AI; cement merger leverages mining law tweak.",
+     "summary": "The Adani Group is planning a major expansion across five sectors, including nuclear power and AI data centres. Additionally, the group used a 2021 mining law change to merge Ambuja and ACC cement companies.",
+     "why_it_matters": "These large-scale investments and industry consolidations suggest significant future capital deployment and changes in market competitiveness.",
+     "how_it_spreads": "Large capital commitments in new sectors like nuclear and AI could increase demand for related materials and services. The cement merger could lead to cost efficiencies, which may influence pricing across the sector.",
+     "india_effect": "The expansion into nuclear energy and AI infrastructure could boost demand in the Energy and IT sectors, potentially pushing their prices higher.",
+     "place": "India",
+     "affected": [
+      "India",
+      "Hong Kong"
+     ],
+     "sectors": [
+      "Energy",
+      "IT",
+      "Metals"
+     ],
+     "impact": 3,
+     "severity": "none",
+     "is_new": false,
+     "region": "India",
+     "lon": 78,
+     "lat": 22,
      "links": []
     },
     {
      "sources": [
       {
        "source": "Mint",
-       "title": "Waaree Energies vs Acme Solar vs Vikram Solar: Best solar stock to buy? Govt notifies PM Surya Sarovar Yojana (PM-SSY)",
-       "link": "https://www.livemint.com/market/stock-market-news/waaree-energies-vs-acme-solar-vs-vikram-solar-best-solar-stock-to-buy-govt-notifies-pm-surya-sarovar-yojana-pmssy-11798791874743.html",
-       "blurb": "Waaree Energies vs Acme Solar vs Vikram Solar: Experts believe solar stocks are expected to benefit after the rollout of PM Surya Sarovar Yojana by the GoI",
-       "when": "2027-01-01T15:22+05:30"
+       "title": "Quick Heal, eMudhra, Ivalue shares surge up to 83% in December; Is it time to bet on cybersecurity stocks?Expert decodes",
+       "link": "https://www.livemint.com/market/stock-market-news/quick-heal-emudhra-ivalue-shares-surge-up-to-83-in-december-is-it-time-to-bet-on-cybersecurity-stocks-expert-decodes-11798872757338.html",
+       "blurb": "Cybersecurity stocks rallied sharply in December amid rising cyber threats and increased digital-security spending. eMudhra gained up to 82.53%, Quick Heal 56.25% and iValue Infosolutions 53.37%. Analysts say the sector has potential but caution that enthusiasm may have outpaced fundamentals.",
+       "when": "2027-01-02T13:07+05:30"
       }
      ],
      "topic": "economy",
-     "headline": "Govt notifies PM Surya Sarovar Yojana; solar stocks expected to benefit.",
-     "summary": "The Government has notified the PM Surya Sarovar Yojana. Experts believe that solar stocks are expected to benefit following this rollout.",
-     "why_it_matters": "This news is relevant because the scheme's rollout could increase demand for solar energy components and related stocks.",
-     "how_it_spreads": "The government's notification of the scheme could lead to increased investment and demand in the solar sector. This increased demand may cause the prices of solar-related stocks to rise. This positive sentiment could then affect broader market indices.",
-     "india_effect": "This news could push the prices of Indian sector Energy and Indian sector Metals upwards due to the increased demand in the solar sector.",
-     "place": "India",
+     "headline": "Cybersecurity stocks surged sharply amid rising cyber threats.",
+     "summary": "Cybersecurity stocks saw sharp rallies in December, with eMudhra gaining up to 82.53%, Quick Heal rising 56.25%, and iValue Infosolutions gaining 53.37%.",
+     "why_it_matters": "This surge indicates increased investor interest in digital security solutions due to growing cyber threats and higher spending on digital security.",
+     "how_it_spreads": "Increased spending on digital security drives demand for cybersecurity services and products. This increased demand could lead to higher revenues for companies in this sector. Higher revenues may translate into higher stock prices for these companies.",
+     "india_effect": "The rally in Indian sector IT, which rose 1.09% on Thursday, may be influenced by the positive sentiment seen in the cybersecurity space. This could push IT stock prices higher.",
+     "place": "North Korea",
      "affected": [
       "India"
      ],
      "sectors": [
-      "Energy",
-      "Metals"
+      "IT"
      ],
      "impact": 3,
      "severity": "none",
      "is_new": true,
-     "region": "India",
-     "lon": 78,
-     "lat": 22,
+     "region": "North Korea",
+     "lon": 127,
+     "lat": 40,
      "links": []
     },
     {
@@ -145,116 +187,44 @@
        "when": "2027-01-01T08:09+05:30"
       },
       {
+       "source": "NYT World",
+       "title": "Carney Weighs Pushing Back, as Trump Escalates Trade War With Canada",
+       "link": "https://www.nytimes.com/2027/01/01/world/americas/carney-trump-canada-tariffs.html",
+       "blurb": "The decision by the White House to boost tariffs on Canadian autos comes as many Canadians say they would rather stand fast than give in to coercion.",
+       "when": "2027-01-02T02:58+05:30"
+      },
+      {
+       "source": "NYT World",
+       "title": "Canadian Auto Industry, Battered by Trump Tariffs, Prepares for New Ones",
+       "link": "https://www.nytimes.com/2026/12/31/world/canada/canada-auto-us-tariffs.html",
+       "blurb": "Even before President Trump acted, some Canadians said the mere threat of tariffs was hurting business. Some said new ones might end up stalling the auto industry on both sides of the border.",
+       "when": "2027-01-01T05:51+05:30"
+      },
+      {
        "source": "BBC Business",
        "title": "Trump raises US auto tariffs on Canada in trade war escalation",
        "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
        "blurb": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
        "when": "2027-01-01T09:40+05:30"
-      },
-      {
-       "source": "CNBC",
-       "title": "Trump hikes Canada auto tariffs to 35%",
-       "link": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html",
-       "blurb": "The White House said Trump's latest tariff action against Canada was taken in response to Canadian actions that undermine U.S. national security.",
-       "when": "2027-01-01T04:52+05:30"
       }
      ],
      "topic": "economy",
-     "headline": "Trump hikes US auto tariffs on Canada, reigniting trade war.",
-     "summary": "Trump increased US auto tariffs on Canada to 35%. This action was stated by the White House to be a response to Canadian actions deemed to undermine US national security.",
-     "why_it_matters": "Trade tariffs are taxes placed on imported goods, and changes to these taxes can significantly affect the profitability and sales of industries involved in international trade.",
-     "how_it_spreads": "The imposition of higher tariffs could disrupt the automotive sector in North America. This disruption may affect the global supply chains for auto components and finished vehicles.",
-     "india_effect": "The effect on India is likely to be small because the news relates to trade tensions between the US and Canada, not directly involving Indian trade partners or commodities.",
+     "headline": "Trump raises US auto tariffs on Canada, reigniting trade war.",
+     "summary": "The US is increasing tariffs on cars from Canada, leading to a defiant response from Canada.",
+     "why_it_matters": "Trade disputes like this can disrupt major industries and affect global economic stability.",
+     "how_it_spreads": "Increased tariffs can lead to higher costs for imported goods, which may affect the profitability of companies involved in trade. This could cause uncertainty in the markets as businesses adjust to new trade barriers.",
+     "india_effect": "The effect on India is likely to be small because the news is focused on North American trade relations, not directly on Indian trade or commodities.",
      "place": "United States",
      "affected": [
-      "US",
-      "China"
-     ],
-     "sectors": [
-      "Autos"
-     ],
-     "impact": 2,
-     "severity": "watch",
-     "is_new": true,
-     "region": "United States",
-     "lon": -98,
-     "lat": 39,
-     "links": []
-    },
-    {
-     "sources": [
-      {
-       "source": "NYT Business",
-       "title": "Trump Signs Bill Banning Chinese Cars From the U.S. for Next 15 Years",
-       "link": "https://www.nytimes.com/2026/12/31/us/politics/trump-us-chinese-cars-ban.html",
-       "blurb": "The measure locks China, the world\u2019s largest auto exporter, out of the U.S. market until at least 2042.",
-       "when": "2026-12-31T16:03+05:30"
-      },
-      {
-       "source": "BBC Business",
-       "title": "Trump signs legislation to ban Chinese cars from US market",
-       "link": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
-       "blurb": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
-       "when": "2026-12-31T12:50+05:30"
-      },
-      {
-       "source": "BBC Business",
-       "title": "Why has the US banned Chinese cars?",
-       "link": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss",
-       "blurb": "Are Chinese cars more advanced than those made in the US or do state subsidies make them cheaper?",
-       "when": "2026-12-31T20:46+05:30"
-      }
-     ],
-     "topic": "politics and conflict",
-     "headline": "US bans Chinese cars from US market for 15 years.",
-     "summary": "The US signed a bill that prohibits Chinese cars from entering the US market for a minimum of 15 years. This action follows concerns related to national security and employment.",
-     "why_it_matters": "This is significant because China is the world's largest exporter of automobiles, and this ban directly impacts that trade flow.",
-     "how_it_spreads": "The ban on Chinese imports could affect global auto supply chains. This could cause shifts in demand and production costs across the industry. These changes may then influence the stock prices of related companies.",
-     "india_effect": "This news may have a small effect on Indian markets because the primary impact is on the US-China trade dynamic, and the direct link to Indian exports or oil costs is not specified.",
-     "place": "United States",
-     "affected": [
-      "US",
-      "China"
-     ],
-     "sectors": [
-      "Autos"
-     ],
-     "impact": 2,
-     "severity": "watch",
-     "is_new": true,
-     "region": "United States",
-     "lon": -98,
-     "lat": 39,
-     "links": []
-    },
-    {
-     "sources": [
-      {
-       "source": "BusinessLine Markets",
-       "title": "New year starts on lacklustre note for Sensex, Nifty",
-       "link": "https://www.thehindubusinessline.com/markets/new-year-starts-on-lacklustre-note-for-sensex-nifty/article71880060.ece",
-       "blurb": "Domestic, FPIs remain net sellers on Day 1 of 2027; market breadth stays positive",
-       "when": "2027-01-01T21:17+05:30"
-      }
-     ],
-     "topic": "economy",
-     "headline": "Sensex, Nifty start weakly; domestic and FPIs remain net sellers.",
-     "summary": "The Sensex and Nifty began the new year on a lackluster note. Both domestic investors and Foreign Portfolio Investors (FPIs) continued to be net sellers on the first day of 2027.",
-     "why_it_matters": "The actions of domestic investors and FPIs indicate the sentiment of the market. Consistent selling pressure from these groups can signal caution about future market performance.",
-     "how_it_spreads": "Net selling by FPIs means they are selling more shares than they are buying, which puts downward pressure on asset prices. Domestic selling suggests local investors are also cautious. This combined selling pressure may lead to lower index values.",
-     "india_effect": "The net selling by FPIs could push prices downwards through foreign investor activity. This is a direct flow of capital affecting the overall market valuation.",
-     "place": "India",
-     "affected": [
-      "India",
-      "Hong Kong"
+      "US"
      ],
      "sectors": [],
      "impact": 2,
      "severity": "none",
      "is_new": true,
-     "region": "India",
-     "lon": 78,
-     "lat": 22,
+     "region": "United States",
+     "lon": -98,
+     "lat": 39,
      "links": []
     },
     {
@@ -265,38 +235,23 @@
        "link": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
        "blurb": "The RAISE Act, an AI safety law passed in 2025, went into effect on Friday. Six major AI labs will have stricter safety incident reporting requirements.",
        "when": "2027-01-01T22:52+05:30"
-      },
-      {
-       "source": "FT",
-       "title": "AI giants must rapidly report safety breaches under US states\u2019 new laws",
-       "link": "https://www.ft.com/content/470ddea8-5ff0-41c5-9807-4b1a2f30723d?syn-25a6b1a6=1",
-       "blurb": "Legislation in New York and Illinois takes effect as incoming Congress looks to tighten regulations governing the industry",
-       "when": "2027-01-01T16:47+05:30"
-      },
-      {
-       "source": "FT",
-       "title": "Hakeem Jeffries calls for pause of advanced AI models",
-       "link": "https://www.ft.com/content/9d9681ef-65b3-48aa-8d2e-a9081c545b38?syn-25a6b1a6=1",
-       "blurb": "Incoming US House speaker tells FT that the priority should be the \u2018safety of the American people and humanity\u2019",
-       "when": "2027-01-01T21:15+05:30"
       }
      ],
-     "topic": "politics and conflict",
-     "headline": "AI giants face stricter safety reporting under new US laws.",
-     "summary": "New York's RAISE Act, an AI safety law, has taken effect, requiring six major AI labs to report safety incidents more strictly. Legislation in New York and Illinois also comes into effect.",
-     "why_it_matters": "Market participants care because new regulations can change how companies operate and potentially affect their future earnings.",
-     "how_it_spreads": "Increased regulatory scrutiny could lead to higher compliance costs for AI companies. This might affect investor sentiment towards the technology sector. Consequently, share prices in related companies may move.",
-     "india_effect": "The effect on Indian markets may be small because the news is focused on US regulatory changes. However, if global tech sentiment shifts due to this, it could influence foreign investor flows.",
+     "topic": "economy",
+     "headline": "AI companies face stricter safety reporting under New York's RAISE Act.",
+     "summary": "New York's RAISE Act, an AI safety law, has taken effect, imposing stricter safety incident reporting requirements on six major AI labs, including OpenAI, Anthropic, Google, and Meta.",
+     "why_it_matters": "Regulations on major technology companies can influence investor sentiment regarding the future growth and risk profile of the technology sector.",
+     "how_it_spreads": "Regulatory news can cause investors to reassess the risk associated with large technology firms. This reassessment may lead to changes in the stock prices of these companies and related sectors.",
+     "india_effect": "The effect on Indian markets is likely to be small because the regulation is specific to New York and the US AI industry, and there is no direct link mentioned to Indian companies.",
      "place": "United States",
      "affected": [
-      "US",
-      "China"
+      "US"
      ],
      "sectors": [
       "IT"
      ],
      "impact": 2,
-     "severity": "watch",
+     "severity": "none",
      "is_new": true,
      "region": "United States",
      "lon": -98,
@@ -306,11 +261,11 @@
     {
      "sources": [
       {
-       "source": "BusinessLine Markets",
-       "title": "SEBI removes additional disclosure framework for FPIs and ODI subscribers with immediate effect",
-       "link": "https://www.thehindubusinessline.com/markets/sebi-removes-additional-disclosure-framework-for-fpis-and-odi-subscribers-with-immediate-effect/article71880327.ece",
-       "blurb": "Move follows deletion of relevant regulations; FPIs no longer required to realign investments or provide granular disclosures under the framework",
-       "when": "2027-01-01T19:02+05:30"
+       "source": "Mint",
+       "title": "IPO Outlook 2027: 141 IPOs raised  \u20b91.98 lakh cr in 2026, will India's record run continue? PhonePe, Razorpay in focus",
+       "link": "https://www.livemint.com/market/stock-market-news/ipo-outlook-2027-141-ipos-raised-rs-1-98-lakh-cr-in-2026-will-indias-record-run-continue-phonepe-razorpay-in-focus-11798866602005.html",
+       "blurb": "India raised a record \u20b91,97,887 crore through 141 mainboard IPOs in 2026, with fresh capital accounting for nearly half of proceeds. About \u20b92 lakh crore in offerings await approval, setting up a potentially busy 2027 featuring PhonePe, Razorpay, Zepto and other major companies.",
+       "when": "2027-01-02T11:41+05:30"
       },
       {
        "source": "BusinessLine Markets",
@@ -318,26 +273,22 @@
        "link": "https://www.thehindubusinessline.com/markets/stock-markets/chartered-speed-files-for-600-crore-ipo/article71880082.ece",
        "blurb": "The offer comprises a fresh issue of shares of up to \u20b9450 crore and an offer for sale of up to \u20b9150 crore by promoters Pankaj Gandhi and Alka Pankaj Gandhi",
        "when": "2027-01-01T19:02+05:30"
-      },
-      {
-       "source": "BusinessLine Markets",
-       "title": "BSE tops global IPO listings again",
-       "link": "https://www.thehindubusinessline.com/markets/bse-tops-global-ipo-listings-again/article71880108.ece",
-       "blurb": "The BSE SME platform, for small and medium enterprises, recorded 138 listings, raising \u20b95,952 crore and taking the number of listed SMEs to 827",
-       "when": "2027-01-01T18:36+05:30"
       }
      ],
      "topic": "economy",
-     "headline": "SEBI removes disclosure framework for FPIs and ODI subscribers.",
-     "summary": "SEBI has removed an additional disclosure framework for Foreign Portfolio Investors (FPIs) and Overseas Direct Investment (ODI) subscribers. This means FPIs are no longer required to realign investments or provide detailed disclosures under that framework.",
-     "why_it_matters": "Changes in regulatory requirements for foreign investors can affect the flow of capital into the market. This news could influence investor sentiment regarding the ease of investing in Indian markets.",
-     "how_it_spreads": "Regulatory changes like this can affect the perception of risk for foreign investors. This could potentially influence the decisions of foreign funds regarding their investment strategies in Indian equities. This, in turn, may affect the buying and selling activity in the stock market.",
-     "india_effect": "This news could affect foreign investors, potentially influencing the flow of foreign capital into the market. The effect is likely to be small as it is a regulatory adjustment rather than a change in economic fundamentals.",
+     "headline": "IPO outlook suggests busy 2027 with major company offerings.",
+     "summary": "India raised a record \u20b91,97,887 crore through 141 mainboard IPOs in 2026. About \u20b92 lakh crore in offerings are awaiting approval for 2027, including PhonePe and Razorpay.",
+     "why_it_matters": "The volume of upcoming IPOs suggests significant new capital inflow into the market. This increased supply of new shares could affect investor sentiment.",
+     "how_it_spreads": "The anticipation of large IPOs could increase investor interest in the broader market. This heightened interest may lead to increased buying activity in listed companies. This could subsequently influence the prices of shares in various sectors.",
+     "india_effect": "The increased investor interest from IPO activity could positively push prices in sectors like Financial services and IT, as these sectors are often linked to capital markets activity.",
      "place": "India",
      "affected": [
-      "Hong Kong"
+      "India"
      ],
-     "sectors": [],
+     "sectors": [
+      "Financial services",
+      "IT"
+     ],
      "impact": 2,
      "severity": "none",
      "is_new": true,
@@ -345,99 +296,128 @@
      "lon": 78,
      "lat": 22,
      "links": []
+    },
+    {
+     "sources": [
+      {
+       "source": "CNBC",
+       "title": "The strongest El Ni\u00f1o in decades is set to push up shipping and food prices in 2027",
+       "link": "https://www.cnbc.com/2027/01/01/el-nino-shipping-costs-food-prices-2027.html",
+       "blurb": "The strongest El Ni\u00f1o since 1950 could raise shipping costs and food prices in 2027 as weather disrupts crop production and complicates freight routes.",
+       "when": "2027-01-01T10:31+05:30"
+      }
+     ],
+     "topic": "economy",
+     "headline": "Strongest El Ni\u00f1o in decades could push up shipping and food prices in 2027.",
+     "summary": "The strongest El Ni\u00f1o since 1950 is expected to increase shipping costs and food prices in 2027. This is due to weather disrupting crop production and complicating freight routes.",
+     "why_it_matters": "Changes in global weather patterns like El Ni\u00f1o can affect the supply and cost of essential goods worldwide.",
+     "how_it_spreads": "Weather disruption leads to lower crop production, which increases the cost of food. Simultaneously, complicated freight routes drive up shipping costs.",
+     "india_effect": "Higher shipping and food prices could push up inflation in India. This effect is likely to be small as the impact is projected for 2027.",
+     "place": "North Korea",
+     "affected": [
+      "China"
+     ],
+     "sectors": [
+      "Consumer goods"
+     ],
+     "impact": 2,
+     "severity": "none",
+     "is_new": true,
+     "region": "North Korea",
+     "lon": 127,
+     "lat": 40,
+     "links": []
     }
    ],
    "levels": {
-    "https://www.nytimes.com/2026/12/31/us/tariffs-airplanes-brazil-trump.html": "market",
-    "https://www.nytimes.com/2026/12/30/business/economy/america-drug-factories-glp1.html": "market",
-    "https://www.nytimes.com/2026/12/29/business/dealbook/wall-street-markets-in-2027.html": "market",
-    "https://www.nytimes.com/2027/01/01/world/europe/uk-smoking-ban-tobacco.html": "market",
+    "https://www.nytimes.com/2027/01/01/business/australia-economy-recession-real-estate.html": "market",
     "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss": "market",
-    "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo?at_medium=RSS&at_campaign=rss": "market",
     "https://www.bbc.co.uk/news/articles/crm4rygl4m3o?at_medium=RSS&at_campaign=rss": "market",
-    "https://www.bbc.co.uk/news/videos/cq5y1nr00r2mo?at_medium=RSS&at_campaign=rss": "market",
-    "https://www.nytimes.com/2027/01/01/business/congress-social-security-benefits.html": "watch",
-    "https://www.nytimes.com/2027/01/01/business/australia-economy-recession-real-estate.html": "watch",
-    "https://www.nytimes.com/2027/01/01/world/europe/ukraine-drones-russia-war.html": "watch",
-    "https://www.nytimes.com/2027/01/01/world/middleeast/lebanon-new-years-eve-protests.html": "watch",
-    "https://www.nytimes.com/2027/01/01/world/middleeast/gaza-israel-strikes.html": "watch",
-    "https://www.nytimes.com/2027/01/01/world/middleeast/riyadh-saudi-arabia-houthi-attacks.html": "watch",
-    "https://www.nytimes.com/2027/01/01/world/middleeast/israel-settlers-protests-violence.html": "watch",
+    "https://www.nytimes.com/2027/01/02/business/iran-war-flights-grounded-qatar-uae.html": "watch",
+    "https://www.nytimes.com/2026/12/31/business/trump-canadian-tariffs-cars.html": "watch",
+    "https://www.nytimes.com/2027/01/01/world/americas/carney-trump-canada-tariffs.html": "watch",
     "https://www.nytimes.com/2027/01/01/world/middleeast/iran-us-war-regional-talks-planned-tehran.html": "watch",
     "https://www.nytimes.com/2026/12/31/world/canada/canada-auto-us-tariffs.html": "watch",
-    "https://www.nytimes.com/2026/12/31/world/europe/ukraine-counteroffensive-operation-whale.html": "watch",
-    "https://www.nytimes.com/2026/12/31/world/middleeast/iran-planning-israel-us-strikes-khamenei.html": "watch",
-    "https://www.nytimes.com/2027/01/01/business/economy/somalia-trump-remittances-ban.html": "major",
-    "https://www.nytimes.com/2026/12/31/business/trump-canadian-tariffs-cars.html": "major",
+    "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss": "watch",
+    "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo?at_medium=RSS&at_campaign=rss": "watch",
+    "https://www.bbc.co.uk/news/videos/cw622nvrj0r2o?at_medium=RSS&at_campaign=rss": "watch",
+    "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss": "watch",
+    "https://www.nytimes.com/2027/01/02/business/iran-war-strait-of-hormuz.html": "major",
     "https://www.nytimes.com/2026/12/31/business/oil-prices-iran-war.html": "major",
-    "https://www.nytimes.com/2026/12/31/us/politics/trump-us-chinese-cars-ban.html": "major",
-    "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss": "major",
-    "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss": "major",
+    "https://www.nytimes.com/2027/01/01/world/middleeast/riyadh-saudi-arabia-houthi-attacks.html": "major",
+    "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss": "major",
     "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html": "market",
-    "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html": "market",
     "https://www.cnbc.com/2027/01/01/el-nino-shipping-costs-food-prices-2027.html": "market",
-    "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html": "market",
-    "https://www.ft.com/content/a39a715b-f113-4e21-9c59-83eb1c817cea?syn-25a6b1a6=1": "market",
-    "https://www.ft.com/content/7d4760de-a28f-4aba-804f-4adae6beb946?syn-25a6b1a6=1": "market",
-    "https://www.ft.com/content/5f54d767-743f-487e-995e-a39dcabebdfc?syn-25a6b1a6=1": "market",
-    "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss": "watch",
-    "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss": "watch",
-    "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html": "watch",
-    "https://www.cnbc.com/2026/12/31/houthi-mine-red-sea-saudi-arabia-iran-war.html": "major",
-    "https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html": "major",
-    "https://www.ft.com/content/805e6188-5f3a-4556-a073-e886557c3410?syn-25a6b1a6=1": "market",
+    "https://www.ft.com/content/cdfa4334-6bc9-40e4-bce1-748165357bf0?syn-25a6b1a6=1": "market",
+    "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss": "watch",
+    "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss": "watch",
+    "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html": "major",
+    "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html": "watch",
+    "https://www.ft.com/content/9c535a03-3ae7-450e-8b06-b73bbc6d8f4c?syn-25a6b1a6=1": "watch",
+    "https://www.aljazeera.com/news/2027/1/2/iraq-and-lebanon-is-irans-regional-influence-at-a-turning-point?traffic_source=rss": "watch",
+    "https://www.aljazeera.com/features/2027/1/2/who-is-mojtaba-khamenei-a-contender-for-irans-leadership-amid-war?traffic_source=rss": "watch",
+    "https://www.aljazeera.com/opinions/2027/1/2/condemn-loudly-act-never-why-the-us-gets-away-with-striking-cuba?traffic_source=rss": "watch",
+    "https://www.aljazeera.com/opinions/2027/1/2/trump-wants-all-of-latin-america-to-do-as-he-says?traffic_source=rss": "watch",
+    "https://www.aljazeera.com/video/newsfeed/2027/1/2/why-did-trump-attack-iran-now?traffic_source=rss": "watch",
+    "https://www.ft.com/content/01183fa8-c6a2-4106-98cb-d3b879bd9219?syn-25a6b1a6=1": "major",
+    "https://www.ft.com/content/b7d2e8a5-a02a-42ac-a1dd-1584455cd311?syn-25a6b1a6=1": "major",
+    "https://www.aljazeera.com/video/newsfeed/2027/1/2/us-israeli-strikes-hit-cities-across-iran-as-casualties-mount?traffic_source=rss": "major",
+    "https://www.aljazeera.com/video/newsfeed/2027/1/2/children-among-the-dead-as-us-israeli-strikes-hit-iranian-homes?traffic_source=rss": "major",
+    "https://www.aljazeera.com/news/2027/1/2/us-israeli-brutal-aggression-wont-force-iran-into-surrender-pezeshkian?traffic_source=rss": "major",
     "https://asia.nikkei.com/business/automobiles/electric-vehicles/china-s-byd-relies-on-foreign-markets-to-notch-6th-straight-year-of-growth": "market",
+    "https://asia.nikkei.com/business/electronics/sony-hitachi-others-join-to-nurture-japanese-chip-design-engineers": "market",
     "https://asia.nikkei.com/editor-s-picks/interview/cvc-capital-expects-japan-s-private-equity-market-to-grow-up-to-10-a-year": "market",
     "https://asia.nikkei.com/business/retail/walmart-faces-critical-year-in-india-with-new-flipkart-leadership": "market",
     "https://asia.nikkei.com/business/finance/japan-s-top-banks-rethink-customer-data-retention-as-ai-threats-grow": "market",
-    "https://asia.nikkei.com/spotlight/environment/global-plastic-waste-treaty-could-exclude-manufacturing-curbs": "market",
-    "https://asia.nikkei.com/politics/takaichi-s-reelection-bid-tested-by-inflation-local-elections-scandals": "market",
-    "https://asia.nikkei.com/business/energy/hydropower-set-for-build-up-in-japan-led-by-j-power-tepco": "market",
+    "https://asia.nikkei.com/opinion/at-60-a-divided-asean-is-still-southeast-asia-s-best-bet": "market",
+    "https://www.livemint.com/market/stock-market-news/embassy-office-parks-reit-gets-buy-call-from-motilal-oswal-what-drives-the-bullish-outlook-check-target-price-11798874086176.html": "market",
+    "https://www.livemint.com/market/stock-market-news/quick-heal-emudhra-ivalue-shares-surge-up-to-83-in-december-is-it-time-to-bet-on-cybersecurity-stocks-expert-decodes-11798872757338.html": "market",
+    "https://www.livemint.com/market/stock-market-news/nse-q3-results-2027-date-board-meeting-schedule-announced-will-shareholders-get-first-dividend-after-ipo-11798872344692.html": "market",
+    "https://www.livemint.com/market/stock-market-news/ipo-outlook-2027-141-ipos-raised-rs-1-98-lakh-cr-in-2026-will-indias-record-run-continue-phonepe-razorpay-in-focus-11798866602005.html": "market",
+    "https://www.livemint.com/market/ipo/us-markets-anthropics-74-rally-comes-with-3-warning-signs-for-openais-2027-ipo-what-investors-should-watch-11798865862286.html": "market",
+    "https://www.livemint.com/market/stock-market-news/2027-market-outlook-sahi-s-gaurav-arora-on-top-investment-themes-hidden-opportunities-and-sectors-to-watch-on-dstreet-11798862702447.html": "market",
+    "https://www.livemint.com/market/cryptocurrency/bitcoins-2027-comeback-what-could-revive-crypto-markets-after-a-bruising-year-experts-flag-3-triggers-to-watch-for-11798860746958.html": "market",
+    "https://www.livemint.com/market/bitcoin-stalls-below-50-000-as-geopolitical-tensions-escalate-11798858351525.html": "market",
+    "https://www.livemint.com/market/stock-market-news/defence-stocks-india-defence-stocks-budget-2027-11798806985236.html": "market",
     "https://www.livemint.com/market/explained-how-polycab-kei-and-rr-kabel-could-face-margin-pressure-as-trump-s-15-copper-tariff-sends-prices-soaring-11798817586086.html": "market",
     "https://www.livemint.com/market/stock-market-news/avenue-supermarts-q3-results-dmart-to-declare-december-quarter-earnings-on-january-9-stock-down-41-from-peak-11798818257078.html": "market",
     "https://www.livemint.com/market/stock-market-news/upcoming-ipos-in-2027-royal-chain-shreejikrupa-project-get-sebi-nod-to-raise-rs-1-500-cr-key-details-of-both-issues-11798813955925.html": "market",
     "https://www.livemint.com/market/stock-market-news/ircon-international-shares-to-be-in-focus-as-jv-bags-rs-920-crore-gujarat-metro-order-stock-down-71-from-peak-11798810682808.html": "market",
-    "https://www.livemint.com/market/stock-market-news/pulse-of-the-street-benchmarks-end-week-flat-as-west-asia-tensions-push-oil-above-90-11798805836611.html": "market",
-    "https://www.aljazeera.com/news/2027/1/1/cuba-relying-on-china-to-develop-drones-us-intel-assessment-claims-report?traffic_source=rss": "watch",
-    "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-floods-and-landslides-hit-indonesia?traffic_source=rss": "watch",
-    "https://www.aljazeera.com/news/2027/1/1/two-palestinian-children-injured-during-israeli-settler-attack-in-west-bank?traffic_source=rss": "watch",
-    "https://www.aljazeera.com/news/2027/1/1/lame-duck-trump-and-a-democrat-congress-what-to-watch-in-2027-us-politics?traffic_source=rss": "watch",
-    "https://www.aljazeera.com/news/2027/1/1/cubas-castro-makes-first-address-since-us-attack?traffic_source=rss": "watch",
-    "https://www.aljazeera.com/news/2027/1/1/tens-of-thousands-rally-in-istanbul-in-support-of-palestine?traffic_source=rss": "watch",
-    "https://www.aljazeera.com/video/newsfeed/2027/1/1/chaos-erupts-during-netherlands-first-nye-under-fireworks-ban?traffic_source=rss": "watch",
-    "https://www.aljazeera.com/news/2027/1/1/lebanon-says-24-soldiers-security-personnel-wounded-by-protesters?traffic_source=rss": "watch",
-    "https://www.livemint.com/market/petronet-lng-invokes-force-majeure-qatar-supply-uncertainty-raises-concerns-over-indias-gas-imports-11798800995228.html": "watch",
-    "https://www.aljazeera.com/news/2027/1/1/government-accuses-houthis-of-shelling-mosque-in-yemens-taiz?traffic_source=rss": "major",
-    "https://www.aljazeera.com/video/newsfeed/2027/1/1/israeli-tanks-advance-in-southern-syria-on-first-day-of-2027?traffic_source=rss": "major",
-    "https://www.thehindubusinessline.com/markets/forex/rupee-starts-2027-on-the-defensive-slips-to-9355-on-oil-and-dollar-worries/article71879805.ece": "market",
-    "https://www.thehindubusinessline.com/markets/new-year-starts-on-lacklustre-note-for-sensex-nifty/article71880060.ece": "market",
-    "https://www.thehindubusinessline.com/markets/stock-markets/hdfc-bank-shares-trade-lower-on-first-trading-day-of-2027/article71879687.ece": "market",
-    "https://www.thehindubusinessline.com/economy/gross-gst-collection-rises-24-to-over-216-lakh-crore/article71879363.ece": "market",
+    "https://www.livemint.com/companies/news/tata-sons-listing-rbi-governor-sanjay-malhotra-says-5-years-is-enough-as-tata-trusts-oppose-ipo-what-happens-next-11798875378506.html": "market",
+    "https://www.livemint.com/companies/people/air-india-ceo-tewolde-gebremariam-admits-much-to-accomplish-on-customer-experience-what-you-can-expect-in-2027-11798872849190.html": "market",
+    "https://www.livemint.com/companies/merger-news-acc-ambuja-cements-amalgamation-becomes-effective-check-share-swap-ratio-record-date-11798865708540.html": "market",
+    "https://www.livemint.com/companies/news/byd-logs-weakest-sales-growth-in-6-years-as-china-ev-price-war-intensifies-overseas-expansion-slows-11798858131955.html": "market",
+    "https://www.livemint.com/companies/mumbai-brothers-eye-1-000-crore-revenue-ipo-by-expanding-their-fashion-business-that-has-stayed-profitable-every-year-11798859103169.html": "market",
+    "https://www.livemint.com/companies/news/cashstrapped-spicejet-delays-june-quarterly-results-to-january-30-amid-mounting-challenges-11798856723186.html": "market",
+    "https://www.livemint.com/companies/news/cupid-says-fy27-revenue-could-exceed-880-crore-guidance-pat-to-beat-275-crore-target-11798851944549.html": "market",
+    "https://www.livemint.com/companies/news/adani-bets-rs-2-5-lakh-cr-on-nuclear-energy-commits-100-bn-to-ai-data-centres-in-5-pronged-expansion-details-here-11798852253577.html": "market",
+    "https://asia.nikkei.com/spotlight/environment/global-plastic-waste-treaty-could-exclude-manufacturing-curbs": "watch",
+    "https://asia.nikkei.com/spotlight/policy-asia/sara-duterte-ouster-revives-philippines-revenge-politics": "watch",
+    "https://www.livemint.com/companies/news/adani-ambuja-acc-cement-holcim-consolidation-ultratech-11798801644229.html": "major",
+    "https://www.livemint.com/market/stock-market-news/the-iran-war-reignites-markets-face-a-rocky-start-to-2027-11798855097578.html": "major",
+    "https://www.thehindubusinessline.com/gold-rate-today/gold-price-today-in-coimbatore-nagpur-visakhapatnam-surat-jaipur-lucknow-chandigarh-gold-rates-other-cities-january-2-2027/article71882938.ece": "market",
+    "https://www.thehindubusinessline.com/gold-rate-today/gold-price-today-in-delhi-mumbai-kolkata-chennai-bengaluru-hyderabad-pune-gold-rates-metro-cities-january-2-2027/article71882937.ece": "market",
+    "https://www.thehindubusinessline.com/markets/commodities/indonesian-president-prabowo-to-visit-ambanis-jamnagar-refinery-for-fuel-talks/article71882939.ece": "market",
+    "https://www.thehindubusinessline.com/markets/pc-jeweller-raises-468-crore-via-qip-to-fund-expansion-plan/article71882890.ece": "market",
+    "https://www.thehindubusinessline.com/markets/ifsca-notifies-ipo-free-direct-listing-framework-for-unlisted-firms-at-gift-city/article71881374.ece": "market",
     "https://www.thehindubusinessline.com/economy/agri-business/centre-revives-fortnightly-sugar-quota-allocates-13-lakh-tonnes-for-first-half-of-january/article71880562.ece": "market",
+    "https://www.thehindubusinessline.com/markets/new-year-starts-on-lacklustre-note-for-sensex-nifty/article71880060.ece": "market",
     "https://www.thehindubusinessline.com/markets/sebi-scraps-additional-disclosure-norms-for-fpis-with-immediate-effect/article71880584.ece": "market",
+    "https://www.thehindubusinessline.com/markets/qsf-pays-2763-lakh-to-settle-fpi-disclosure-case-with-sebi/article71880547.ece": "market",
     "https://www.thehindubusinessline.com/markets/sebi-removes-additional-disclosure-framework-for-fpis-and-odi-subscribers-with-immediate-effect/article71880327.ece": "market",
     "https://www.thehindubusinessline.com/markets/stock-markets/chartered-speed-files-for-600-crore-ipo/article71880082.ece": "market",
-    "https://www.livemint.com/companies/zepto-raises-444-crore-from-existing-backers-in-pre-ipo-round-listing-remains-elusive-11798778770354.html": "market",
-    "https://www.thehindubusinessline.com/markets/stock-markets/zepto-raises-444-crore-in-pre-ipo-placement-ahead-of-ipo/article71879952.ece": "market",
-    "https://www.livemint.com/market/stock-market-news/waaree-energies-vs-acme-solar-vs-vikram-solar-best-solar-stock-to-buy-govt-notifies-pm-surya-sarovar-yojana-pmssy-11798791874743.html": "market",
-    "https://www.livemint.com/market/stock-market-news/itc-hotels-indian-hotels-leela-palaces-lemon-tree-elara-capital-sets-target-prices-for-hospitality-stocks-details-11798799554074.html": "market",
-    "https://www.livemint.com/companies/news/long-bench-time-costs-infosys-staff-dearly-more-employees-hit-with-low-ratings-pip-risk-as-hikes-average-46-11798803353939.html": "market",
-    "https://www.livemint.com/companies/news/today-is-your-last-working-day-early-morning-layoff-emails-shock-thousands-at-meta-and-oracle-during-ai-push-11798799802703.html": "market",
-    "https://www.livemint.com/companies/news/down-37-in-6-months-up-1-147-in-5-years-tejas-networks-bags-77-million-international-deal-can-the-stock-bounce-bac-11798791907420.html": "market",
-    "https://www.livemint.com/market/stock-market-news/syncom-formulations-india-shares-jump-10-after-two-day-losing-streak-whats-driving-the-pharma-stock-higher-11798794792806.html": "market",
-    "https://www.livemint.com/market/stock-market-news/adroit-industries-shares-surge-over-12-snap-2-day-losing-streak-how-far-is-the-stock-from-its-ipo-price-11798803787146.html": "market",
-    "https://www.livemint.com/market/stock-market-news/why-sai-silks-kalamandir-shares-are-on-blockbuster-rally-stock-price-jump-19-know-reason-and-key-details-11798792071554.html": "market",
+    "https://www.thehindubusinessline.com/markets/stock-markets/hdfc-bank-shares-trade-lower-on-first-trading-day-of-2027/article71879687.ece": "market",
+    "https://www.thehindubusinessline.com/news/world/dubai-airport-says-some-flights-are-delayed-or-cancelled/article71882655.ece": "market",
+    "https://www.thehindubusinessline.com/economy/gross-gst-collection-rises-24-to-over-216-lakh-crore/article71879363.ece": "market",
+    "https://www.thehindubusinessline.com/economy/gst-mop-up-jumps-24-upi-hits-new-peak-auto-sales-send-mixed-signals/article71880827.ece": "market",
     "https://www.thehindubusinessline.com/economy/commerce-and-textiles-ministries-working-on-revamped-rodtep-after-scheme-expiry/article71881111.ece": "market",
     "https://www.thehindubusinessline.com/economy/after-petrol-and-atf-diesel-to-attract-nil-windfall-gain-levy/article71880434.ece": "market",
     "https://www.thehindubusinessline.com/money-and-banking/rbi-asks-regional-offices-to-explore-restructuring-agri-gold-loans-in-drought-hit-states/article71879961.ece": "market",
     "https://www.thehindubusinessline.com/economy/logistics/centre-close-to-finalising-new-national-civil-aviation-policy/article71880601.ece": "market",
     "https://www.thehindubusinessline.com/companies/from-ai-to-aircraft-adani-charts-growth-path-mahindra-calls-for-bold-bets-in-2027/article71880243.ece": "market",
     "https://www.thehindubusinessline.com/economy/agri-business/telangana-targets-alternative-crops-on-10-lakh-acres-this-rabi/article71880448.ece": "market",
-    "https://www.thehindubusinessline.com/economy/jaishankars-west-asia-visit-being-worked-out-mea/article71880386.ece": "market",
-    "https://www.thehindubusinessline.com/economy/agri-business/indias-extension-of-duty-free-cotton-import-to-cap-price-rise-ease-raw-material-concerns/article71880370.ece": "market",
-    "https://www.thehindubusinessline.com/economy/logistics/scr-earns-200-cr-from-sale-of-scrap-so-far-in-fy27/article71880240.ece": "market",
-    "https://www.thehindubusinessline.com/economy/agri-business/african-raw-cashew-export-curbs-put-indian-processors-in-a-fix/article71880218.ece": "watch",
-    "https://www.thehindubusinessline.com/money-and-banking/2026-foreign-capital-floods-indian-lenders-liquidity-and-cyber-risks-test-2027/article71880024.ece": "watch"
+    "https://www.thehindubusinessline.com/markets/commodities/supply-disruption-in-west-asia-may-see-india-lean-towards-russia-venezuela/article71882945.ece": "watch",
+    "https://www.thehindubusinessline.com/economy/logistics/us-strikes-on-iran-disrupts-flights-air-india-warns-of-delays-and-cancellations/article71882567.ece": "major"
    }
   }
  },
@@ -492,7 +472,7 @@
   },
   "volatility": {
    "day": "2027-01-02",
-   "text": "The rise in Brent oil by 3.79% is an example of volatility, as a significant price swing in a key commodity can directly influence inflation expectations in the domestic economy."
+   "text": "The S&P 500 fell 0.90% on Thursday, an ordinary move, while the US VIX fear gauge rose 5.17% on Thursday, a small move, illustrating how market swings are measured."
   }
  },
  "featured": {
